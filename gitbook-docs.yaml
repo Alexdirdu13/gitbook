@@ -15,6 +15,7 @@ site:
           default: true
           content:
             directory: ./ingeneo-entreprise
+            language: fr
     - type: section
       key: section-1
       title: Ingeneo Pre-compta
