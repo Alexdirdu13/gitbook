@@ -45,7 +45,7 @@
       * [Comment paramétrer la banque et les comptes bancaires pour le dépôt EBICS dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/configuration-ebics/parametrage-ebics.md "Banque et comptes bancaires")
     * [Connecteurs tiers](ingeneo-pre-compta/banque/connecteurs-tiers/README.md)
       * [Comment connecter un compte bancaire avec Powens dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/connecteurs-tiers/parametrage-powens.md "Connecter un compte bancaire avec Powens")
-      * [Paramétrage JeDéclare](ingeneo-pre-compta/banque/connecteurs-tiers/parametrage-jedeclare.md)
+      * [Comment paramétrer JeDéclare pour récupérer les mouvements bancaires dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/connecteurs-tiers/parametrage-jedeclare.md "Paramétrer JeDéclare")
     * [Saisie banque](ingeneo-pre-compta/banque/saisie-banque/README.md)
       * [Saisie de banque](ingeneo-pre-compta/banque/saisie-banque/saisie-de-banque.md)
     * [Gestion des BNC - Rapprochement de facture](ingeneo-pre-compta/banque/gestion-des-bnc-rapprochement-de-facture.md)
