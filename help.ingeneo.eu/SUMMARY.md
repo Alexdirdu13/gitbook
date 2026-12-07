@@ -41,7 +41,7 @@
     * [Paramétrage DematBox](ingeneo-pre-compta/collecte-automatique/parametrage-dematbox.md)
   * [Banque](ingeneo-pre-compta/banque/README.md)
     * [Configuration Ebics](ingeneo-pre-compta/banque/configuration-ebics/README.md)
-      * [Dépôt EBICS](ingeneo-pre-compta/banque/configuration-ebics/depot-ebics.md)
+      * [Comment déposer un fichier EBICS (CFONB ou OFX) ou QIF dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/configuration-ebics/depot-ebics.md "Déposer un fichier EBICS ou QIF")
       * [Paramétrage EBICS](ingeneo-pre-compta/banque/configuration-ebics/parametrage-ebics.md)
     * [Connecteurs tiers](ingeneo-pre-compta/banque/connecteurs-tiers/README.md)
       * [Comment connecter un compte bancaire avec Powens dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/connecteurs-tiers/parametrage-powens.md "Connecter un compte bancaire avec Powens")
