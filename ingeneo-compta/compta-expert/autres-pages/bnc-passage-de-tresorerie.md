@@ -60,7 +60,7 @@ Les deux lignes **Autres :** ne se saisissent pas dans le tableau : leur montant
 
 Elle présente une liste à deux colonnes, **Libellé** et **Montant**, suivie d'une dernière colonne sans en-tête, réservée aux commandes de ligne, et affiche « Liste vide » tant qu'aucune ligne n'a été créée. Un champ **Montant total :**, en lecture seule, en donne la somme — c'est ce total qui alimente la ligne **Autres :** du tableau.
 
-Le bouton **\[Nouvelle ligne]** ajoute une ligne, dotée d'un libellé et d'un montant à renseigner, et d'une commande qui la supprime (non vérifiée : aucune ligne n'a été créée ; sur les autres écrans, la croix de suppression est devenue une corbeille).
+Le bouton **\[Nouvelle ligne]** ajoute une ligne, dotée d'un libellé et d'un montant à renseigner.
 
 Le bouton **\[Enregistrer]** reporte le détail sur la feuille, le bouton **\[Annuler]** referme la fenêtre sans rien changer. Dans le pied de la fenêtre, \[Annuler] est à gauche, \[Nouvelle ligne] et \[Enregistrer] sont à droite ; la croix de l'en-tête referme aussi la fenêtre.
 

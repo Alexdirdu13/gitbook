@@ -22,7 +22,7 @@ Un formulaire, ou fiche, est l'écran dans lequel vous créez ou modifiez un él
 
 <figure><img src="../../.gitbook/assets/1-cm9023-29-la-presentation-de-la-fiche.jpg" alt="Fonctionnement d&#x27;un formulaire, Rubrique « La présentation de la fiche »"><figcaption><p>Rubrique « La présentation de la fiche »</p></figcaption></figure>
 
-Sous l'en-tête, le fil d'Ariane indique où vous êtes (par exemple « Panels > Panels ») ; à sa gauche, la flèche « Revenir en arrière » vous ramène à la liste. La fiche s'affiche en une colonne centrée, en rubriques empilées. Chaque rubrique est une carte dont le bandeau bleu foncé porte le titre en blanc (« Informations générales », « Sociétés », « Données »…). Les rubriques ne se replient pas. Une fiche très riche, comme celle d'une société, peut comporter de nombreuses rubriques, certaines sur deux colonnes ; leurs champs sont décrits dans les pages du module concerné.
+Sous l'en-tête, le fil d'Ariane indique où vous êtes (par exemple « Panels > Panels ») ; à sa gauche, la flèche « Revenir en arrière » vous ramène à la liste. La fiche s'affiche en une colonne centrée, en rubriques empilées. Chaque rubrique est une carte dont le bandeau bleu foncé porte le titre en blanc (« Informations générales », « Sociétés », « Données »…). Les rubriques ne se replient pas. Certaines fiches très riches, comme celle d'une société, ne sont pas présentées ainsi mais en sections (voir « Les écrans organisés en sections », plus bas) ; leurs champs sont décrits dans les pages du module concerné.
 
 ## Les champs
 
@@ -110,4 +110,19 @@ Certaines fiches ajoutent un bouton à droite d'\[Enregistrer] ; par exemple, la
 
 <figure><img src="../../.gitbook/assets/1-cm9023-28-les-fenetres-secondaires.png" alt="Fonctionnement d&#x27;un formulaire, Rubrique « Les fenêtres secondaires »"><figcaption><p>Rubrique « Les fenêtres secondaires »</p></figcaption></figure>
 
-Une fiche ou une liste peut ouvrir une fenêtre secondaire, par exemple « Champs dynamiques - Création » (voir la page « Champs dynamiques »). Elle porte une croix de fermeture en haut, et en bas le bouton \[Fermer] (rouge) et le bouton \[Enregistrer] (vert).
+Une fiche ou une liste peut ouvrir une fenêtre secondaire. Elle porte une croix de fermeture en haut, et en bas le bouton \[Fermer] (rouge) et le bouton \[Enregistrer] (vert).
+
+Certaines fiches s'ouvrent plutôt dans un panneau latéral, à droite de l'écran, avec une croix de fermeture en haut et le bouton \[Enregistrer] dans le pied : c'est le cas de « Nouveau champ dynamique » (voir la page « Champs dynamiques »).
+
+## Les écrans organisés en sections
+
+Certains écrans de paramétrage ne présentent pas leurs rubriques à la suite : ils sont organisés en sections. C'est le cas, par exemple, de Paramètres › Utilisateur › Préférences, qui comporte les sections « Grilles », « Modules épinglés » et « Pages d'ouverture ». C'est aussi le cas de la fiche d'une société gérée et de celle d'un dossier annuel, dans le module Administration ; dans une fiche riche comme celle d'une société, les sections sont rangées sous des intitulés de groupe (« Identité », « Coordonnées »…).
+
+À gauche de l'écran, la liste des sections indique, pour chacune, un pictogramme, son libellé et un résumé d'une ligne ; certaines portent aussi un badge (par exemple le nombre de modules épinglés). Un clic sur une section l'affiche à droite, avec son titre et, parfois, une phrase de description. Une seule section est affichée à la fois.
+
+En bas de l'écran, une barre commune à toutes les sections indique l'état de vos modifications :
+
+* tant que rien n'est modifié : « Aucune modification en attente » ;
+* dès qu'une valeur change : « 1 modification non enregistrée · » suivi du nom de la section (« N modifications non enregistrées » au pluriel), puis un lien « Annuler » qui rétablit les valeurs ; la section modifiée est marquée dans la liste.
+
+Le bouton \[Enregistrer] est unique, à droite de cette barre : il enregistre toutes les sections de l'écran, pas seulement celle qui est affichée. Certains écrans ajoutent un second bouton à côté, par exemple \[Charger les valeurs par défaut] ou \[Tester].

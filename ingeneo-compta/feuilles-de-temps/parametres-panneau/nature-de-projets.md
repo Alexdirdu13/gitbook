@@ -37,7 +37,9 @@ Sur chaque ligne, vous disposez d'un pictogramme « Crayon » qui ouvre la fiche
 
 En bas de la liste, le bouton **\[Nouveau]** ouvre une fiche vierge et le bouton **\[Supprimer]** porte sur les natures que vous avez cochées.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), dont « Informations générales », décrite ici.
 
 <figure><img src="../../.gitbook/assets/12-cm90-11-informations-generales.png" alt="Nature de Projets, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 

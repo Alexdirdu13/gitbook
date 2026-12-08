@@ -22,7 +22,7 @@ L'écran présente la liste des journaux du dossier, une ligne par journal. Les 
 
 Au-dessus de la liste se trouvent la barre « Rechercher un journal… » et les boutons \[Filtres], \[Vue] et \[Exporter] ; il n'y a pas de bouton \[Filtres spéciaux]. Aucun critère n'est actif à l'ouverture : la totalité des journaux du dossier est donc affichée à l'ouverture de l'écran (22 journaux sur le dossier relevé).
 
-Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne. Sous la liste, le lien « Sélectionner la page » sélectionne toutes les lignes affichées et le lien « Tout sélectionner (22) » étend la sélection à toutes les pages (le nombre entre parenthèses est celui des journaux de la liste). Tant qu'une ligne est sélectionnée, un bandeau « 1 journal sélectionné », avec le lien « Tout désélectionner » et le bouton \[Supprimer], remplace le bouton de création.
+Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne. Sous la liste, le lien « Sélectionner la page » sélectionne toutes les lignes affichées et le lien « Tout sélectionner (22) » étend la sélection à toutes les pages (le nombre entre parenthèses est celui des journaux de la liste). Tant qu'une ligne est sélectionnée, un bandeau « 1 journal sélectionné », avec le bouton \[Supprimer] et une croix « × », apparaît au-dessus du pied de l'écran ; le bouton de création reste affiché. La croix, comme la touche Échap, annule la sélection.
 
 Au survol d'une ligne, le pictogramme « Autres actions » (trois points verticaux) apparaît à droite de la ligne. Il ouvre trois entrées : « Modifier », qui ouvre la fiche du journal, « Dupliquer », qui prépare la création d'un nouveau journal à partir de celui-ci, et « Supprimer ».
 
@@ -34,11 +34,11 @@ bouton **\[Supprimer]**
 
 Il se trouve dans le bandeau de sélection. Il supprime en une seule fois tous les journaux que vous avez sélectionnés dans la liste.
 
-La fiche d'un journal est organisée en deux rubriques, présentées dans cet ordre : « Informations générales » et « Propriétés ».
+La fiche d'un journal est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), présentées dans cet ordre : « Informations générales » (« Code, libellé, contrepartie, type ») et « Propriétés » (« Échéances, quantités, affichage »).
 
-Le logiciel gère d'autres paramètres de journal, qui concernent la saisie comptable elle-même : ils ne sont pas proposés sur l'écran relevé (panneau ouvert depuis la Gestion commerciale) : la rubrique « Saisie » est présente dans la page mais masquée. Les deux rubriques sont des cartes l'une sous l'autre, avec le bouton \[Enregistrer] en bas à droite de l'écran.
+Le logiciel gère d'autres paramètres de journal, qui concernent la saisie comptable elle-même : ils ne sont pas proposés sur l'écran relevé (panneau ouvert depuis la Gestion commerciale) : la section « Saisie » est présente dans la page mais masquée. Le bouton \[Enregistrer] se trouve en bas à droite de l'écran, et la barre commune du bas indique « Aucune modification en attente » tant que vous n'avez rien changé.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm609-11-informations-generales.png" alt="Journaux, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -50,7 +50,7 @@ Le logiciel gère d'autres paramètres de journal, qui concernent la saisie comp
 | 4. **Intitulé**               | Ce champ n'est pas saisissable ; c'est le logiciel qui l'alimente avec l'intitulé du compte de contrepartie, sur 20 caractères au maximum.                                                                                                                                                                                                                                                                                     |
 | 5. **Type de journal**        | Le type d'un journal indique la nature des opérations qui y seront saisies. La liste déroulante vous propose : **Achat**, **Vente**, **OD**, **Banque**, **Caisse**, **Reprise de balance**, **Divers** et **A-nouveaux**. Elle est vide sur la fiche d'un nouveau journal, et reste sélectionnable sur un journal déjà enregistré.                                                                                            |
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/18-cm609-12-proprietes.png" alt="Journaux, Rubrique « Propriétés »"><figcaption><p>Rubrique « Propriétés »</p></figcaption></figure>
 
@@ -59,7 +59,7 @@ Le logiciel gère d'autres paramètres de journal, qui concernent la saisie comp
 | 1. **Gérer les quantités**        | Interrupteur désactivé sur la fiche d'un nouveau journal.                                                                             |
 | 2. **Nombre de champs de saisie** | Deux choix vous sont proposés, **1 champ** et **2 champs**. Ils déterminent le nombre de quantités saisissables par ligne d'écriture. |
 
-Ce choix n'apparaît que si vous avez activé l'interrupteur « Gérer les quantités » : sur un journal qui ne gère pas les quantités, la rubrique ne comporte que l'interrupteur.
+Ce choix n'apparaît que si vous avez activé l'interrupteur « Gérer les quantités » : sur un journal qui ne gère pas les quantités, la section ne comporte que l'interrupteur.
 
 bouton **\[Enregistrer]**
 

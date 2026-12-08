@@ -121,6 +121,8 @@ Placé à côté du précédent. Il **écrit en dehors de cette fiche** : il cr�
 
 <figure><img src="../../.gitbook/assets/5-cm1023-13-informations-sur-les-titres.png" alt="Actionnaires - personnes physiques, Rubrique « Informations sur les titres »"><figcaption><p>Rubrique « Informations sur les titres »</p></figcaption></figure>
 
+Le pourcentage de détention se calcule à partir du nombre de titres de la société. Lorsque ce nombre n'est pas renseigné dans la fiche société, un bandeau jaune s'affiche en tête de la rubrique : _« Le nombre de titres de la société n'est pas renseigné (Identité ▸ Fiche société) : le pourcentage de détention ne peut pas être calculé. Tant qu'il manque, cet actionnaire n'apparaît pas dans le détail du capital de la liasse fiscale (2033F). »_
+
 Cette rubrique est identique à celle de l'option « Actionnaires - personnes morales ».
 
 | Champ                                                           | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |

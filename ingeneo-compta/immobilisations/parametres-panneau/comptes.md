@@ -8,15 +8,15 @@
 **En bref** — Cet écran paramètre les racines et numéros de comptes nécessaires aux écritures du module : classement des immobilisations, amortissements, sorties, subventions, emprunts, crédits-bails et contrats de location.
 
 * Pour partir du paramétrage prévu par le logiciel : bouton \[Charger les valeurs par défaut], contrôlez les numéros en gris et en italique, puis bouton \[Enregistrer].
-* Renseigner les cinq racines obligatoires de la rubrique « Classement des immobilisations », plusieurs racines se séparant par un point-virgule (par exemple 21;24).
+* Renseigner les cinq racines obligatoires de la section « Classement des immobilisations », plusieurs racines se séparant par un point-virgule (par exemple 21;24).
 * Pour créer un compte manquant : bouton \[+] à droite de la zone, ou pictogramme « Loupe » pour le rechercher dans le plan comptable.
 {% endhint %}
 
-Cette option permet de paramétrer toutes les racines et tous les numéros de comptes nécessaires à la génération des écritures comptables issues du module. Vous arrivez directement sur le formulaire, organisé en huit rubriques ; il n'y a pas de liste.
+Cette option permet de paramétrer toutes les racines et tous les numéros de comptes nécessaires à la génération des écritures comptables issues du module. Vous arrivez directement sur le formulaire, organisé en huit [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche ; il n'y a pas de liste. Une seule section est affichée à la fois.
 
 <figure><img src="../../.gitbook/assets/15-cm219.jpg" alt="Écran Comptes"><figcaption><p>Écran « Comptes » de la nouvelle interface</p></figcaption></figure>
 
-Les cinq racines de la première rubrique sont les seuls champs obligatoires de l'écran : ce sont elles qui permettent au logiciel de reconnaître la catégorie d'une immobilisation d'après son numéro de compte. Les cinquante-huit autres champs sont facultatifs, et un champ laissé vide signifie simplement que le logiciel ne proposera rien à sa place.
+Les cinq racines de la première section sont les seuls champs obligatoires de l'écran : ce sont elles qui permettent au logiciel de reconnaître la catégorie d'une immobilisation d'après son numéro de compte. Les cinquante-huit autres champs sont facultatifs, et un champ laissé vide signifie simplement que le logiciel ne proposera rien à sa place.
 
 ## Les trois formes de saisie de l'écran
 
@@ -30,7 +30,7 @@ Une **liste**, enfin, pour les deux journaux de l'écran, avec à sa droite le l
 
 Un numéro affiché en gris et en italique n'est pas une valeur enregistrée : c'est une valeur que le logiciel vous propose et qui n'existe pas dans votre plan comptable, comme l'explique le paragraphe k).
 
-## Rubrique « Classement des immobilisations »
+## Section « Classement des immobilisations »
 
 Elle s'ouvre sur la phrase « Indiquez les racines de compte de chaque catégorie d'immobilisations : », et c'est bien de cela qu'il s'agit : chaque catégorie du bilan reçoit sa ou ses racines, et le logiciel en déduit la catégorie de chacune de vos immobilisations.
 
@@ -46,7 +46,7 @@ Elle s'ouvre sur la phrase « Indiquez les racines de compte de chaque catégori
 
 Ces cinq racines sont obligatoires.
 
-## Rubrique « Racines et numéros de comptes par défaut »
+## Section « Racines et comptes par défaut »
 
 Elle s'ouvre sur la phrase « Pour éviter les erreurs d'affectation de numéros de compte, vous pouvez indiquer les racines de comptes ou les comptes à utiliser dans les fiches immobilisations : » et se lit en trois temps, annoncés par trois sous-titres.
 
@@ -85,7 +85,7 @@ Sous **« Amortissement fiscal »**, trois couples racine et compte :
 
 **Compte de provision dérogatoire par défaut**
 
-## Rubrique « Traitements sur immobilisations »
+## Section « Traitements »
 
 Elle réunit les comptes des trois traitements que vous pouvez conduire sur une immobilisation déjà enregistrée, chacun sous son sous-titre.
 
@@ -119,7 +119,7 @@ Sous **« Sortie d'immobilisation »**, la racine commune aux produits de cessio
 
 **Compte de TVA à reverser (sortie)**
 
-## Rubrique « Subventions d'investissements »
+## Section « Subventions d'investissement »
 
 Trois couples racine et compte par défaut.
 
@@ -135,14 +135,14 @@ Trois couples racine et compte par défaut.
 
 **Compte de quotes-parts de subventions virées au compte de résultat par défaut**
 
-## Rubrique « Autres paramètres »
+## Section « Autres paramètres »
 
 | Champ                                   | Ce qu'il faut savoir                                                                                                                            |
 | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Report à nouveau**                    | Le compte de report à nouveau.                                                                                                                  |
 | **Journal d'intégration des écritures** | Le journal dans lequel le logiciel passe les écritures produites par le module. La liste propose les journaux d'opérations diverses du dossier. |
 
-## Rubrique « Emprunts »
+## Section « Emprunts »
 
 Les comptes des écritures d'emprunt.
 
@@ -166,7 +166,7 @@ Les comptes des écritures d'emprunt.
 
 **Compte de TVA**
 
-## Rubrique « Crédits-bails »
+## Section « Crédits-bails »
 
 Les comptes des écritures de crédit-bail : les loyers, selon que le bien est mobilier ou immobilier, puis les charges annexes.
 
@@ -184,11 +184,11 @@ Les comptes des écritures de crédit-bail : les loyers, selon que le bien est m
 
 **Compte de TVA**
 
-## Rubrique « Contrats de location »
+## Section « Contrats de location »
 
-Elle demande exactement les mêmes sept informations que la rubrique « Crédits-bails », dans le même ordre — mais pour les contrats de location, dont les loyers ne se comptabilisent pas dans les mêmes comptes.
+Elle demande exactement les mêmes sept informations que la section « Crédits-bails », dans le même ordre — mais pour les contrats de location, dont les loyers ne se comptabilisent pas dans les mêmes comptes.
 
-Prenez garde, en saisissant, à la rubrique dans laquelle vous vous trouvez : trois rubriques de cet écran demandent un « Compte d'assurance » et un « Compte de TVA », et rien ne les distingue que la rubrique qui les contient.
+Prenez garde, en saisissant, à la section dans laquelle vous vous trouvez : trois sections de cet écran demandent un « Compte d'assurance » et un « Compte de TVA », et rien ne les distingue que la section qui les contient.
 
 ## Bouton \[Enregistrer]
 

@@ -34,7 +34,7 @@ Placé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un no
 
 bouton **\[Supprimer]**
 
-Il apparaît dans le bandeau de sélection, au bas de l'écran, dès qu'une ligne est sélectionnée (le bandeau indique le nombre de scénarios sélectionnés et remplace alors le bouton de création). Il supprime les scénarios sélectionnés dans la liste.
+Il apparaît dans le bandeau de sélection, au-dessus du pied de l'écran, dès qu'une ligne est sélectionnée (le bandeau indique le nombre de scénarios sélectionnés et porte une croix « × » qui annule la sélection, comme la touche Échap ; le bouton de création reste affiché). Il supprime les scénarios sélectionnés dans la liste.
 
 ## Rubrique « Informations générales »
 

@@ -11,15 +11,19 @@
 * Pour choisir la banque proposée par défaut : liste « Banque par défaut », puis bouton \[Enregistrer].
 {% endhint %}
 
-La page « Multimodules » est ainsi nommée car elle rassemble des paramètres utilisés par plusieurs modules du logiciel. Le logiciel affiche d'ailleurs cette phrase en tête de l'écran : « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
+La page « Multimodules » est ainsi nommée car elle rassemble des paramètres utilisés par plusieurs modules du logiciel. Le logiciel affiche d'ailleurs cette phrase en tête de la section « Devise et banque » : « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
 
 <figure><img src="../../.gitbook/assets/34-cm205.jpg" alt="Écran Multimodules"><figcaption><p>Écran « Multimodules » de la nouvelle interface</p></figcaption></figure>
 
 Ce que vous modifiez ici est donc pris en compte immédiatement ailleurs : un paramètre modifié depuis la banque l'est aussi pour la comptabilité, la facturation ou les feuilles de temps. La plupart de ces paramètres n'ont pas de rapport direct avec la banque ; seuls l'identifiant créancier SEPA et la banque par défaut lui sont propres.
 
-L'écran se compose de deux rubriques. Les champs suivis d'un astérisque sont obligatoires.
+Les champs suivis d'un astérisque sont obligatoires.
 
-## Rubrique « Paramètres - Informations relevant de plusieurs modules »
+Six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) se partagent l'écran, listées à gauche : « Devise et banque » (devise locale, banque, prélèvements SEPA), « Formats » (décimales, numéros de compte, éditions), « Référentiel comptable » (plan de comptes de référence), « Options de gestion » (analytique, établissements, quantités), « Échéances » (gestion et délais de règlement) et « Fiscalité » (type de revenus et mode d'imposition). Une seule section est affichée à la fois.
+
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
+
+Les champs ci-dessous se répartissent entre ces cinq sections.
 
 <figure><img src="../../.gitbook/assets/34-cm379-11-parametres-informations-relevant-de-plusieurs-modu.png" alt="Multimodules, Rubrique « Paramètres - Informations relevant de plusieurs modules »"><figcaption><p>Rubrique « Paramètres - Informations relevant de plusieurs modules »</p></figcaption></figure>
 
@@ -38,14 +42,16 @@ L'écran se compose de deux rubriques. Les champs suivis d'un astérisque sont o
 | **Banque par défaut**                                                                                | Choisissez, parmi les banques de votre société, celle que le logiciel proposera par défaut. La liste reprend les banques créées dans le menu « Fichiers », sous-option « Banques ».                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | <p><strong>Corps des textes dans les éditions</strong><br><em>Obligatoire</em></p>                   | Ce paramètre détermine la taille d'affichage des textes standards dans les éditions ; sa valeur doit être comprise entre 8 et 18.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-## Rubrique « Type de revenus et mode d'imposition »
+## Section « Fiscalité »
+
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
 
 <figure><img src="../../.gitbook/assets/34-cm379-12-type-de-revenus-et-mode-d-imposition.png" alt="Multimodules, Rubrique « Type de revenus et mode d&#x27;imposition »"><figcaption><p>Rubrique « Type de revenus et mode d'imposition »</p></figcaption></figure>
 
-Cette rubrique s'ouvre sur un avertissement affiché en rouge : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. » Autrement dit, ce choix ne concerne pas seulement l'exercice sur lequel vous travaillez.
+Cette section s'ouvre sur un avertissement affiché en rouge : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. » Autrement dit, ce choix ne concerne pas seulement l'exercice sur lequel vous travaillez.
 
 **Type de revenus et mode d'imposition** \* : choisissez le régime de la société gérée. La liste propose : « Bénéfices Agricoles », « Bénéfices Industriels et Commerciaux / Impôts sur le Revenu », « Bénéfices Industriels et Commerciaux / Impôts sur les Sociétés », « Bénéfices Non Commerciaux », « Non imposable », « Nouvelle-Calédonie », « Revenus Fonciers », « Revenus Fonciers Professionnels » et « Revenus Fonciers professionnels et non professionnels ».
 
 bouton **\[Enregistrer]**
 
-Il enregistre les deux rubriques. C'est le seul bouton de l'écran : il n'y a ni bouton de retour, ni bouton d'annulation. Pour quitter sans enregistrer, passez par le menu — le logiciel ne vous avertit pas que vous perdez vos modifications.
+Il enregistre toutes les sections de l'écran. C'est le seul bouton de l'écran : il n'y a ni bouton de retour, ni bouton d'annulation. Pour quitter sans enregistrer, passez par le menu — le logiciel ne vous avertit pas que vous perdez vos modifications.

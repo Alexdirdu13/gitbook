@@ -15,9 +15,9 @@ Les traitements effectués dans l'exercice clôturé sont les mêmes que dans la
 
 ## Accès à la clôture
 
-Ouvrez la fiche du dossier annuel à clôturer depuis le menu « Dossiers annuels », puis cliquez sur bouton **\[Clôturer]** en bas de la fiche. Le logiciel ouvre la fenêtre « Clôture », qui rappelle en tête la société gérée concernée.
+Ouvrez la fiche du dossier annuel à clôturer depuis le panneau « Dossiers annuels » de la société (pictogramme de dossier de la cellule « Code client », dans « Sociétés gérées »), puis cliquez sur bouton **\[Clôturer]** en bas de la fiche. Le logiciel ouvre la fenêtre « Clôture », qui rappelle en tête la société gérée concernée.
 
-Ce bouton n'est présent que sur un dossier annuel non clôturé : sur un dossier déjà clos, la fiche ne conserve que bouton **\[Enregistrer]** ; pour revenir à la liste, utilisez la flèche « Revenir en arrière » placée à gauche du fil d'Ariane.
+Ce bouton n'est présent que sur un dossier annuel non clôturé : sur un dossier déjà clos, la fiche ne conserve que bouton **\[Enregistrer]** ; pour la quitter, utilisez la croix du panneau, qui ferme le panneau tout entier (fiche et liste).
 
 ## Rubrique « Dossier annuel de réouverture »
 
@@ -84,7 +84,7 @@ bouton **\[Valider]** : lance la clôture.
 
 bouton **\[Fermer]** : referme la fenêtre sans rien clôturer. La croix en haut à droite de la fenêtre a le même effet.
 
-Une fois le dossier annuel clôturé, sa fiche évolue : la rubrique « Dates » se complète des zones **Date de clôture :** et **Clôturé par :**, les dates ne sont plus modifiables, et les boutons de clôture et de fusion ne sont plus proposés.
+Une fois le dossier annuel clôturé, sa fiche évolue : la section « Dates » de la fiche se complète des zones **Date de clôture :** et **Clôturé par :**, les dates ne sont plus modifiables, et les boutons de clôture et de fusion ne sont plus proposés.
 
 Le dossier clôturé cesse d'être le dossier annuel en cours. Comme aucun exercice n'est créé pour prendre la suite, pensez à désigner le dossier annuel sur lequel vos utilisateurs doivent être positionnés par défaut.
 
@@ -92,4 +92,4 @@ Le dossier clôturé cesse d'être le dossier annuel en cours. Comme aucun exerc
 
 La fiche d'un dossier annuel non clôturé propose aussi bouton **\[Clôturer sans traitement]**, qui ouvre une fenêtre différente et beaucoup plus courte, sans aucune rubrique ni aucune question.
 
-La clôture sans réouverture est une vraie clôture : elle valide les écritures, supprime les lettrages partiels et purge ce qui doit l'être. La clôture sans traitement, elle, se contente de passer le dossier en dossier clos sans effectuer aucune opération. Elle est décrite dans l'aide du menu « Dossiers annuels ».
+La clôture sans réouverture est une vraie clôture : elle valide les écritures, supprime les lettrages partiels et purge ce qui doit l'être. La clôture sans traitement, elle, se contente de passer le dossier en dossier clos sans effectuer aucune opération. Elle est décrite dans la page « Dossiers annuels » de l'aide.

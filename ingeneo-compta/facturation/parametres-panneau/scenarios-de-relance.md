@@ -25,9 +25,9 @@ La liste présente deux colonnes, toutes deux triables : **Libellé** et **Descr
 
 Au-dessus de la liste, la barre « Rechercher un scénario de relance… » permet de retrouver un scénario par saisie, et le bouton \[Filtres] de poser des critères sur les colonnes ; à l'extrémité droite, le bouton \[Vue] permet de gérer vos vues et de choisir les colonnes affichées, et le bouton \[Exporter] ouvre le menu d'édition de la liste. Il n'y a pas de menu de filtres spéciaux.
 
-Un clic sur une ligne la sélectionne ; un second clic la désélectionne. Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les scénarios de la page ou tous les scénarios. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran : il indique le nombre de scénarios sélectionnés, remplace le bouton de création et porte le bouton \[Supprimer]. En dernière colonne de chaque ligne, un pictogramme « Autres actions » (trois points) ouvre un menu à trois entrées : « Modifier », qui ouvre la fiche du scénario, « Dupliquer » et « Supprimer ».
+Un clic sur une ligne la sélectionne ; un second clic la désélectionne. Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les scénarios de la page ou tous les scénarios. Dès qu'une ligne est sélectionnée, une barre de sélection apparaît au-dessus du pied de l'écran : elle indique le nombre de scénarios sélectionnés, laisse affiché le bouton de création, porte le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi). En dernière colonne de chaque ligne, un pictogramme « Autres actions » (trois points) ouvre un menu à trois entrées : « Modifier », qui ouvre la fiche du scénario, « Dupliquer » et « Supprimer ».
 
-bouton **\[Créer un scénario de relance]**, en bas à droite de l'écran, ouvre une fiche vierge. bouton **\[Supprimer]**, dans le bandeau de sélection, porte sur les scénarios sélectionnés.
+bouton **\[Créer un scénario de relance]**, en bas à droite de l'écran, ouvre une fiche vierge. bouton **\[Supprimer]**, dans la barre de sélection, porte sur les scénarios sélectionnés.
 
 ## Menu « Filtres »
 

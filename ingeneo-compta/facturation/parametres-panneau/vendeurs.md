@@ -36,15 +36,15 @@ Placé en bas à droite de l'écran, hors de la liste, il ouvre une fiche vierge
 
 bouton **\[Supprimer]**
 
-Dès qu'une ligne est sélectionnée, un bandeau de sélection remplace la barre du bas et porte le bouton \[Supprimer], qui supprime les vendeurs sélectionnés.
+Dès qu'une ligne est sélectionnée, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer la barre du bas : elle porte le bouton \[Supprimer], qui supprime les vendeurs sélectionnés, et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 bouton **\[Archiver]**
 
-Le bouton \[Archiver] figure dans le bandeau de sélection, à côté de \[Supprimer], et non plus au bas de la liste.
+Le bouton \[Archiver] figure dans la barre de sélection, à côté de \[Supprimer], et non plus au bas de la liste.
 
 ## La fiche d'un vendeur
 
-La fiche comporte une seule rubrique, « Informations générales », et trois champs. La fiche se termine par le bouton **\[Enregistrer]**. Pour revenir à la liste, utilisez le chevron « Retour » à gauche de la barre d'onglets du panneau Paramètres.
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md). À la création, elle ne comporte que la section « Informations générales », avec trois champs. La fiche se termine par le bouton **\[Enregistrer]**. Pour revenir à la liste, utilisez le chevron « Retour » à gauche de la barre d'onglets du panneau Paramètres.
 
 | Champ      | Ce qu'il faut savoir      |
 | ---------- | ------------------------- |

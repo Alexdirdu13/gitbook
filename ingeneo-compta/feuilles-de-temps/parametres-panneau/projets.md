@@ -36,11 +36,11 @@ Dans la barre située au-dessus de la liste, le bouton **\[Vue]** ouvre le menu 
 
 En bas à droite de l'écran, le bouton **\[Créer un projet]** ouvre une fiche vierge.
 
-## Rubrique « Informations générales »
+## Les sections de la fiche
 
 <figure><img src="../../.gitbook/assets/12-cm61-11-informations-generales.png" alt="Projets, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-La fiche d'un projet ne comporte que cette seule rubrique.
+La fiche d'un projet est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, nature, descriptif), « Client » (client du projet) et « Historique » (création, clôture). Le **Libellé**, la **Nature de projet** et le **Descriptif** relèvent de la première ; le **Code client** et la **Raison sociale**, de la section « Client » ; **Créé le** et **Par**, de la section « Historique ». Les boutons \[Clôturer] et \[Enregistrer] se trouvent hors des sections.
 
 | Champ                   | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

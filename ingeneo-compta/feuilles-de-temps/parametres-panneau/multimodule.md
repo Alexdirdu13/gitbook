@@ -15,11 +15,15 @@ L'option « Multimodule » est ainsi nommée parce qu'elle rassemble des paramè
 
 <figure><img src="../../.gitbook/assets/12-multimodule.jpg" alt="Écran Multimodule"><figcaption><p>Écran « Multimodule » de la nouvelle interface</p></figcaption></figure>
 
-Le logiciel vous le rappelle en tête de l'écran : « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
+Le logiciel vous le rappelle en tête de la section « Devise et banque » : « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
 
 Les champs dont le libellé porte un astérisque sont obligatoires.
 
-## Rubrique « Paramètres - Informations relevant de plusieurs modules »
+Six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) se partagent l'écran, listées à gauche : « Devise et banque » (devise locale, banque, prélèvements SEPA), « Formats » (décimales, numéros de compte, éditions), « Référentiel comptable » (plan de comptes de référence), « Options de gestion » (analytique, établissements, quantités), « Échéances » (gestion et délais de règlement) et « Fiscalité » (type de revenus et mode d'imposition). Une seule section est affichée à la fois.
+
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
+
+Les champs ci-dessous se répartissent entre ces cinq sections.
 
 <figure><img src="../../.gitbook/assets/12-cm379-11-parametres-informations-relevant-de-plusieurs-modu.png" alt="Multimodule, Rubrique « Paramètres - Informations relevant de plusieurs modules »"><figcaption><p>Rubrique « Paramètres - Informations relevant de plusieurs modules »</p></figcaption></figure>
 
@@ -37,11 +41,13 @@ Les champs dont le libellé porte un astérisque sont obligatoires.
 | **Banque par défaut**                                    | Choisissez, parmi les banques enregistrées dans le dossier, celle que le logiciel proposera par défaut. La liste ne contient que ces banques : tant qu'aucune n'a été créée, elle ne propose que l'entrée « Sélectionnez ».                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | **Corps des textes dans les éditions**                   | Ce paramètre détermine la taille d'affichage des textes standards dans les éditions ; sa valeur doit être comprise entre 8 et 18.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-## Rubrique « Type de revenus et mode d'imposition »
+## Section « Fiscalité »
+
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
 
 <figure><img src="../../.gitbook/assets/12-cm379-12-type-de-revenus-et-mode-d-imposition.png" alt="Multimodule, Rubrique « Type de revenus et mode d&#x27;imposition »"><figcaption><p>Rubrique « Type de revenus et mode d'imposition »</p></figcaption></figure>
 
-Le logiciel affiche en tête de rubrique l'avertissement suivant : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
+Le logiciel affiche en tête de la section l'avertissement suivant : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
 
 **Type de revenus et mode d'imposition** : indiquez à quel régime est soumise la société gérée. La liste propose les bénéfices agricoles, les bénéfices industriels et commerciaux selon qu'ils relèvent de l'impôt sur le revenu ou de l'impôt sur les sociétés, les bénéfices non commerciaux, les revenus fonciers professionnels ou non, ainsi que les cas « Non imposable » et « Nouvelle-Calédonie ». Cette information est capitale dans plusieurs modules.
 

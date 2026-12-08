@@ -45,7 +45,7 @@ Ces commandes n'apparaissent que si vos droits vous y autorisent.
 
 ## La fiche d'un poste
 
-La fiche tient dans une seule rubrique, intitulée « Poste ».
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, tête de groupe, descriptif) et « Historique » (création). Les champs ci-dessous sont ceux de la section « Informations générales » ; la section « Historique » porte **Créé le** et **par**.
 
 | Champ                                                   | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                            |
 | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -53,7 +53,7 @@ La fiche tient dans une seule rubrique, intitulée « Poste ».
 | **Tête de groupe de travail**                           | Activez ou désactivez l'interrupteur — c'est la valeur que reprend la colonne **Tête de groupe** de la liste. Un pictogramme d'information vous rappelle qu'« _Il doit exister au moins une tête de groupe._ ». Lorsque le poste que vous ouvrez est le seul à porter cette qualité, le logiciel verrouille l'interrupteur : vous ne pouvez pas la lui retirer. |
 | **Descriptif**                                          | Une zone de commentaire libre.                                                                                                                                                                                                                                                                                                                                  |
 
-Sur un poste existant, le logiciel rappelle enfin **Créé le :** et **par :**. Ces deux zones ne se modifient pas.
+Dans la section « Historique », le logiciel rappelle enfin **Créé le** et **par**. Ces deux zones ne se modifient pas.
 
 bouton **\[Enregistrer]**
 

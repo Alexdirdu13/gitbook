@@ -18,7 +18,7 @@ Cette option vous donne accès aux journaux comptables du dossier annuel. Ce son
 
 Le fichier des journaux est celui de la comptabilité : il est commun à tous les modules qui l'exposent, et un journal créé ici est aussitôt disponible partout ailleurs. Vous y accédez par le panneau « Paramètres », rubrique « Données », sous-groupe « Dossier et comptabilité », option « Journaux ». Le module des immobilisations a besoin d'un journal d'opérations diverses pour comptabiliser ses écritures : c'est celui que vous désignez dans le panneau « Paramètres », rubrique « Immobilisations », option « Comptes », à sa rubrique « Autres paramètres ». Cette option vous évite de changer de module pour le créer ou le corriger.
 
-Depuis les immobilisations, la fiche d'un journal ne présente que ce qui est utile hors de la comptabilité : deux rubriques sur trois, et un seul paramètre de la rubrique « Propriétés ». Les options de saisie en journal, elles, se règlent depuis le module « Comptabilité ». Le paragraphe f) vous dit précisément ce qui ne s'affiche pas ici, pour que vous ne le cherchiez pas.
+Depuis les immobilisations, la fiche d'un journal ne présente que ce qui est utile hors de la comptabilité : deux sections sur trois, et un seul paramètre de la section « Propriétés ». Les options de saisie en journal, elles, se règlent depuis le module « Comptabilité ». Le paragraphe f) vous dit précisément ce qui ne s'affiche pas ici, pour que vous ne le cherchiez pas.
 
 ## La liste des journaux
 
@@ -36,11 +36,11 @@ Selon les droits qui vous sont accordés, ces commandes et les boutons de bas de
 
 ## Bouton \[Nouveau]
 
-Il ouvre une fiche vierge, dont les rubriques sont décrites ci-dessous.
+Il ouvre une fiche vierge, qui remplace la liste dans le panneau. Elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois ; celles qui vous sont présentées, « Informations générales » (code, libellé, contrepartie, type) et « Propriétés » (échéances, quantités, affichage), sont décrites ci-dessous.
 
 Sachez qu'à la création, le logiciel active d'emblée les options de saisie du journal : les accélérateurs de saisie, la reprise de l'intitulé du compte dans le libellé de l'écriture, la réplication du libellé d'une ligne à la suivante et le contrôle des doublons. Ces options ne s'affichent pas depuis les immobilisations : si le journal que vous créez ici est destiné à être saisi à la main en comptabilité, faites-les revoir depuis le module « Comptabilité ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 | Champ                                                              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -55,9 +55,9 @@ Deux points à connaître sur ce champ.
 1. La liste des types proposés est plus courte que celle des types affichés dans la colonne « Type de journal ». Vous pouvez ainsi rencontrer dans la liste un journal de type « Situation », qui ne figure pas dans le choix : ces journaux sont créés par le logiciel lorsqu'un dossier de révision de type « Situation » est ouvert, et non par vous. Leur libellé et leur type sont alors verrouillés dans la fiche. Il en va de même des à-nouveaux temporaires.
 2. Le type d'un journal déjà créé reste modifiable, mais le logiciel s'y oppose quand le journal est engagé ailleurs. Il vous répond alors, selon le cas, « Vous ne pouvez pas changer le type de journal d'un journal de caisse possédant un paramétrage de caisse. », la même phrase pour un journal de banque, ou « Vous ne pouvez pas changer le type de journal d'un journal de situation possédant un paramétrage sur un dossier de révision. »
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
-Depuis les immobilisations, cette rubrique ne présente qu'un seul paramètre.
+Depuis les immobilisations, cette section ne présente qu'un seul paramètre.
 
 | Champ                          | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -68,7 +68,7 @@ Depuis les immobilisations, cette rubrique ne présente qu'un seul paramètre.
 
 Le journal porte d'autres paramètres, que cette option ne vous montre pas : ils ne concernent que la saisie des écritures à la main, et se règlent depuis le module « Comptabilité », sur la même fiche. Ne les cherchez donc pas ici, et ne vous étonnez pas de les voir décrits dans l'aide de la comptabilité.
 
-Il s'agit de la rubrique « Saisie » en entier — activation des accélérateurs de saisie, contrepartie automatique, reprise de l'intitulé du compte dans le libellé, réplication du libellé de la première ligne, contrôle des doublons et liste des racines de comptes interdites —, du champ « Type des écritures » de la rubrique « Informations générales », et des six autres paramètres de la rubrique « Propriétés » : gestion des échéances, gestion des devises, affichage du numéro d'écriture, du numéro de mouvement et du type d'écriture, et interdiction du journal.
+Il s'agit de la section « Saisie » en entier — activation des accélérateurs de saisie, contrepartie automatique, reprise de l'intitulé du compte dans le libellé, réplication du libellé de la première ligne, contrôle des doublons et liste des racines de comptes interdites —, du champ « Type des écritures » de la section « Informations générales », et des six autres paramètres de la section « Propriétés » : gestion des échéances, gestion des devises, affichage du numéro d'écriture, du numéro de mouvement et du type d'écriture, et interdiction du journal.
 
 Ces paramètres continuent de s'appliquer : les masquer ne les désactive pas.
 

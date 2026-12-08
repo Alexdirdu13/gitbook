@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran gère les journaux de comptabilisation, partagés avec les autres modules : code, libellé, compte de contrepartie, type de journal et gestion des quantités.
 
-* Pour créer un journal : bouton \[Nouveau], saisissez « Code » et « Libellé du journal », choisissez le « Type de journal », puis bouton \[Enregistrer].
+* Pour créer un journal : bouton \[Créer un journal], saisissez « Code » et « Libellé du journal », choisissez le « Type de journal », puis bouton \[Enregistrer].
 * Pour quitter la fiche sans enregistrer : bouton \[Retour].
 {% endhint %}
 
@@ -23,7 +23,7 @@ En haut de la colonne de gauche, vous disposez d'une case à cocher qui sélecti
 
 Sur chaque ligne, vous disposez d'une case à cocher « Sélectionner », du pictogramme « Crayon » qui ouvre la fiche du journal en modification, du pictogramme « Croix » qui le supprime et du pictogramme « Ajout » qui le duplique. Ces trois commandes sont proposées sur toutes les lignes, y compris sur les journaux structurants du dossier tels que le journal d'à-nouveaux ou le journal de banque : le logiciel ne les distingue pas des autres à l'écran.
 
-bouton **\[Nouveau]**
+bouton **\[Créer un journal]**
 
 Ouvre la fiche de création d'un journal, tous les champs vides.
 
@@ -31,9 +31,9 @@ bouton **\[Supprimer]**
 
 Supprime les journaux que vous avez cochés dans la liste.
 
-La fiche d'un journal, en création comme en modification, présente deux rubriques depuis le module Banque : « Informations générales » et « Propriétés ».
+La fiche d'un journal, en création comme en modification, est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md). Depuis le module Banque, deux sections sont proposées dans la liste de gauche : « Informations générales » et « Propriétés ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/34-cm376-11-informations-generales.png" alt="Journaux, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -45,7 +45,7 @@ La fiche d'un journal, en création comme en modification, présente deux rubriq
 | 4. **Intitulé**               | L'intitulé du compte de contrepartie. Ce champ est présenté en grisé : il est restitué par le logiciel et ne se saisit pas.                                                                                                                                                                                                                            |
 | 5. **Type de journal**        | Il indique la nature des opérations enregistrées dans le journal. Choisissez dans la liste : **Achat**, **Vente**, **OD**, **Banque**, **Caisse**, **Reprise de balance**, **Divers** ou **A-nouveaux**. Le choix du type ne fait apparaître ni disparaître aucun champ de la fiche.                                                                   |
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/34-cm376-12-proprietes.png" alt="Journaux, Rubrique « Propriétés »"><figcaption><p>Rubrique « Propriétés »</p></figcaption></figure>
 
@@ -66,7 +66,7 @@ Le pictogramme « Entonnoir » ouvre la fenêtre « Filtres », qui vous permet 
 
 Chaque critère se compose d'un opérateur et d'une valeur, que vous pouvez combiner par « Et » ou « Ou » avec un second couple. La fenêtre offre cinq boutons : bouton **\[Filtrer]** applique les critères à la liste, bouton **\[Mémoriser les paramètres]** conserve la sélection de critères, bouton **\[Charger les paramètres]** la rappelle, bouton **\[Vider les filtres]** efface les critères saisis et bouton **\[Fermer]** referme la fenêtre.
 
-Vous remarquerez que certains de ces critères portent sur des paramètres de saisie du journal — mode de saisie, modèles d'écriture, gestion des échéances, gestion des devises, comptes interdits. Ces paramètres existent bien, mais la rubrique qui les porte n'est pas affichée depuis le module Banque : ils se renseignent depuis le module de comptabilité.
+Vous remarquerez que certains de ces critères portent sur des paramètres de saisie du journal — mode de saisie, modèles d'écriture, gestion des échéances, gestion des devises, comptes interdits. Ces paramètres existent bien, mais la section « Saisie » qui les porte n'est pas affichée depuis le module Banque : ils se renseignent depuis le module de comptabilité.
 
 ## Autres vues de l'écran
 

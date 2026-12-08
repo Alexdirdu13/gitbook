@@ -49,13 +49,19 @@ Ce bouton supprime les modèles que vous avez cochés dans la liste.
 
 **b) La fiche d'un modèle**
 
-La fiche se compose de deux rubriques : « Informations générales » et « Documents ».
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, type, utilisation), « Objet et message » (objet, corps de l'e-mail) et « Documents » (pièces jointes).
 
-**Rubrique « Informations générales »**
+**Section « Informations générales »**
 
-**Rubrique « Documents »**
+Elle porte le **Libellé**, le **Type**, l'option **Texte modifiable lors de l'utilisation** et l'option **E-mail par défaut**.
 
-Cette rubrique vous permet de joindre au modèle des documents qui accompagneront systématiquement l'e-mail. Le tableau indique, pour chaque document, sa **Description**, le **Nom du fichier**, la **Date** de son ajout et l'utilisateur qui l'a ajouté, sous l'intitulé **Créé par**. Tant qu'aucun document n'est joint, le tableau affiche « Liste vide ».
+**Section « Objet et message »**
+
+Elle porte l'**Objet de l'e-mail** et le **Corps de l'e-mail**, que vous saisissez dans un éditeur de texte riche. Le pictogramme « Insérer un champ dynamique » est décrit plus bas.
+
+**Section « Documents »**
+
+Cette section vous permet de joindre au modèle des documents qui accompagneront systématiquement l'e-mail. Le tableau indique, pour chaque document, sa **Description**, le **Nom du fichier**, la **Date** de son ajout et l'utilisateur qui l'a ajouté, sous l'intitulé **Créé par**. Tant qu'aucun document n'est joint, le tableau affiche « Liste vide ».
 
 Trois boutons vous permettent de choisir la provenance du document à joindre : bouton **\[Nouveau doc depuis mon poste]**, bouton **\[Nouveau doc depuis la GED]** et bouton **\[Nouveau doc depuis l'OCR]**.
 

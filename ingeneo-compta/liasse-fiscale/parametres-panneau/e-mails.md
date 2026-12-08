@@ -36,13 +36,15 @@ Au-dessus de la liste, l'écran propose une zone de recherche « Rechercher un m
 
 bouton **\[Créer un modèle d'e-mail]**
 
-Il ouvre une fiche vierge pour créer un modèle d'e-mail. La fiche comporte deux rubriques, décrites aux paragraphes b) et c).
+Il ouvre une fiche vierge pour créer un modèle d'e-mail. La fiche remplace la liste dans le panneau. Elle est organisée en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois : « Informations générales » (libellé, type, utilisation), « Objet et message » (objet, corps de l'e-mail) et « Documents » (pièces jointes). Elles sont décrites aux paragraphes b) et c).
 
 bouton **\[Charger les nouveaux modèles]**
 
 Il récupère dans votre fichier les modèles d'e-mails préparés par Ingeneo Compta qui n'y figurent pas encore, ou qui ont été mis à jour depuis leur chargement.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales » et « Objet et message »
+
+Le libellé, le type, le texte modifiable lors de l'utilisation et l'e-mail par défaut relèvent de « Informations générales » ; l'objet et le corps de l'e-mail relèvent de « Objet et message ».
 
 <figure><img src="../../.gitbook/assets/7-cm1302-11-informations-generales.jpg" alt="E-mails, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -57,11 +59,11 @@ Il récupère dans votre fichier les modèles d'e-mails préparés par Ingeneo C
 | **Objet de l'e-mail**                                                                  | C'est l'objet du message. Le pictogramme placé à droite du champ ouvre la fenêtre « Champs » décrite au paragraphe d). |
 | **Corps de l'e-mail**                                                                  | Vous saisissez ici le texte du message dans un éditeur de texte enrichi.                                               |
 
-## Rubrique « Documents »
+## Section « Documents »
 
 <figure><img src="../../.gitbook/assets/7-cm1302-12-documents.png" alt="E-mails, Rubrique « Documents »"><figcaption><p>Rubrique « Documents »</p></figcaption></figure>
 
-Cette rubrique permet de joindre des documents au modèle.
+Cette section permet de joindre des documents au modèle.
 
 ## La fenêtre « Champs »
 

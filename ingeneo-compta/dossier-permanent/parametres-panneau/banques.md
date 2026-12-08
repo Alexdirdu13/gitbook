@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran recense les comptes bancaires de la société et paramètre leur journal, leur compte comptable, l'import des relevés et la comptabilisation des remises en banque, utilisés par les autres modules.
 
-* Pour déclarer une banque : bouton \[Nouveau], renseignez la fiche, puis bouton \[Enregistrer].
+* Pour déclarer une banque : bouton \[Créer une banque], renseignez la fiche, puis bouton \[Enregistrer].
 * Pour créer un compte comptable manquant depuis la fiche : bouton \[+] à côté de la zone, ou pictogramme « Loupe » pour rechercher un compte existant.
 * Pour retirer des banques : cochez leurs cases, puis bouton \[Supprimer].
 {% endhint %}
@@ -44,7 +44,7 @@ Chaque ligne porte trois commandes, présentes sur toutes les lignes :
 * le pictogramme « Crayon », d'infobulle « Modifier », qui ouvre la fiche de la banque,
 * le pictogramme « Corbeille », d'infobulle « Supprimer », qui supprime la banque.
 
-bouton **\[Nouveau]**
+bouton **\[Créer une banque]**
 
 Vous ouvrez la fiche de création d'une banque.
 
@@ -54,11 +54,11 @@ Vous supprimez les banques dont vous avez coché la case. Ce bouton reste actif 
 
 Cet écran ne comporte ni bouton d'export ni bouton d'import : c'est un fichier que vous alimentez à la main.
 
-La fiche comporte trois rubriques. Les deux dernières s'ouvrent sur une question à laquelle vous répondez « Oui » ou « Non » : la réponse « Oui » fait apparaître les champs à renseigner.
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales », « Coordonnées bancaires », « Comptabilité », « Import des relevés », « Remises en banque » et « Historique ». Les sections « Import des relevés » et « Remises en banque » s'ouvrent sur une question à laquelle vous répondez « Oui » ou « Non » : la réponse « Oui » fait apparaître les champs à renseigner.
 
-Cette rubrique est disposée sur deux colonnes.
+Les champs se répartissent ainsi : « Libellé », « Domiciliation », « Type de compte » et « Numéro de carte bancaire associé » dans « Informations générales » ; « RIB », « IBAN » et « BIC » dans « Coordonnées bancaires » ; « Journal », « N° de compte banque » et « Découvert autorisé » dans « Comptabilité ».
 
-* **Libellé** \* : le nom du compte bancaire. C'est le **seul champ obligatoire** de cette rubrique, et le seul de la fiche tant que les deux questions des rubriques suivantes restent à « Non ».
+* **Libellé** \* : le nom du compte bancaire. C'est le **seul champ obligatoire** de la section « Informations générales », et le seul de la fiche tant que les deux questions des sections « Import des relevés » et « Remises en banque » restent à « Non ».
 * **Domiciliation** : le nom de l'agence ou de l'établissement qui tient le compte. Texte libre.
 * **RIB** : le relevé d'identité bancaire se saisit en **quatre cases**, dans cet ordre : le code de la banque, le code du guichet, le numéro de compte, puis la clé. Aucune des quatre cases ne porte de libellé à l'écran.
 * **IBAN** : le numéro de compte international se saisit lui aussi en plusieurs cases, à la suite. Le nombre de cases à renseigner dépend du pays du compte : sur un compte français, les dernières restent vides. Un pictogramme d'information, à droite des cases de l'IBAN, rappelle par son infobulle que l'IBAN est indispensable à la transmission de la banque et de ses relevés au portail de services : sans IBAN valide, ils n'y sont pas envoyés, et le RIB seul ne suffit pas, l'IBAN n'en étant pas déduit.
@@ -69,14 +69,14 @@ Cette rubrique est disposée sur deux colonnes.
 * **Découvert autorisé** : le montant du découvert accordé par votre banque sur ce compte. Ce champ et « Type de compte » ne servent qu'aux banques connectées à la récupération automatique des relevés : le découvert autorisé sert à l'alerte de dépassement de découvert, et le type de compte à écarter du widget « Etat de trésorerie » les comptes qui ne sont pas des comptes courants (Emprunt, Article 83, Carte bancaire, Assurance vie, Plan Épargne Entreprise). Sur une banque non connectée, aucun des deux ne déclenche de traitement.
 * **Numéro de carte bancaire associé** : le numéro de la carte rattachée au compte. Le pictogramme d'information placé à côté précise : « Ce numéro est notamment utile en cas d'import de fichier OFX. »
 
-La rubrique se termine par les informations de suivi, qui ne sont jamais saisissables : **Date de création :**, **Créée par :**, **Date de modification :** et **Modifiée par :**. Sur les banques les plus anciennes, « Date de création » et « Créée par » peuvent s'afficher vides.
+La section « Historique » présente les informations de suivi, qui ne sont jamais saisissables : **Date de création :**, **Créée par :**, **Date de modification :** et **Modifiée par :**. Sur les banques les plus anciennes, « Date de création » et « Créée par » peuvent s'afficher vides.
 
 Deux remarques sur ces quatre champs :
 
 * ils n'apparaissent pas sur une fiche de création, ce qui est normal : il n'y a encore rien à tracer ;
 * « Date de modification » et « Modifiée par » n'apparaissent qu'à partir du moment où la banque a été modifiée au moins une fois. Sur une banque créée et jamais reprise, la fiche comporte donc deux champs de moins, sans que rien ne vous l'indique.
 
-La rubrique s'ouvre sur une seule question : **Souhaitez-vous paramétrer les informations nécessaires à la récupération des relevés bancaires ? :**. Elle est à « Non » par défaut.
+La section « Import des relevés » s'ouvre sur une seule question : **Souhaitez-vous paramétrer les informations nécessaires à la récupération des relevés bancaires ? :**. Elle est à « Non » par défaut.
 
 Si vous répondez « Oui », quatre champs apparaissent :
 
@@ -89,9 +89,9 @@ Les deux dates sont donc des informations que le logiciel renseigne lui-même, e
 
 Sur une fiche de création, ces deux dates n'apparaissent pas : la réponse « Oui » n'y fait apparaître que le compte d'attente et la référence par défaut.
 
-La rubrique s'ouvre elle aussi sur une seule question : **Souhaitez-vous enregistrer les remises en banque dans un compte et un journal spécifiques ? :**. Elle est à « Non » par défaut, et le pictogramme d'information placé à côté explique l'effet de la réponse dans les deux sens :
+La section « Remises en banque » s'ouvre elle aussi sur une seule question : **Souhaitez-vous enregistrer les remises en banque dans un compte et un journal spécifiques ? :**. Elle est à « Non » par défaut, et le pictogramme d'information placé à côté explique l'effet de la réponse dans les deux sens :
 
-* à « Non », les remises en banque saisies dans la saisie de caisse et les paiements SEPA sont enregistrées dans le compte et le journal de la banque, c'est-à-dire ceux de la rubrique « Informations générales » ;
+* à « Non », les remises en banque saisies dans la saisie de caisse et les paiements SEPA sont enregistrées dans le compte et le journal de la banque, c'est-à-dire ceux de la section « Comptabilité » ;
 * à « Oui », vous indiquez vous-même le compte comptable et le journal dans lesquels ces opérations doivent être comptabilisées.
 
 La réponse « Oui » fait apparaître deux champs, tous deux obligatoires :
@@ -99,7 +99,7 @@ La réponse « Oui » fait apparaître deux champs, tous deux obligatoires :
 * **N° de compte** \* : le compte comptable des remises en banque. Comme le compte d'attente, il est accompagné d'un bouton \[+] qui crée un compte et du pictogramme « Loupe » qui en recherche un.
 * **Journal** \* : le journal des remises en banque, à choisir parmi les journaux de type « Banque », « Caisse » et « Opérations diverses » du dossier annuel en cours.
 
-**Ne confondez pas les trois comptes de cette fiche** : le « N° de compte banque » de la première rubrique est le compte de la banque elle-même, et il n'est pas saisissable ; le « Compte d'attente » de la deuxième reçoit les écritures d'import non encore affectées ; le « N° de compte » de la troisième ne sert qu'aux remises en banque.
+**Ne confondez pas les trois comptes de cette fiche** : le « N° de compte banque » de la section « Comptabilité » est le compte de la banque elle-même, et il n'est pas saisissable ; le « Compte d'attente » de la section « Import des relevés » reçoit les écritures d'import non encore affectées ; le « N° de compte » de la section « Remises en banque » ne sert qu'aux remises en banque.
 
 bouton **\[Enregistrer]**
 

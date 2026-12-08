@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran rassemble les modes de règlement du dossier (chèque, virement, prélèvement…), avec le compte et le journal dans lesquels chacun est comptabilisé.
 
-* Pour créer un mode de règlement : bouton \[Nouveau], renseignez « Libellé », le compte et le « Journal d'intégration », puis bouton \[Enregistrer].
+* Pour créer un mode de règlement : bouton \[Créer un mode de règlement], renseignez « Libellé », le compte et le « Journal d'intégration », puis bouton \[Enregistrer].
 * Pour appliquer vos modes à d'autres sociétés du cabinet : cochez-les, puis bouton \[Exporter].
 {% endhint %}
 
@@ -55,7 +55,7 @@ Chaque ligne porte trois commandes : une **case à cocher** de sélection ; le p
 
 Il n'y a pas de commande « Dupliquer » sur cet écran.
 
-bouton **\[Nouveau]**
+bouton **\[Créer un mode de règlement]**
 
 Il ouvre la fiche d'un nouveau mode de règlement, vierge.
 
@@ -79,31 +79,31 @@ Les boutons de la fenêtre sont bouton **\[Filtrer]**, bouton **\[Mémoriser les
 
 **f) La fiche d'un mode de règlement**
 
-La fiche s'organise en quatre rubriques, présentées ci-dessous dans leur ordre d'affichage.
+La fiche s'organise en quatre [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche et présentées ci-dessous dans leur ordre d'affichage.
 
-### Rubrique « Informations générales »
+### Section « Informations générales »
 
 | Champ          | Ce qu'il faut savoir                                                                                                       |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | **Libellé**    | Le nom du mode de règlement, obligatoire. C'est lui qui vous sera proposé partout où vous choisissez un mode de règlement. |
 | **Descriptif** | Un commentaire libre, sur plusieurs lignes. Il n'est pas obligatoire.                                                      |
 
-### Rubrique « Facturation »
+### Section « Facturation »
 
 | Champ                                        | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                       |
 | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Compte utilisé pour ce mode de règlement** | Vous saisissez directement le numéro de compte, ou vous le cherchez par le pictogramme « Loupe ». L'intitulé du compte s'affiche à côté, en lecture seule, ce qui vous permet de contrôler votre saisie. Il n'y a pas de bouton de création de compte sur cet écran : le compte doit exister au préalable. |
 | **Journal d'intégration**                    | Vous le choisissez dans la liste des journaux du dossier, présentés sous la forme « code - libellé ». L'infobulle du pictogramme « (i) » précise son rôle : « Journal utilisé pour comptabiliser les règlements issus de la facturation. »                                                                 |
 
-### Rubrique « Modèle d'impression »
+### Section « Modèle d'impression »
 
 **Indiquez le modèle d'impression de facture à appliquer pour ce mode de règlement** : vous le choisissez dans la liste des modèles du dossier. Ce choix n'est pas obligatoire ; laissé sur « Sélectionnez », aucun modèle particulier ne s'applique.
 
 L'infobulle du pictogramme « (i) » explique à quoi sert ce paramètre : « Cette fonctionnalité permet d'avoir un modèle d'impression par mode de règlement. Ainsi, pour les clients en prélèvement automatique, par exemple, vous pourrez affecter un modèle qui contient toutes les informations nécessaires et spécifiques à ce type de paiement. Si vous avez aussi indiqué un modèle d'impression de facture par défaut c'est le modèle d'impression du mode de règlement qui s'appliquera en priorité. »
 
-### Rubrique « Facture électronique »
+### Section « Facture électronique »
 
-Cette rubrique s'ouvre par le texte suivant, affiché à l'écran : _« Cette rubrique est présente pour une période de transition le temps de la généralisation de la facture électronique. La norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation les moyens de paiement actuels avec ce fichier. »_
+Cette section s'ouvre par le texte suivant, affiché à l'écran : _« Rubrique de transition, le temps de la généralisation de la facture électronique : la norme exige un fichier normé, chaque moyen de paiement doit donc être mis en relation avec un code normé. »_
 
 Vous y rattachez votre mode de règlement au moyen de paiement normalisé qui lui correspond.
 

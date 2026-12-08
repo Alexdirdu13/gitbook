@@ -8,7 +8,7 @@
 **En bref** — Cet écran met à votre disposition, en consultation, la documentation publiée par l'éditeur pour accéder aux API Ingeneo Compta et mettre en place les connexions avec certains partenaires.
 
 * Pour trouver un document : saisissez un mot dans la zone « Rechercher une documentation… » au-dessus de la grille.
-* Pour récupérer un document : survolez sa ligne, puis cliquez sur le pictogramme « Télécharger » (flèche vers le bas) à droite.
+* Pour récupérer un document : cliquez sur le pictogramme « Télécharger » (flèche vers le bas), visible à droite de sa ligne.
 {% endhint %}
 
 Cette option met à votre disposition la documentation nécessaire pour accéder aux API Ingeneo Compta et pour mettre en place les connexions avec certains partenaires. Vous y récupérez les documents ; vous n'en ajoutez pas : cette liste est alimentée par l'éditeur, et elle s'allonge au fil des documentations publiées.
@@ -37,7 +37,9 @@ Sous la grille, la barre de pagination indique le nombre de documents disponible
 
 <figure><img src="../../.gitbook/assets/42-cm841-11-commande-de-ligne-telecharger.png" alt="Documentation API, Rubrique « Commande de ligne « Télécharger » »"><figcaption><p>Rubrique « Commande de ligne « Télécharger » »</p></figcaption></figure>
 
-Au survol d'une ligne, un pictogramme de flèche vers le bas apparaît dans la dernière colonne, à droite de la ligne ; son infobulle annonce « Télécharger ». Le logiciel vous remet alors le document PDF lui-même, que votre navigateur ouvre ou enregistre selon la façon dont il est réglé.
+Un pictogramme de flèche vers le bas est visible sur chaque ligne de document PDF, sans qu'il soit nécessaire de la survoler ; son infobulle annonce « Télécharger ». Le logiciel vous remet alors le document PDF lui-même, que votre navigateur ouvre ou enregistre selon la façon dont il est réglé.
+
+La ligne « Ingeneo Compta - Documentation des API V2 d'Ingeneo Compta » (description « API V2 Ingeneo Compta - Accès au Gitbook de la documentation de la nouvelle API ») porte à la place un œil, dont l'infobulle annonce « Ouvrir la documentation en ligne ».
 
 Cette commande dépend d'un droit : s'il n'est pas accordé à votre code utilisateur, elle n'apparaît pas sur les lignes.
 

@@ -7,16 +7,20 @@
 {% hint style="success" %}
 **En bref** — Cet écran regroupe les paramètres utilisés par plusieurs modules (comptabilité, facturation, feuilles de temps), dont le nombre de décimales et le type de revenus et mode d'imposition.
 
-* Pour modifier un paramètre commun : changez-le dans la rubrique concernée, puis bouton \[Enregistrer], seul bouton de l'écran.
+* Pour modifier un paramètre commun : changez-le dans la section concernée, puis bouton \[Enregistrer], seul bouton de l'écran.
 {% endhint %}
 
 Cette option est ainsi nommée parce qu'elle regroupe des paramètres utilisés par plusieurs modules du logiciel : si vous modifiez ici un paramètre, la modification est prise en compte immédiatement dans les autres modules, la comptabilité comme la facturation ou les feuilles de temps.
 
 <figure><img src="../../.gitbook/assets/6-cm205.jpg" alt="Écran Multimodules"><figcaption><p>Écran « Multimodules » de la nouvelle interface</p></figcaption></figure>
 
-Le logiciel affiche en tête de page la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
+Le logiciel affiche, en tête de la section « Devise et banque », la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
 
-## Rubrique « Paramètres - Informations relevant de plusieurs modules »
+Six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) se partagent l'écran, listées à gauche : « Devise et banque » (devise locale, banque, prélèvements SEPA), « Formats » (décimales, numéros de compte, éditions), « Référentiel comptable » (plan de comptes de référence), « Options de gestion » (analytique, établissements, quantités), « Échéances » (gestion et délais de règlement) et « Fiscalité » (type de revenus et mode d'imposition). Une seule section est affichée à la fois.
+
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
+
+Les champs ci-dessous se répartissent entre ces cinq sections.
 
 <figure><img src="../../.gitbook/assets/6-cm8-11-rubrique-parametres-informations-relevant-de-plusi.png" alt="Multimodules, Rubrique « Rubrique « Paramètres - Informations relevant de plusieurs modules » »"><figcaption><p>Rubrique « Rubrique « Paramètres - Informations relevant de plusieurs modules » »</p></figcaption></figure>
 
@@ -36,11 +40,13 @@ Le logiciel affiche en tête de page la phrase « Cette page permet de paramétr
 | 12. **Corps des textes dans les éditions**                                            | Ce paramètre détermine la taille d'affichage des textes standards dans les éditions ; sa valeur doit être comprise entre 8 et 18.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | **Délai de règlement par défaut des fournisseurs**                                    | **Délai de règlement par défaut des clients :** si aucun délai de règlement n'a été défini sur un fournisseur ou sur un client, c'est celui que vous indiquez ici qui s'applique. Ces deux listes sont alimentées par les délais que vous avez enregistrés dans le menu « Fichiers », option « Délais de règlement » : leur contenu dépend donc de votre dossier, et il faut avoir défini ces délais au préalable.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-## Rubrique « Type de revenus et mode d'imposition »
+## Section « Fiscalité »
+
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
 
 <figure><img src="../../.gitbook/assets/6-cm8-12-rubrique-type-de-revenus-et-mode-d-imposition.png" alt="Multimodules, Rubrique « Rubrique « Type de revenus et mode d&#x27;imposition » »"><figcaption><p>Rubrique « Rubrique « Type de revenus et mode d'imposition » »</p></figcaption></figure>
 
-Le logiciel affiche en tête de rubrique cet avertissement : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
+Le logiciel affiche en tête de la section cet avertissement : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
 
 **Type de revenus et mode d'imposition** : obligatoire. Cette liste indique à quel régime est soumise la société gérée — bénéfices agricoles, bénéfices industriels et commerciaux à l'impôt sur le revenu ou à l'impôt sur les sociétés, bénéfices non commerciaux, non imposable, Nouvelle-Calédonie, revenus fonciers, revenus fonciers professionnels, revenus fonciers professionnels et non professionnels. L'information est déterminante dans plusieurs modules : sa modification peut avoir de nombreuses conséquences sur les paramétrages de numéros de comptes, notamment pour la déclaration de TVA.
 

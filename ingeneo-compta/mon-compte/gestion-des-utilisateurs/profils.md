@@ -62,6 +62,22 @@ Vous avez néanmoins la possibilité de dupliquer ces profils pour en créer de 
 
 Sur la fiche d'un tel profil, un pictogramme d'information est affiché à droite du libellé et vous en avertit : « Le profil "Administrateur principal" n'est pas modifiable ». Le sélecteur de module, le libellé, le descriptif et l'option d'auto-progressivité sont grisés, les cases de la colonne **Accès** sont cochées et grisées, l'en-tête de cette colonne ne porte plus de case à cocher, et le bouton d'enregistrement n'est pas affiché : seule la flèche « Revenir en arrière » subsiste.
 
+## Ce que changent les droits à l'écran
+
+Les fonctions cochées dans un profil ne règlent pas seulement l'accès aux écrans : certaines masquent des éléments de l'écran. Un utilisateur qui ne voit pas un bouton, un onglet ou un chiffre que voit son collègue a, le plus souvent, un profil différent.
+
+Pour le module « Tableau de bord », la liste des fonctions comporte notamment :
+
+* **Mes chiffres clés** : sans cette fonction, l'onglet « Chiffres clés client » du tableau de bord n'est pas proposé ;
+* **Accès rapide** : sans cette fonction, l'entrée « Accès rapide » de la barre latérale et son panneau ne sont pas proposés ; dans le module OCR, le bouton \[Ouvrir le dépôt] ouvre alors le panneau « Lier un document » au lieu du panneau « Dépôt » ;
+* **Demandes informations client**, **Facture électronique**, **Actualités** et **Liens** : chacune commande l'onglet correspondant de l'Accès rapide, avec ses propres fonctions en dessous (par exemple « Approuver document » et « Refuser document » sous « Facture électronique »).
+
+Ces éléments du tableau de bord ne sont en outre proposés que sur un dossier de votre portefeuille.
+
+Un module n'apparaît dans la barre latérale que si un profil de ce module est affecté à l'utilisateur : voir la rubrique « Un module n'apparaît pas ? » de la page [Page d'accueil](../../fonctionnement-general/ergonomie-commune/page-d-accueil.md).
+
+Les modules Agenda et Messagerie, retirés de la nouvelle interface, ne sont plus proposés dans la liste « Module » ; les profils déjà créés pour ces modules restent visibles dans la grille.
+
 ## Autres vues de l'écran
 
 <figure><img src="../../.gitbook/assets/11-cm13-11-informations-generales.png" alt="Profils, Informations générales"><figcaption><p>Informations générales</p></figcaption></figure>

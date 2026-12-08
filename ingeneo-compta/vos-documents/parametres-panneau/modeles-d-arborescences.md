@@ -7,8 +7,8 @@
 {% hint style="success" %}
 **En bref** — Cet écran gère les modèles d'arborescences : des structures de répertoires préparées une fois, que vous réutilisez par type de client ou de mission.
 
-* Pour créer un modèle : bouton \[Nouveau], saisissez le « Libellé », ajoutez des répertoires avec le bouton \[Nouveau dossier], puis bouton \[Enregistrer].
-* Pour reprendre la structure d'un autre modèle : sélectionnez un répertoire dans la rubrique « Arborescence », puis bouton \[Insérer Modèle].
+* Pour créer un modèle : bouton \[Nouveau], saisissez le « Libellé », ajoutez des répertoires avec le bouton \[Ajouter un dossier], puis bouton \[Enregistrer].
+* Pour reprendre la structure d'un autre modèle : sélectionnez un répertoire dans la section « Arborescence », puis bouton \[Insérer un modèle].
 * Pour supprimer des modèles : cliquez sur leur ligne, puis bouton \[Supprimer].
 {% endhint %}
 
@@ -44,11 +44,11 @@ Supprime les modèles dont vous avez sélectionné la ligne.
 
 **c) La fiche d'un modèle**
 
-La fiche comporte deux rubriques, « Informations générales » et « Arborescence ».
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, descriptif) et « Arborescence » (dossiers du modèle).
 
-Dans la rubrique « Informations générales » :
+Dans la section « Informations générales » :
 
-La rubrique « Arborescence » présente la structure du modèle sous forme d'arbre de répertoires. Le répertoire du haut s'appelle toujours « Racine ». Cliquez sur un répertoire pour le rendre actif : c'est sur ce répertoire actif qu'agissent le bouton \[Nouveau dossier], placé sous l'arbre, et les boutons du bas de l'écran qui portent sur l'arborescence.
+La section « Arborescence » présente la structure du modèle sous forme d'arbre de répertoires. Le répertoire du haut s'appelle toujours « Racine ». Cliquez sur un répertoire pour le rendre actif : c'est sur ce répertoire actif qu'agissent le bouton \[Ajouter un dossier], placé sous l'arbre, et les boutons du bas de l'écran qui portent sur l'arborescence.
 
 **d) Les boutons de la fiche**
 
@@ -60,15 +60,15 @@ bouton **\[Enregistrer]**
 
 Enregistre le modèle.
 
-bouton **\[Nouveau dossier]**
+bouton **\[Ajouter un dossier]**
 
 Crée un répertoire sous le répertoire actif.
 
-bouton **\[Supprimer]**
+bouton **\[Supprimer le dossier]**
 
 Supprime le répertoire actif.
 
-bouton **\[Insérer Modèle]**
+bouton **\[Insérer un modèle]**
 
 Reprend l'arborescence d'un autre modèle et l'insère sous le répertoire actif.
 

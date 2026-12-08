@@ -7,8 +7,8 @@
 {% hint style="success" %}
 **En bref** — Un modèle d'import décrit la structure d'un fichier de plan comptable à importer, pour que tous les fichiers construits de la même manière s'importent sans nouveau paramétrage.
 
-* Pour créer un modèle : bouton \[Nouveau], renseignez la rubrique « Informations générales » et le « Type de séparation », puis bouton \[Enregistrer].
-* Pour situer chaque information dans le fichier : rubrique « Données du modèle », numéro de colonne ou position du premier caractère et taille du champ.
+* Pour créer un modèle : bouton \[Créer un modèle], renseignez la section « Informations générales » et le « Type de séparation » (section « Format du fichier »), puis bouton \[Enregistrer].
+* Pour situer chaque information dans le fichier : section « Données du modèle », numéro de colonne ou position du premier caractère et taille du champ.
 * Pour partir d'un modèle voisin : pictogramme de duplication de sa ligne.
 {% endhint %}
 
@@ -32,13 +32,13 @@ L'en-tête de la liste vous propose les pictogrammes habituels de sélection, de
 
 Les pictogrammes de chaque ligne permettent de modifier, de supprimer ou de **dupliquer** un modèle. La duplication évite de resaisir entièrement un paramétrage voisin d'un modèle existant.
 
-En barre du bas de l'écran, le bouton **\[Nouveau]** crée un modèle, et le bouton **\[Supprimer]** supprime ceux que vous avez cochés.
+En barre du bas de l'écran, le bouton **\[Créer un modèle]** crée un modèle, et le bouton **\[Supprimer]** supprime ceux que vous avez cochés.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales » et « Format du fichier »
 
 <figure><img src="../../.gitbook/assets/33-cm385-21-informations-generales.png" alt="Modèles d&#x27;import, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-Cette rubrique décrit la forme du fichier. Les champs suivis d'une astérisque sont obligatoires.
+Le formulaire est organisé en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont « Informations générales », « Format du fichier », « Comptes de tiers » et « Données du modèle ». Dans le tableau ci-dessous, « Type de fichier », « Libellé » et « Description » sont dans « Informations générales » ; « Type de séparation », « Séparateur » et « Caractère d'encadrement » dans « Format du fichier ». Ces sections décrivent la forme du fichier. Les champs suivis d'une astérisque sont obligatoires.
 
 | Champ                                                                             | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -52,17 +52,17 @@ Cette rubrique décrit la forme du fichier. Les champs suivis d'une astérisque 
 | 8. **Nombre de lignes de pied à ignorer**                                         | Sur le même principe pour la fin du fichier, qui peut porter des totaux.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | <p><strong>Format des dates (ex. jj/mm/aaaa)</strong><br><em>Obligatoire</em></p> | <p>Choisissez le format employé dans le fichier à importer. Une vingtaine de combinaisons sont proposées, du plus courant <strong>JJ/MM/AAAA</strong> aux formats sans séparateur comme <strong>AAAAMMJJ</strong>. Les dates lues sont automatiquement converties au format « JJ/MM/AAAA ».<br><strong>Séparateur des décimales * :Virgule</strong>, <strong>Point</strong> ou <strong>Rien</strong>. Le choix « Rien » signifie que les montants du fichier ne portent aucun séparateur : le logiciel considère alors que tous comportent le même nombre de décimales, celui que vous indiquez juste en dessous.<br>**Nombre de décimales ***</p> |
 
-## Rubrique « Gestion des comptes auxiliaires et collectifs »
+## Section « Comptes de tiers »
 
 <figure><img src="../../.gitbook/assets/33-cm385-23-gestion-des-comptes-auxiliaires-et-collectifs.png" alt="Modèles d&#x27;import, Rubrique « Gestion des comptes auxiliaires et collectifs »"><figcaption><p>Rubrique « Gestion des comptes auxiliaires et collectifs »</p></figcaption></figure>
 
-Cette rubrique rappelle une particularité d'Ingeneo Compta, puis pose une question.
+Cette section rappelle une particularité d'Ingeneo Compta, puis pose une question.
 
 L'écran rappelle : « Ingeneo Compta gère les comptes auxiliaires dans un fichier distinct des comptes généraux. Dans une écriture concernant un tiers, Teogest gère le numéro de compte général (compte collectif) et le numéro de compte auxiliaire. »
 
 La question **« Les écritures exportées sont-elles gérées de la même manière ? »** vous demande si le fichier suit cette même organisation. Désactivez l'interrupteur si les comptes de tiers y figurent dans un seul et même champ.
 
-## Rubrique « Données du modèle »
+## Section « Données du modèle »
 
 <figure><img src="../../.gitbook/assets/33-cm385-24-donnees-du-modele.png" alt="Modèles d&#x27;import, Rubrique « Données du modèle »"><figcaption><p>Rubrique « Données du modèle »</p></figcaption></figure>
 
@@ -79,7 +79,7 @@ Les informations attendues pour un plan comptable sont les suivantes ; seule la 
 * **Intitulé du compte auxiliaire** — 50 caractères ;
 * **Type de compte** — 9 caractères.
 
-Les colonnes à renseigner dépendent du type de séparation choisi dans la première rubrique. Le logiciel **désactive celles qui sont sans objet** : vous ne pouvez pas vous tromper de colonne.
+Les colonnes à renseigner dépendent du type de séparation choisi dans la section « Format du fichier ». Le logiciel **désactive celles qui sont sans objet** : vous ne pouvez pas vous tromper de colonne.
 
 * pour un fichier à **caractères fixes**, renseignez la **position du premier caractère** et la **taille du champ** ;
 * pour un fichier à **séparateur de champs**, renseignez le **numéro de colonne**, c'est-à-dire le rang de l'information sur la ligne. Le logiciel la retrouve à l'aide des séparateurs.

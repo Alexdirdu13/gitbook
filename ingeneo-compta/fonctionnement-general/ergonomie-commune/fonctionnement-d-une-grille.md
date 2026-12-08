@@ -99,7 +99,11 @@ Des lignes grises vides complètent la hauteur de la grille sous les données. Q
 
 <figure><img src="../../.gitbook/assets/1-cm9022-21-la-barre-de-selection.png" alt="Fonctionnement d&#x27;une grille, Rubrique « La barre de sélection »"><figcaption><p>Rubrique « La barre de sélection »</p></figcaption></figure>
 
-Dès qu'une ligne est sélectionnée, une barre sombre s'affiche en bas de l'écran et remplace le bouton de création. Elle indique le nombre d'éléments sélectionnés (« 1 panel sélectionné », « 4 panels sélectionnés ») ; quand toute la liste est sélectionnée, elle ajoute « toutes les pages ». Elle propose le lien « Tout désélectionner » et, sur certains écrans comme « Panels », le bouton \[Supprimer] qui agit sur les lignes sélectionnées. Les boutons de cette barre varient d'un écran à l'autre.
+Dès qu'une ligne est sélectionnée, une barre de sélection apparaît : une pastille sombre, flottante, centrée au bas de la liste, juste au-dessus du pied de l'écran. Elle ne remplace rien : le pied de l'écran garde ses boutons (le bouton de création, le menu « ⋮ ») pendant la sélection.
+
+La barre indique le nombre d'éléments sélectionnés (« 1 panel sélectionné », « 4 panels sélectionnés ») ; quand toute la liste est sélectionnée, elle ajoute « toutes les pages ». Elle porte ensuite les boutons des actions possibles sur la sélection, par exemple, sur certains écrans comme « Panels », le bouton \[Supprimer] qui agit sur les lignes sélectionnées, puis une croix « × ». Ces boutons dépendent de l'écran et de l'état des lignes sélectionnées.
+
+Pour annuler la sélection, cliquez sur la croix « × » de la barre ou appuyez sur la touche Échap : la sélection est effacée et la barre disparaît. Il n'y a pas de lien « Tout désélectionner » dans la barre.
 
 ## Le pied de grille
 
@@ -125,4 +129,4 @@ Les flèches de page entourent le numéro de la page courante et le nombre de pa
 
 <figure><img src="../../.gitbook/assets/1-cm9022-27-le-bouton-de-creation.png" alt="Fonctionnement d&#x27;une grille, Rubrique « Le bouton de création »"><figcaption><p>Rubrique « Le bouton de création »</p></figcaption></figure>
 
-En bas à droite de la page, un bouton orange crée un nouvel élément ; son libellé est propre à chaque écran (« + Créer un panel », « + Créer un ticket », « + Créer un contact », « + Ajouter une société »…). Il est remplacé par la barre de sélection tant qu'une ligne est sélectionnée. Certains écrans ajoutent d'autres boutons à côté, ainsi qu'un petit bouton « ⋮ » (« Autres actions »), comme « Sociétés gérées » (voir la page « Champs dynamiques »).
+En bas à droite de la page, un bouton orange crée un nouvel élément ; son libellé est propre à chaque écran (« + Créer un panel », « + Créer un ticket », « + Créer un contact », « + Ajouter une société »…). Il reste affiché quand une ligne est sélectionnée : la barre de sélection s'ajoute alors au-dessus du pied de l'écran. Certains écrans ajoutent d'autres boutons à côté, ainsi qu'un petit bouton « ⋮ » (« Autres actions »), comme « Sociétés gérées » (voir la page « Champs dynamiques »).

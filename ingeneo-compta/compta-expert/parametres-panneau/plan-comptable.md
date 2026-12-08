@@ -9,7 +9,7 @@
 
 * Pour partir d'un plan existant : bouton \[Charger un modèle], puis choisissez le modèle parmi ceux proposés.
 * Pour créer un compte : bouton \[Nouveau], renseignez la fiche, puis bouton \[Enregistrer].
-* Pour modifier plusieurs comptes d'un coup : cochez-les, puis bouton \[Modifications en série].
+* Pour modifier plusieurs comptes d'un coup : bouton \[Modifications en série], puis désignez les comptes concernés.
 {% endhint %}
 
 Cette option permet d'administrer les comptes généraux du plan comptable.
@@ -20,9 +20,9 @@ Cette option permet d'administrer les comptes généraux du plan comptable.
 Notez que vous avez la possibilité de charger un modèle de plan comptable parmi les modèles fournis par Ingeneo Compta ou ceux éventuellement créés par vous-même dans le module « Administration », menu « Divers », sous-menu « Modèles de plans comptables ». Si vous avez déjà créé des comptes, ils seront conservés lors du chargement du modèle.
 {% endhint %}
 
-Au-dessus de la liste, une barre de filtre vous permet de restreindre l'affichage : vous saisissez tout ou partie d'un numéro dans **N° de compte :**, vous choisissez un cycle de révision dans la liste **Cycle :**, et vous choisissez par trois boutons-bascule d'afficher « Tous les comptes », les « Comptes mouvementés » ou les « Comptes non mouvementés » ; « Tous les comptes » est proposé par défaut. Cliquez ensuite sur « Filtrer ».
+Au-dessus de la liste, deux groupes de boutons, avec leur compteur, vous permettent de restreindre l'affichage : le groupe « Comptes » (« Tous », « Mouvementés », « Non mouvementés ») et le groupe « Utilisation » (« Tous », « Utilisables », « En réserve »). Le menu « Filtres spéciaux » n'existe plus. La barre d'outils propose aussi le champ « Rechercher un compte… », le bouton \[Filtres] et la liste **Cycle**, où vous choisissez un cycle de révision.
 
-La liste présente les colonnes **Numéro**, **Intitulé**, **Cycle de révision**, **Type**, **Nature de compte**, **Sens par défaut**, **Lettrable**, **Contrôle de cycle**, **Analytique**, **Période d'effet**, **Code devise**, **Saisie en devise**, **Solde n-1**, **Solde n-2** et **Ecart n-1 vs n-2**. Elle est triée par défaut sur le numéro, par ordre croissant, et toutes les colonnes peuvent servir de critère de tri sauf « Ecart n-1 vs n-2 », qui est calculée. Comme les colonnes sont nombreuses, la liste défile horizontalement : servez-vous du pictogramme « Roue crantée » pour n'afficher que celles qui vous intéressent.
+La liste présente les colonnes **Numéro**, **Intitulé**, **Compte utilisable** (un interrupteur sur chaque ligne), **Cycle de révision**, **Type**, **Nature de compte**, **Sens par défaut**, **Lettrable**, **Contrôle de cycle**, **Analytique**, **Période d'effet**, **Code devise**, **Saisie en devise**, **Solde n-1**, **Solde n-2** et **Ecart n-1 vs n-2**. Elle est triée par défaut sur le numéro, par ordre croissant, et toutes les colonnes peuvent servir de critère de tri sauf « Ecart n-1 vs n-2 », qui est calculée. Comme les colonnes sont nombreuses, la liste défile horizontalement : servez-vous du pictogramme « Roue crantée » pour n'afficher que celles qui vous intéressent.
 
 Dans l'en-tête de la première colonne, vous disposez d'une case à cocher qui sélectionne toutes les lignes de la page affichée, d'une seconde case qui étend la sélection à toutes les pages, du pictogramme « Roue crantée » qui personnalise les colonnes affichées, du pictogramme « Entonnoir » qui ouvre la fenêtre « Filtres » et du pictogramme « Imprimante » qui imprime la grille.
 
@@ -34,9 +34,9 @@ La suppression d’un compte n'est possible qu'à la condition qu’aucune écri
 
 A chaque modification d'un compte, le nom de l'utilisateur ainsi que la date de la modification sont mémorisés dans le fichier plan comptable. Ces informations sont visualisables en sélectionnant ces champs dans la personnalisation de la grille.
 
-La fiche d'un compte comporte neuf rubriques, présentées les unes sous les autres. En création, la rubrique « Soldes » n'est pas présentée.
+La fiche d'un compte s'ouvre à la place de la liste. Elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne ; une seule est affichée à la fois : « Informations générales », « Propriétés », « Accélérateur de saisie », « TVA », « Options du compte » et « Soldes ». En création, la section « Soldes » n'est pas présentée. Les sections sont décrites ci-dessous.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/6-cm101-11-rubrique-informations-generales.png" alt="Plan comptable, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -53,9 +53,9 @@ La fiche d'un compte comporte neuf rubriques, présentées les unes sous les aut
 | 7. **Observations**                                         | Vous y saisissez un texte libre sur plusieurs lignes.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Compte collectif**                                        | Un compte collectif regroupe des comptes auxiliaires qui lui sont rattachés et doivent obligatoirement être renseignés lors de la saisie.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | **Compte standard**                                         | Un compte standard admet la saisie sans compte auxiliaire.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| **Créé le**                                                 | **Par :** le logiciel affiche, en lecture seule, la date de la dernière opération sur la fiche et son auteur. Le libellé devient **Modifié le :** dès que le compte a été modifié. Ces deux champs ne sont pas présentés en création.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Créé le**                                                 | **Par :** le logiciel affiche, en lecture seule, la date de la dernière opération sur la fiche et son auteur. Le libellé devient **Modifié le :** dès que le compte a été modifié. Ces deux champs ne sont pas présentés en création. À l'écran, cette information figure dans la ligne d'en-tête de la fiche (« … · créé le … par … »), sous l'intitulé du compte.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-## Rubrique « TVA »
+## Section « TVA »
 
 <figure><img src="../../.gitbook/assets/6-cm101-15-rubrique-tva.png" alt="Plan comptable, Rubrique « Rubrique « TVA » »"><figcaption><p>Rubrique « Rubrique « TVA » »</p></figcaption></figure>
 
@@ -64,13 +64,13 @@ Les informations à saisir ici varient en fonction du régime de TVA du dossier 
 | Champ                                                        | Ce qu'il faut savoir                                                                                                                                                                                                                                                                  |
 | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1. **Régime de TVA**                                         | Le logiciel affiche le régime de TVA en cours sur le dossier, en lecture seule. Le pictogramme d'information rappelle : « Si vous souhaitez modifier le régime de TVA, veuillez vous rendre dans le menu "Paramètres", sous-option "Paramètres généraux", rubrique "Régime de TVA". » |
-| 2. **Soumis à la TVA**                                       | Indiquez par cet interrupteur si le compte est soumis à la TVA. Si vous répondez Non, il n'y a rien d'autre à renseigner dans cette rubrique. Si vous répondez Oui, le logiciel affiche quatre champs supplémentaires :                                                               |
+| 2. **Soumis à la TVA**                                       | Indiquez par cet interrupteur si le compte est soumis à la TVA. Si vous répondez Non, il n'y a rien d'autre à renseigner dans cette section. Si vous répondez Oui, le logiciel affiche quatre champs supplémentaires :                                                                |
 | <p><strong>Code TVA</strong><br><em>Obligatoire</em></p>     | Choisissez dans la liste le code de TVA à appliquer aux écritures de ce compte. Les codes proposés sont ceux paramétrés pour la société.                                                                                                                                              |
 | **Taux de TVA**                                              | Le logiciel affiche le taux du code choisi, en lecture seule.                                                                                                                                                                                                                         |
 | <p><strong>N° de compte</strong><br><em>Obligatoire</em></p> | Choisissez dans la liste le compte de TVA qui devra être repris dans l'écriture. Les comptes proposés dépendent de la nature du compte que vous êtes en train de paramétrer : sur un compte dont la nature ne relève pas de la TVA, la liste peut ne rien proposer.                   |
 | **Intitulé**                                                 | Le logiciel affiche l'intitulé du compte de TVA choisi, en lecture seule.                                                                                                                                                                                                             |
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/6-cm101-14-rubrique-proprietes.png" alt="Plan comptable, Rubrique « Rubrique « Propriétés » »"><figcaption><p>Rubrique « Rubrique « Propriétés » »</p></figcaption></figure>
 
@@ -84,7 +84,7 @@ Les informations à saisir ici varient en fonction du régime de TVA du dossier 
 | 6. **Centraliser dans le grand-livre**        | Si cette option est activée, lors de l’édition du grand-livre, c'est le solde des écritures passées dans chaque journal qui s’affiche au lieu du détail de toutes les lignes.                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | **Envoi systématique en demande info client** | Le pictogramme d'information rappelle : « Si vous activez cette option, toutes les écritures de ce compte seront systématiquement envoyé dans la fenêtre « Demandes infos client » du tableau de bord. » Si vous répondez Oui, le logiciel affiche juste en dessous la zone **Commentaire par défaut :**, où vous saisissez sur plusieurs lignes le commentaire qui accompagnera ces demandes. Ce paramètre n'est pas présenté en création.                                                                                                                                                                                             |
 
-## Rubrique « Accélérateur de saisie »
+## Section « Accélérateur de saisie »
 
 <figure><img src="../../.gitbook/assets/6-cm101-13-rubrique-accelerateur-de-saisie.png" alt="Plan comptable, Rubrique « Rubrique « Accélérateur de saisie » »"><figcaption><p>Rubrique « Rubrique « Accélérateur de saisie » »</p></figcaption></figure>
 
@@ -99,18 +99,22 @@ Vous avez la possibilité de définir un accélérateur de saisie qui générera
 | 3. **N° de compte** | Choisissez parmi les comptes de TVA celui qui devra être repris dans l'écriture. Le logiciel affiche son intitulé à côté, dans le champ **Intitulé :**, en lecture seule.                                                                                                                                                               |
 
 {% hint style="warning" %}
-Attention : ces champs de TVA portent les mêmes libellés que ceux de la rubrique « TVA » ci-dessus, mais ils n'ont pas la même fonction — ceux-ci ne servent qu'à l'écriture générée par l'accélérateur de saisie.
+Attention : ces champs de TVA portent les mêmes libellés que ceux de la section « TVA » ci-dessus, mais ils n'ont pas la même fonction — ceux-ci ne servent qu'à l'écriture générée par l'accélérateur de saisie.
 {% endhint %}
 
-## Rubrique « Gestion analytique »
+## Section « Options du compte »
 
-Cette rubrique n'apparaît que si vous avez activé l'analytique dans le menu "Paramétrages", sous-menu "Paramètres généraux".
+Cette section regroupe plusieurs intertitres, décrits ci-dessous : « Analytique », « Échéances », « Quantités » et « Devises ». Les anciennes rubriques « Gestion analytique », « Échéances », « Quantités » et « Devises » n'existent plus comme rubriques à part : elles sont rangées sous cette section.
+
+### Analytique
+
+Cet intertitre n'apparaît que si vous avez activé l'analytique dans le menu "Paramétrages", sous-menu "Paramètres généraux".
 
 **Gérer ce compte analytiquement** : si vous répondez Oui, le logiciel affiche une ligne par axe analytique paramétré pour la société. Vous devez également indiquer quels axes sont concernés (au moins 1) en cochant la case de la ligne, et pour chacun des axes, s'il y a une ventilation type à appliquer lors de l'enregistrement d'une ligne d'écriture sur ce compte. La ventilation type est facultative et la répartition analytique reste modifiable lors de la saisie de l'écriture.
 
 Si vous désactivez l'analytique sur un compte et que vous enregistrez la modification, le logiciel demandera une confirmation avec mot de passe car la désactivation entraîne la suppression de toutes les ventilations de toutes les écritures avec le numéro de compte concerné.
 
-## Rubrique « Échéances »
+### Échéances
 
 Cette option n'est accessible que si vous avez activé la gestion des échéances dans le menu "Paramétrages", sous-menu "Paramètres généraux".
 
@@ -122,7 +126,7 @@ Cette option n'est accessible que si vous avez activé la gestion des échéance
 
 La gestion de cette option nécessite d’avoir défini au préalable des délais de règlement dans le menu "Fichiers", sous-menu "Délais de règlement".
 
-## Rubrique « Quantités »
+### Quantités
 
 Si dans les paramètres généraux, vous avez indiqué que vous souhaitiez gérer des quantités dans les lignes d'écritures, vous avez la possibilité, pour chaque compte, de définir les unités correspondant à ces quantités.
 
@@ -133,7 +137,7 @@ Si dans les paramètres généraux, vous avez indiqué que vous souhaitiez gére
 
 Les différents types d'unités sont paramétrables dans le menu "Paramètres", sous-option "Unités".
 
-## Rubrique « Devises »
+### Devises
 
 | Champ                                | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                        |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -142,11 +146,11 @@ Les différents types d'unités sont paramétrables dans le menu "Paramètres", 
 
 Reportez-vous au menu "Fichiers", sous-menus "Devises" pour en savoir plus sur le paramétrage des devises utilisables dans un dossier annuel.
 
-## Rubrique « Soldes »
+## Section « Soldes »
 
 <figure><img src="../../.gitbook/assets/6-cm101-02-bouton-nouveau.png" alt="Plan comptable, Bouton [Nouveau]"><figcaption><p>Bouton [Nouveau]</p></figcaption></figure>
 
-Cette rubrique n'est présentée qu'en modification, et tous ses champs sont en lecture seule : **Solde à date :**, **Solde n-1 :**, **Mouvementé en n-1 :**, **Ecart n vs n-1 :**, **Solde n-2 :** et **Ecart n-1 vs n-2 :**. Ces valeurs sont calculées et mises à jour par le logiciel au moment où vous entrez dans la fiche du compte.
+Cette section n'est présentée qu'en modification, et elle est entièrement en lecture seule : un tableau donne, pour l'« Exercice en cours (N) », l'« Exercice N−1 » et l'« Exercice N−2 », le **Solde**, l'**Écart** et le caractère **Mouvementé**, avec le rappel « Les écarts sont calculés par rapport à l'exercice précédent. » Ces valeurs sont calculées et mises à jour par le logiciel au moment où vous entrez dans la fiche du compte.
 
 bouton **\[Enregistrer]**
 

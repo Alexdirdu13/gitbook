@@ -8,7 +8,7 @@
 **En bref** — Cet écran permet de réunir plusieurs collaborateurs, chacun à un poste, dans un groupe de travail. Les groupes servent de filtre au planning des absences.
 
 * Pour créer un groupe : bouton \[Créer un groupe de travail], saisissez le Libellé, puis bouton \[Enregistrer].
-* Pour composer le groupe : rubrique « Composition », bouton \[Nouvelle ligne], choisissez le Collaborateur et le Poste, validez par le pictogramme « Coche », puis bouton \[Enregistrer].
+* Pour composer le groupe : section « Composition », bouton \[Ajouter un collaborateur], choisissez le Collaborateur et le Poste, validez par le pictogramme « Coche », puis bouton \[Enregistrer].
 {% endhint %}
 
 Un groupe de travail réunit plusieurs collaborateurs, chacun occupant un poste au sein du groupe.
@@ -35,7 +35,9 @@ Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne.
 
 En bas à droite du panneau, le bouton **\[Créer un groupe de travail]** ouvre une fiche vierge. Le bouton **\[Supprimer]** se trouve dans le bandeau de sélection qui s'affiche quand vous avez sélectionné une ou plusieurs lignes en cliquant dessus : il porte sur les groupes sélectionnés. Un groupe de travail rattaché à une mission ne peut pas être supprimé : le logiciel refuse alors la suppression et vous indique le groupe concerné.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un groupe de travail est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, descriptif) et « Composition » (collaborateurs et postes).
 
 <figure><img src="../../.gitbook/assets/12-cm627-11-informations-generales.png" alt="Groupes de travail, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -44,11 +46,11 @@ En bas à droite du panneau, le bouton **\[Créer un groupe de travail]** ouvre 
 | 1. **Libellé**    | Limité à 30 caractères. Deux groupes de travail ne peuvent pas porter le même libellé. |
 | 2. **Descriptif** | Zone de texte libre.                                                                   |
 
-## Rubrique « Composition »
+## Section « Composition »
 
 <figure><img src="../../.gitbook/assets/12-cm627-12-composition.png" alt="Groupes de travail, Rubrique « Composition »"><figcaption><p>Rubrique « Composition »</p></figcaption></figure>
 
-C'est ici que vous désignez les membres du groupe. Le tableau comporte trois colonnes : **Collaborateur**, **Poste** et **Tête de groupe**.
+C'est ici que vous désignez les membres du groupe. Le tableau comporte trois colonnes : **Collaborateur**, **Poste** et **Tête de groupe**. Tant qu'aucun membre n'y figure, il affiche « Liste vide » ; le bouton **\[Ajouter un collaborateur]** ajoute un membre.
 
 bouton **\[Enregistrer]**
 

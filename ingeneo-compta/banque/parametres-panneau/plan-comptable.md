@@ -16,7 +16,7 @@ Cette option permet d'administrer les **comptes généraux** du plan comptable d
 
 <figure><img src="../../.gitbook/assets/34-cm413.jpg" alt="Écran Plan comptable"><figcaption><p>Écran « Plan comptable » de la nouvelle interface</p></figcaption></figure>
 
-Vous accédez à cet écran depuis ce module afin de créer ou de compléter les comptes dont vous avez besoin pour vos règles de traduction — un compte d'attente, un compte de frais bancaires — sans avoir à changer de module. **Depuis ici, la fiche d'un compte n'affiche qu'une partie de ses rubriques** : voir le paragraphe f) ci-dessous.
+Vous accédez à cet écran depuis ce module afin de créer ou de compléter les comptes dont vous avez besoin pour vos règles de traduction — un compte d'attente, un compte de frais bancaires — sans avoir à changer de module. La fiche d'un compte est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : voir les paragraphes d), e) et f) ci-dessous.
 
 La suppression d'un compte n'est possible qu'à la condition qu'aucune écriture n'ait été passée sur l'exercice pour le compte concerné.
 
@@ -26,9 +26,7 @@ Une barre de filtre coiffe la liste :
 
 * **N° de compte** : ⚠️ ce champ cherche **« contient »** et non « commence par », contrairement à ce que son intitulé laisse attendre. La saisie _606_ ramène bien les comptes commençant par 606, mais aussi tout compte dont le numéro comporte cette suite de chiffres ailleurs — un compte 486060000000, par exemple.
 * **Cycle** : restreint la liste à un cycle de révision. La valeur _Tous_ ne restreint rien.
-* un groupe de trois boutons : _Tous les comptes_ (proposé par défaut), _Comptes mouvementés_ et _Comptes non mouvementés_.
-
-Le bouton **\[Filtrer]** applique vos critères. Un bouton **\[Annuler les filtres]** apparaît alors à côté de lui : il rétablit la liste complète et disparaît de nouveau.
+* deux groupes de boutons, avec un compteur sur chaque bouton, qui remplacent le menu « Filtres spéciaux » : le groupe « Comptes » (_Tous_, _Mouvementés_ et _Non mouvementés_) et le groupe « Utilisation » (_Tous_, _Utilisables_ et _En réserve_). Le bouton **\[Filtrer]** applique vos critères. Un bouton **\[Annuler les filtres]** apparaît alors à côté de lui : il rétablit la liste complète et disparaît de nouveau.
 
 **b) La liste des comptes**
 
@@ -52,14 +50,16 @@ Chaque ligne porte quatre commandes : la **case à cocher** de sélection, le pi
 * bouton **\[Charger un modèle]** : reprend un plan comptable modèle, parmi ceux fournis avec le logiciel ou ceux que votre cabinet a créés. Les comptes que vous avez déjà créés sont conservés lors du chargement.
 * bouton **\[Importer]** : reprend un plan comptable depuis un fichier. Le compte rendu de l'import s'affiche ensuite sous forme de liste, une ligne par anomalie rencontrée.
 * bouton **\[Exporter]** : produit un fichier reprenant le plan comptable.
-* bouton **\[Modifications en série]** : applique une même modification à tous les comptes sélectionnés.
+* bouton **\[Modifications en série]** : applique une même modification à plusieurs comptes. Quand vous avez sélectionné des comptes, la barre de sélection propose aussi « Modification groupée ».
 * bouton **\[Réaffectation]** : reporte les écritures d'un compte sur un autre.
 * bouton **\[Auxiliariser]** : transforme des comptes généraux en comptes auxiliaires rattachés à un compte collectif.
 * bouton **\[Purger le plan comptable]** : 🛑 supprime des comptes en masse. À n'employer qu'en connaissance de cause.
 * bouton **\[Supprimer]** : supprime les comptes dont vous avez coché la case de sélection.
 * bouton **\[Migration 2025]** : il fait migrer le plan comptable du dossier vers le plan comptable général de 2025. 🛑 C'est une opération exceptionnelle et non réversible, qui supprime notamment les comptes n'appartenant plus au référentiel et vous demande de leur choisir un compte de remplacement. Ne l'employez pas dans le cadre de votre travail courant sur les relevés bancaires : conduisez-la depuis le module de comptabilité, où elle est décrite en détail.
 
-**d) Rubrique « Informations générales » de la fiche**
+**d) Section « Informations générales » de la fiche**
+
+La fiche s'ouvre sur cette section. La liste des sections, à gauche, propose dans l'ordre : « Informations générales », « Propriétés », « Accélérateur de saisie », « TVA », « Options du compte » et « Soldes ». La barre du bas indique « Aucune modification en attente » ou le nombre de modifications non enregistrées, et le bouton \[Enregistrer] est unique.
 
 | Champ              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -68,31 +68,40 @@ Chaque ligne porte quatre commandes : la **case à cocher** de sélection, le pi
 | **Intitulé 2**     | C'est un second intitulé libre.                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Type de compte** | <p>Un compte est soit <em>Standard</em>, soit <em>Collectif</em>. Il n'est pas possible d'en changer si des écritures ont été passées sur le compte.<br>• <strong>Compte collectif</strong> : il regroupe des comptes auxiliaires qui lui sont rattachés, et l'un d'eux doit obligatoirement être renseigné lors de la saisie d'une écriture.<br>• <strong>Compte standard</strong> : il admet la saisie sans compte auxiliaire.</p> |
 | **Nature**         | Non modifiable. La nature du compte est déterminée automatiquement par le logiciel.                                                                                                                                                                                                                                                                                                                                                  |
+| **Cycle**          | Le cycle de révision du compte.                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Observations**   | Une zone de saisie libre sur plusieurs lignes.                                                                                                                                                                                                                                                                                                                                                                                       |
 
-**Créé le** ou **Modifié le**, et **Par** : non modifiables. La fiche n'affiche **qu'une seule** de ces deux informations, celle de la dernière opération intervenue sur le compte, et elle change son intitulé en conséquence : un compte jamais modifié depuis sa création affiche _Créé le_, un compte modifié depuis affiche _Modifié le_. Vous ne pouvez donc pas connaître les deux dates depuis cette fiche.
+Une ligne d'en-tête, au-dessus des sections, rappelle le numéro et l'intitulé du compte, ainsi que « créé le (date) par (auteur) ». Ces informations de création ne sont pas modifiables.
 
-**e) Les autres rubriques de la fiche**
+**e) Les autres sections de la fiche**
 
-**Rubrique « TVA »**
+**Section « Propriétés »**
 
-Cette rubrique ne contient aucun champ. Elle affiche seulement le renvoi suivant : _« Pour modifier les paramètres concernant la gestion de la TVA, veuillez vous rendre dans le menu "Paramètres", option "Paramètres généraux", rubrique "Régime de TVA". »_
+Elle règle le comportement du compte en saisie et en restitution. Sous l'intertitre « Sens et comportement en saisie » : **Sens par défaut** (Débit ou Crédit, pour positionner le curseur sur la cellule voulue lors de la saisie), **Lettrable**, **Saisie d'une période d'effet** (si « Oui », vous saisissez une date de début et de fin d'effet pour chaque écriture passée sur ce compte) et **Compte utilisable** (si vous indiquez « Non », plus aucune écriture ne peut être enregistrée sur ce compte). Sous l'intertitre « Restitution et échanges » : **Détail en réouverture**, **Centraliser dans le grand-livre** et **Envoi systématique en demande info client**.
 
-**Rubrique « Devises »**
+**Section « Accélérateur de saisie »**
 
-Elle ne présente d'abord qu'une question, **Autoriser la saisie en devises :**. Si vous répondez « Oui », un champ **Devise par défaut pour ce compte :** apparaît, dans lequel vous choisissez une devise parmi celles paramétrées pour le dossier.
+Sous l'intertitre « Contrepartie », le champ **Contrepartie**. Sous l'intertitre « TVA par défaut » : **Code TVA** (à renseigner si vous voulez générer automatiquement une ligne de TVA), **Taux de TVA** et **N° de compte**.
 
-**Rubrique « Soldes »**
+**Section « TVA »**
 
-Cette rubrique est entièrement en **lecture seule** : elle restitue la situation du compte et ne se saisit pas. Elle présente le **Solde à date**, le **Solde n-1**, l'indication **Mouvementé en n-1**, l'**Ecart n vs n-1**, le **Solde n-2** et l'**Ecart n-1 vs n-2**. Ces montants peuvent être vides si l'exercice concerné n'existe pas dans le dossier.
+Elle présente le **Régime de TVA** et l'indication **Soumis à la TVA**. Pour modifier le régime de TVA, la section renvoie au menu « Paramètres », sous-option « Paramètres généraux », rubrique « Régime de TVA ».
 
-La fiche se termine par les bouton **\[Enregistrer]** et bouton **\[Retour]**.
+**Section « Options du compte »**
 
-**f) Les rubriques non affichées depuis ce module**
+Elle regroupe, sous des intertitres, les réglages qui avaient chacun leur rubrique : sous « Analytique », **Gérer ce compte analytiquement** (cochez les axes utilisés par le compte, puis choisissez une ventilation type pour chacun) ; sous « Devises », **Autoriser la saisie en devises**.
 
-La fiche d'un compte général comporte d'autres rubriques — _Propriétés_, _Accélérateur de saisie_, _Gestion analytique_, _Échéances_ et _Quantités_ — qui **ne sont pas affichées lorsque vous ouvrez la fiche depuis ce module**. Elles ne sont pas absentes du logiciel : pour les consulter et les modifier, ouvrez le même compte depuis le module de comptabilité.
+**Section « Soldes »**
 
-Vous pouvez toutefois rencontrer les informations qu'elles portent dans la fenêtre de filtres de la liste : celle-ci propose des critères — gestion des échéances, délai de règlement, gestion des quantités, paramètres de TVA du compte — qui correspondent à ces rubriques. Vous pouvez donc filtrer sur des propriétés que la fiche ne vous montre pas ici.
+Cette section est entièrement en **lecture seule** : elle restitue la situation du compte et ne se saisit pas. Un tableau présente, pour l'exercice en cours (N), l'exercice N−1 et l'exercice N−2, le **Solde**, l'**Écart** et l'indication **Mouvementé**. Les écarts sont calculés par rapport à l'exercice précédent. Ces montants peuvent être vides si l'exercice concerné n'existe pas dans le dossier.
+
+Un seul bouton \[Enregistrer] se trouve dans la barre commune du bas de la fiche : il enregistre toutes les sections.
+
+**f) Les sections selon vos accès**
+
+Les sections proposées dépendent des modules auxquels vous avez accès : il se peut que certaines — par exemple « Propriétés », « Accélérateur de saisie » ou « Options du compte » — ne vous soient pas toutes présentées. Elles ne sont pas absentes du logiciel.
+
+Les informations qu'elles portent se retrouvent aussi dans la fenêtre de filtres de la liste : celle-ci propose des critères — gestion des échéances, délai de règlement, gestion des quantités, paramètres de TVA du compte — qui correspondent à ces sections.
 
 ## Autres vues de l'écran
 

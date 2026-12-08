@@ -38,23 +38,34 @@ Au-dessus de la liste, le bouton \[Vue] permet de choisir les colonnes affichée
 
 En bas à droite, hors du tableau, le bouton **\[Créer un article]** ouvre une fiche vierge ; à sa droite, le pictogramme « Autres actions » (trois points) ouvre un menu qui porte l'entrée « Champs dynamiques ». Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 article sélectionnée », avec le lien « Tout désélectionner ») remplace cette barre et porte les boutons qui agissent sur les articles sélectionnés : bouton **\[Supprimer]** et bouton **\[Archiver]**, auxquels s'ajoute bouton **\[Modification groupée]** lorsque plusieurs articles sont sélectionnés.
 
-## Rubrique « Informations générales »
+## La fiche d'un article
+
+La fiche d'un article est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : une liste à gauche, en deux groupes (« Fiche » puis « Vente et achat »), et une seule section affichée à la fois. Les sections affichées sont « Informations générales », « Image », « Historique », « Prix », « Comptes de vente », « Comptes d'achat » et « Articles complémentaires ». Les sections « Option de facturation » et « En-cours et stocks » ne s'affichent que selon le paramétrage de votre dossier.
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/25-cm293-11-informations-generales.png" alt="Articles — fichier des articles, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-| Champ                  | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                     |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Code article**    | Vous ne le saisissez qu'à la création : lorsque vous ouvrez la fiche d'un article existant, ce champ n'est plus modifiable.                                                                                                                                                                                                                                                              |
-| 2. **Libellé**         | Zone de texte. C'est ce libellé qui sera repris dans les pièces commerciales.                                                                                                                                                                                                                                                                                                            |
-| 3. **Description**     | Zone de texte. Ce champ n'est pas repris dans les pièces commerciales.                                                                                                                                                                                                                                                                                                                   |
-| 4. **Unité**           | <p>C'est l'unité indicative de mesure des quantités de l'article ; la liste est alimentée par « Paramètres > Données > Tiers et commercial > Unités ».<br>**Date de création <strong>et</strong> Créé par : **renseignés automatiquement et non modifiables. Ces deux champs ne sont présents que lorsque vous ouvrez la fiche d'un article existant : ils sont absents en création.</p> |
-| **Image de l'article** | À droite de la rubrique, le logiciel affiche « Aucune image chargée pour cet article. » tant qu'aucune image n'est associée. Une zone affiche un trombone et « Aucune image » ; son bouton **\[Lier un document]** vous permet de charger l'image de votre choix.                                                                                                                        |
+| Champ               | Ce qu'il faut savoir                                                                                                                                |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code article** | Vous ne le saisissez qu'à la création : lorsque vous ouvrez la fiche d'un article existant, ce champ n'est plus modifiable.                         |
+| 2. **Libellé**      | Zone de texte. C'est ce libellé qui sera repris dans les pièces commerciales.                                                                       |
+| 3. **Description**  | Zone de texte. Ce champ n'est pas repris dans les pièces commerciales.                                                                              |
+| 4. **Unité**        | C'est l'unité indicative de mesure des quantités de l'article ; la liste est alimentée par « Paramètres > Données > Tiers et commercial > Unités ». |
 
-## Rubrique « Prix »
+## Section « Image »
+
+L'image de l'article a sa propre section. Le logiciel y affiche « Aucune image chargée pour cet article. » tant qu'aucune image n'est associée. Une zone affiche « Aucune image » ; son bouton **\[Lier un document]** vous permet de charger l'image de votre choix (formats acceptés : JPG et PNG ; l'image est recadrée avant d'être enregistrée avec l'article).
+
+## Section « Historique »
+
+Cette section porte **Date de création** et **Créé par**, renseignés automatiquement et non modifiables.
+
+## Section « Prix »
 
 <figure><img src="../../.gitbook/assets/25-cm293-12-prix.png" alt="Articles — fichier des articles, Rubrique « Prix »"><figcaption><p>Rubrique « Prix »</p></figcaption></figure>
 
-La rubrique se divise en deux zones : le prix de vente par défaut, puis les prix par catalogue.
+La section se divise en deux zones : le prix de vente par défaut, puis les prix par catalogue.
 
 ### Prix de vente par défaut
 
@@ -82,9 +93,11 @@ Attention, vous devez également renseigner le **Prix de vente par défaut** de 
 
 Lorsque vous choisissez le type de prix **Par quantité**, les champs **Prix de vente HT** et **Prix de vente TTC** passent tous deux en grisé et le logiciel affiche à leur place une grille de tranches, à quatre colonnes : **Qté mini**, **Qté maxi**, **Prix vente HT** et **Prix vente TTC**, cette dernière n'étant pas saisissable. Une première tranche, vide, apparaît en même temps que la grille. Le bouton **\[Nouvelle ligne]** ajoute une tranche et la corbeille de chaque ligne la retire. Avec le type de prix **Fixe**, cette grille est absente de l'écran.
 
-La rubrique se termine par le champ **Montant de l'éco-contribution**, hors des onglets de catalogue.
+La section se termine par le champ **Montant de l'éco-contribution**, hors des onglets de catalogue.
 
-## Rubrique « Option de facturation »
+## Section « Option de facturation »
+
+Cette section n'apparaît que selon le paramétrage de votre dossier.
 
 <figure><img src="../../.gitbook/assets/25-cm293-13-option-de-facturation.png" alt="Articles — fichier des articles, Rubrique « Option de facturation »"><figcaption><p>Rubrique « Option de facturation »</p></figcaption></figure>
 
@@ -94,15 +107,19 @@ La rubrique se termine par le champ **Montant de l'éco-contribution**, hors des
 | 2. **Autoriser la saisie d'une remise**                                        | <p>Si cette option est activée pour l'article, vous pourrez saisir une remise sur chaque ligne d'article, dans le mode de saisie en détail, jusqu'à concurrence du taux indiqué à côté par le champ <strong>% maximal de remise</strong>.<br>Cette option n'est visible que si vous avez indiqué, dans « Paramètres > Facturation > Pièces commerciales », que vous autorisiez la saisie d'une remise par ligne d'article.</p>                                                                                                                                                                                                                                              |
 | 3. **Saisie d'une période d'effet**                                            | Si vous activez l'interrupteur, vous pourrez saisir une date de début d'effet et une date de fin d'effet pour chaque ligne d'article dans les pièces commerciales ; ces dates seront reprises dans les écritures. Elles permettent notamment de réaliser les cut-off lors de l'élaboration du dossier de révision. Activer l'interrupteur ne modifie en rien la fiche de l'article : l'effet ne se voit que dans les pièces commerciales.                                                                                                                                                                                                                                   |
 
-## Rubrique « Numéros de comptes de vente en fonction du régime de TVA »
+## Section « Comptes de vente »
 
 <figure><img src="../../.gitbook/assets/25-cm293-14-numeros-de-comptes-de-vente-en-fonction-du-regime-.png" alt="Articles — fichier des articles, Rubrique « Numéros de comptes de vente en fonction du régime de TVA »"><figcaption><p>Rubrique « Numéros de comptes de vente en fonction du régime de TVA »</p></figcaption></figure>
 
-« Définissez ci-dessous les comptes de vente à appliquer en fonction du régime de TVA. »
+« Comptes de vente par régime de TVA » : vous définissez les comptes de vente à appliquer en fonction du régime de TVA.
 
-La rubrique présente une table à deux colonnes, **Régime de TVA** et **Compte de vente**, avec une ligne par régime de TVA créé dans « Paramètres > Données > Dossier et comptabilité > Régimes de TVA ». Pour chaque régime, vous indiquez le numéro de compte de vente associé à l'article ; chaque ligne dispose d'un pictogramme « Créer » (un « + » cerclé) pour créer un compte et d'une loupe de recherche pour retrouver un compte existant.
+La section présente une table à deux colonnes, **Régime de TVA** et **Compte de vente**, avec une ligne par régime de TVA créé dans « Paramètres > Données > Dossier et comptabilité > Régimes de TVA ». Pour chaque régime, vous indiquez le numéro de compte de vente associé à l'article ; chaque ligne dispose d'un pictogramme « Créer » (un « + » cerclé) pour créer un compte et d'une loupe de recherche pour retrouver un compte existant.
 
-## Rubrique « Articles complémentaires »
+## Section « Comptes d'achat »
+
+Sur le même modèle, la section « Comptes d'achat » (« Comptes d'achat par régime de TVA ») présente une table à deux colonnes, **Régime de TVA** et **Compte d'achat**, avec une ligne par régime de TVA.
+
+## Section « Articles complémentaires »
 
 <figure><img src="../../.gitbook/assets/25-cm293-16-articles-complementaires.png" alt="Articles — fichier des articles, Rubrique « Articles complémentaires »"><figcaption><p>Rubrique « Articles complémentaires »</p></figcaption></figure>
 

@@ -45,39 +45,47 @@ Placé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un no
 
 ## Bouton \[Supprimer]
 
-Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 prospect sélectionné · toutes les pages », « Tout désélectionner ») remplace la barre du bas et porte le bouton \[Supprimer], qui supprime tous les prospects sélectionnés. Une ligne peut aussi être supprimée seule par l'entrée « Supprimer » du menu « Autres actions » de la ligne.
+Dès qu'une ligne est sélectionnée, une barre de sélection (« 1 prospect sélectionné · toutes les pages ») apparaît au-dessus du pied de l'écran, sans retirer la barre du bas ; elle porte le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi), qui supprime tous les prospects sélectionnés. Une ligne peut aussi être supprimée seule par l'entrée « Supprimer » du menu « Autres actions » de la ligne.
 
-## Rubrique « Identification »
+## La fiche d'un prospect
+
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : une liste à gauche et une seule section affichée à la fois. Elle en comporte cinq, dans cet ordre : « Identification », « Activité », « Suivi commercial », « Adresses » et « Historique ».
+
+## Section « Identification »
 
 <figure><img src="../../.gitbook/assets/25-cm244-11-identification.png" alt="Prospects, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/25-cm244-12-identification.png" alt="Prospects, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
 
-Les champs sont répartis sur deux colonnes ; ils sont présentés ci-dessous colonne par colonne, celle de gauche d'abord, puis celle de droite, le **Descriptif** occupant toute la largeur sous les deux colonnes.
+| Champ                               | Ce qu'il faut savoir                                                                                                                                                                  |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code prospect**                | —                                                                                                                                                                                     |
+| 2. **Raison sociale**               | —                                                                                                                                                                                     |
+| 3. **N° de TVA intracommunautaire** | —                                                                                                                                                                                     |
+| 4. **N° de Siren**                  | —                                                                                                                                                                                     |
+| 5. **Forme juridique**              | —                                                                                                                                                                                     |
+| 6. **Capital**                      | —                                                                                                                                                                                     |
+| **Bouton \[Lire Siren]**            | Il est accolé au champ du numéro de Siren ; il reprend du répertoire des entreprises la raison sociale, la TVA, le capital, la forme juridique, le code NAF, l'effectif et l'adresse. |
 
-| Champ                               | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                       |
-| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Code prospect**                | —                                                                                                                                                                                                                                                                                                          |
-| 2. **Raison sociale**               | —                                                                                                                                                                                                                                                                                                          |
-| 3. **N° de TVA intracommunautaire** | —                                                                                                                                                                                                                                                                                                          |
-| 4. **N° de Siren**                  | —                                                                                                                                                                                                                                                                                                          |
-| 5. **Forme juridique**              | —                                                                                                                                                                                                                                                                                                          |
-| 6. **Capital**                      | —                                                                                                                                                                                                                                                                                                          |
-| 7. **Date de création**             | Renseignée automatiquement au jour de la création et non modifiable.                                                                                                                                                                                                                                       |
-| 8. **Créé par**                     | Renseigné automatiquement avec le nom de l'utilisateur qui crée la fiche et non modifiable.                                                                                                                                                                                                                |
-| 9. **Code NAF**                     | Ce champ est double : le code, qui n'est pas saisissable directement, et le libellé, accompagné d'une loupe de recherche.                                                                                                                                                                                  |
-| 10. **Secteur d'activité**          | La liste est alimentée par le panneau Paramètres, rubrique « Données », onglet « Tiers et commercial », entrée « Secteurs d'activité ».                                                                                                                                                                    |
-| 11. **Famille**                     | La liste est alimentée par le panneau Paramètres, rubrique « Données », onglet « Tiers et commercial », entrée « Familles de clients ».                                                                                                                                                                    |
-| 12. **Groupe**                      | Zone de saisie libre.                                                                                                                                                                                                                                                                                      |
-| 13. **Nombre de salariés**          | —                                                                                                                                                                                                                                                                                                          |
-| 14. **Origine**                     | Zone de saisie accompagnée d'une loupe de recherche, qui vous propose les origines créées dans le panneau Paramètres, rubrique « Données », onglet « Tiers et commercial », entrée « Origines de prospects ». Notez que, dans les filtres de la liste, la même notion est servie par une liste déroulante. |
-| 15. **Commercial**                  | La liste propose les intervenants du cabinet.                                                                                                                                                                                                                                                              |
-| 16. **Descriptif**                  | Zone de texte.                                                                                                                                                                                                                                                                                             |
-| **Bouton \[Lire Siren]**            | Il est accolé au champ du numéro de Siren.                                                                                                                                                                                                                                                                 |
+## Section « Activité »
 
-Cette rubrique ne comporte aucune infobulle d'information.
+| Champ                     | Ce qu'il faut savoir                                                                                                                    |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code NAF**           | Ce champ est double : le code, qui n'est pas saisissable directement, et le libellé, accompagné d'une loupe de recherche.               |
+| 2. **Secteur d'activité** | La liste est alimentée par le panneau Paramètres, rubrique « Données », onglet « Tiers et commercial », entrée « Secteurs d'activité ». |
+| 3. **Famille**            | La liste est alimentée par le panneau Paramètres, rubrique « Données », onglet « Tiers et commercial », entrée « Familles de clients ». |
+| 4. **Groupe**             | Zone de saisie libre.                                                                                                                   |
+| 5. **Nombre de salariés** | —                                                                                                                                       |
 
-## Rubrique « Adresses »
+## Section « Suivi commercial »
+
+| Champ             | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                       |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Origine**    | Zone de saisie accompagnée d'une loupe de recherche, qui vous propose les origines créées dans le panneau Paramètres, rubrique « Données », onglet « Tiers et commercial », entrée « Origines de prospects ». Notez que, dans les filtres de la liste, la même notion est servie par une liste déroulante. |
+| 2. **Commercial** | La liste propose les intervenants du cabinet.                                                                                                                                                                                                                                                              |
+| 3. **Descriptif** | Zone de texte.                                                                                                                                                                                                                                                                                             |
+
+## Section « Adresses »
 
 <figure><img src="../../.gitbook/assets/25-cm244-13-adresses.png" alt="Prospects, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
@@ -87,13 +95,20 @@ Cette rubrique ne comporte aucune infobulle d'information.
 
 <figure><img src="../../.gitbook/assets/25-cm244-16-adresses.png" alt="Prospects, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
-La rubrique présente une liste à trois colonnes — **Intitulé**, **Contact** et **Adresse par défaut** — et un bouton **\[Nouvelle adresse]** (son libellé est précédé d'un « + »). Tant qu'aucune adresse n'a été saisie, la liste affiche « Liste vide ».
+La section présente une liste à trois colonnes — **Intitulé**, **Contact** et **Adresse par défaut** — et un bouton **\[Nouvelle adresse]** (son libellé est précédé d'un « + »). Tant qu'aucune adresse n'a été saisie, la liste affiche « Liste vide ».
 
 Le bouton \[Nouvelle adresse] déplie la saisie d'une adresse **sous la liste** : ce n'est pas une fenêtre, et le bouton \[Nouvelle adresse] disparaît pendant la saisie. Seul l'**Intitulé de l'adresse** est obligatoire ; vous disposez ensuite d'un commentaire, du numéro de Siret, des coordonnées du contact (civilité, prénom, nom, fonction, adresses de messagerie professionnelle et personnelle, téléphone, télécopie, mobile), de l'adresse postale, du pays, du code officiel géographique de l'INSEE et du champ **Adresse par défaut**. Contrairement à la fiche d'un client, la saisie d'une adresse de prospect ne comporte pas de type d'adresse.
 
 La saisie se termine par le bouton **\[Enregistrer]** ou par le bouton **\[Annuler]** ; le bouton **\[Rafraîchir la carte]** met à jour la carte affichée à partir de l'adresse saisie.
 
 Lorsque vous indiquez qu'une adresse est l'adresse par défaut, c'est elle qui sera affectée lors de la création de tout nouveau devis.
+
+## Section « Historique »
+
+| Champ                   | Ce qu'il faut savoir                                                                        |
+| ----------------------- | ------------------------------------------------------------------------------------------- |
+| 1. **Date de création** | Renseignée automatiquement au jour de la création et non modifiable.                        |
+| 2. **Créé par**         | Renseigné automatiquement avec le nom de l'utilisateur qui crée la fiche et non modifiable. |
 
 ## Bouton \[Enregistrer]
 

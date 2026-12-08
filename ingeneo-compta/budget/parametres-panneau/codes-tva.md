@@ -47,9 +47,9 @@ bouton **\[Nouveau]**
 
 Ce bouton ouvre la fiche d'un nouveau code TVA, décrite ci-dessous. C'est le seul bouton de bas d'écran.
 
-La fiche d'un code TVA s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Le bouton **\[Enregistrer]** valide votre saisie et le bouton **\[Retour]** revient à la liste sans enregistrer.
+La fiche d'un code TVA s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Elle remplace la liste dans le panneau et se compose de trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (code, taux, libellé), « TVA déductible » (comptes et contreparties d'autoliquidation) et « TVA collectée » (comptes sur débits et sur encaissements). Le bouton **\[Enregistrer]** valide votre saisie ; la flèche « ‹ » en haut à gauche du panneau revient à la liste.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/13-cm467-12-informations-generales.png" alt="Codes TVA, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -60,7 +60,7 @@ La fiche d'un code TVA s'ouvre par le bouton **\[Nouveau]** ou par le pictogramm
 | 3. **Libellé**                            | Douze caractères au plus.                                                                                                                                                                                                                     |
 | 4. **Est-ce le taux de TVA par défaut ?** | Positionnez cet interrupteur sur « Oui » pour que ce code TVA soit celui proposé par le logiciel lorsqu'un code TVA est demandé. Un seul code TVA peut porter cette marque : en la donnant à un code, vous la retirez à celui qui la portait. |
 
-## Rubrique « TVA déductible »
+## Section « TVA déductible »
 
 <figure><img src="../../.gitbook/assets/13-cm467-13-tva-deductible.png" alt="Codes TVA, Rubrique « TVA déductible »"><figcaption><p>Rubrique « TVA déductible »</p></figcaption></figure>
 
@@ -72,7 +72,7 @@ Chaque ligne se saisit de la même manière : tapez le numéro de compte dans la
 
 Aucun de ces comptes n'est obligatoire. En revanche, vous ne pouvez pas vider un compte de TVA déjà repris par des comptes généraux ou auxiliaires : le logiciel refuse l'enregistrement.
 
-## Rubrique « TVA collectée »
+## Section « TVA collectée »
 
 <figure><img src="../../.gitbook/assets/13-cm467-15-tva-collectee.png" alt="Codes TVA, Rubrique « TVA collectée »"><figcaption><p>Rubrique « TVA collectée »</p></figcaption></figure>
 

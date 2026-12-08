@@ -15,13 +15,13 @@ Votre logiciel web est également accessible depuis une application mobile. Cet 
 
 <figure><img src="../../.gitbook/assets/8-application-mobile.jpg" alt="Écran Application mobile"><figcaption><p>Écran « Application mobile » de la nouvelle interface</p></figcaption></figure>
 
-Il s'ouvre par Paramètres (en bas de la barre latérale) > Utilisateur > Sécurité, où il constitue la carte « Application mobile », la deuxième des trois cartes de l'écran.
+Il s'ouvre par Paramètres (en bas de la barre latérale) > Utilisateur > Sécurité, où il constitue la section « Application mobile » (résumé « Accès depuis le smartphone »), la deuxième des trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) de l'écran, listées à gauche. Quand l'accès est autorisé, la section porte le badge « Activée ».
 
-## Rubrique « Application mobile »
+## Section « Application mobile »
 
 <figure><img src="../../.gitbook/assets/8-cm1106-11-rubrique-application-mobile.png" alt="Application mobile, Rubrique « Rubrique « Application mobile » »"><figcaption><p>Rubrique « Rubrique « Application mobile » »</p></figcaption></figure>
 
-C'est le seul choix de cette rubrique.
+Le texte de la section précise : « Autorisez l'accès à votre compte depuis l'application mobile. Une clé d'accès est générée automatiquement lors de l'activation. » C'est le seul choix de cette section.
 
 ## Autoriser l'accès à votre compte depuis un smartphone ou une tablette :
 
@@ -29,10 +29,8 @@ Activez l'interrupteur pour permettre la connexion à votre compte depuis l'appl
 
 bouton **\[Enregistrer]**
 
-Ce bouton est propre à la carte « Application mobile ». Le logiciel enregistre votre choix et affiche le message « Vos modifications ont bien été enregistrées. ».
+Ce bouton est unique, en bas de l'écran, et enregistre toutes les sections de l'écran. Le logiciel enregistre votre choix et affiche le message « Vos modifications ont bien été enregistrées. ».
 
 Selon le choix enregistré, le logiciel met en place ou retire l'autorisation technique qui permet à l'application mobile de se connecter à votre compte :
-
-Ce bouton n'apparaît que si le droit d'accès correspondant vous a été accordé. S'il est absent, rapprochez-vous de l'administrateur de votre abonnement.
 
 L'application mobile porte le nom de votre logiciel ; elle se télécharge depuis les magasins d'applications Apple et Google.

@@ -1,6 +1,6 @@
 # Compta expert
 
-Cette partie de l'aide décrit les écrans du module **Compta expert** dans la nouvelle interface.
+Cette partie de l'aide décrit les écrans du module **Compta expert** dans la nouvelle interface. C'est le même module que Comptabilité : il s'appelle Compta expert pour un cabinet et Comptabilité pour une entreprise.
 
 ## Traitements
 
@@ -107,9 +107,9 @@ Cette partie de l'aide décrit les écrans du module **Compta expert** dans la n
 * [Repas non déductible](autres-pages/repas-non-deductible.md)
 * [Réduction d'impôts frais de compta](autres-pages/reduction-d-impots-frais-de-compta.md)
 * [SCM - Répartition des charges](autres-pages/scm-repartition-des-charges.md)
-* [Saisie en journal](/broken/pages/jHAEyy0f89CuB3SDH8P6)
+* Saisie en journal
 * [Saisie guidée](autres-pages/saisie-guidee.md)
-* [Saisie sur pièces](/broken/pages/w3ZydHJamSAStfBduDRw)
-* [Saisie sur trame](/broken/pages/soC6reYWlbuwi4ZxJbhc)
+* Saisie sur pièces
+* Saisie sur trame
 * [Sections](autres-pages/sections.md)
 * [Validation](autres-pages/validation.md)

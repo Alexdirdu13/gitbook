@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran gère les codes de TVA : un taux associé aux comptes de TVA déductible et collectée utilisés lors de la génération des écritures.
 
-* Pour créer un code : bouton \[Nouveau], renseignez « Code », « Taux » et « Libellé », puis bouton \[Enregistrer].
+* Pour créer un code : bouton \[Créer un code TVA], renseignez « Code », « Taux » et « Libellé », puis bouton \[Enregistrer].
 * Pour définir le code proposé par défaut : répondez « Oui » à « Est-ce le taux de TVA par défaut ? », puis bouton \[Enregistrer].
 {% endhint %}
 
@@ -23,13 +23,13 @@ En haut de la colonne de gauche, vous disposez d'une case à cocher qui sélecti
 
 Sur chaque ligne, vous disposez d'une case à cocher « Sélectionner », du pictogramme « Crayon » qui ouvre la fiche du code en modification, du pictogramme « Croix » qui le supprime et du pictogramme « Ajout » qui le duplique. La suppression d'un code de TVA ne se fait que par cette commande de ligne : il n'y a pas de bouton de suppression en bas de l'écran, et cocher des lignes n'ouvre donc aucune action.
 
-bouton **\[Nouveau]**
+bouton **\[Créer un code TVA]**
 
 Ouvre la fiche de création d'un code de TVA. C'est le seul bouton de bas d'écran de cette liste.
 
-La fiche d'un code de TVA, en création comme en modification, présente trois rubriques dans cet ordre : « Informations générales », « TVA déductible » et « TVA collectée ».
+La fiche d'un code de TVA, en création comme en modification, est organisée en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche dans cet ordre : « Informations générales », « TVA déductible » et « TVA collectée ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/34-cm377-11-informations-generales.png" alt="Codes TVA, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -40,7 +40,7 @@ La fiche d'un code de TVA, en création comme en modification, présente trois r
 | 3. **Libellé**                            | C'est sous ce libellé que le code est présenté dans les écrans du logiciel.                                                                                                                                                   |
 | 4. **Est-ce le taux de TVA par défaut ?** | Répondez « Oui » pour que ce code soit le code proposé par défaut. Un seul code de TVA porte cette valeur ; c'est celui que la colonne **Par défaut** de la liste signale par « Oui ». À la création, la réponse est « Non ». |
 
-## Rubrique « TVA déductible »
+## Section « TVA déductible »
 
 <figure><img src="../../.gitbook/assets/34-cm377-12-tva-deductible.png" alt="Codes TVA, Rubrique « TVA déductible »"><figcaption><p>Rubrique « TVA déductible »</p></figcaption></figure>
 
@@ -52,7 +52,7 @@ Sur chaque ligne, saisissez le numéro de compte ou recherchez-le avec le pictog
 
 Les six dernières lignes — de **B2 - Acquisitions intra** à **A5 - Sortie de régime fiscal suspensif** — présentent en outre, à droite, un second couple **Contrepartie :** où vous indiquez le compte de contrepartie à utiliser. Les trois premières lignes n'en ont pas.
 
-## Rubrique « TVA collectée »
+## Section « TVA collectée »
 
 <figure><img src="../../.gitbook/assets/34-cm377-13-tva-collectee.png" alt="Codes TVA, Rubrique « TVA collectée »"><figcaption><p>Rubrique « TVA collectée »</p></figcaption></figure>
 

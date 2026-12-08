@@ -37,4 +37,4 @@ Cet écran ne comporte aucun bouton de création : vous ne créez pas une note d
 
 ## Bouton \[Supprimer]
 
-Il apparaît dans le bandeau de sélection, au bas de l'écran, dès qu'une note est sélectionnée par un clic sur sa ligne : le bandeau indique le nombre de notes sélectionnées (« 1 note de facture sélectionnée »), propose « Tout désélectionner » et remplace alors le bouton \[Charger des notes de factures].
+Il apparaît dans la barre de sélection, au-dessus du pied de l'écran, dès qu'une note est sélectionnée par un clic sur sa ligne : la barre indique le nombre de notes sélectionnées (« 1 note de facture sélectionnée ») et propose une croix « × » qui annule la sélection (la touche Échap aussi) ; le bouton \[Charger des notes de factures] reste affiché dans le pied.

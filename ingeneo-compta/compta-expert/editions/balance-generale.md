@@ -11,7 +11,7 @@
 * Pour comparer les soldes à d'autres périodes : renseignez « Comparatif 1 » et « Comparatif 2 », puis bouton \[Générer l'édition].
 {% endhint %}
 
-Cette page vous permet d'éditer les soldes de vos comptes généraux. Vous y renseignez les critères de l'édition dans un panneau, puis vous la déclenchez avec le bouton **\[Générer l'édition]**.
+Cette page vous permet d'éditer ou d'imprimer la balance générale, c'est-à-dire les soldes de vos comptes généraux. Vous y renseignez les critères de l'édition dans un panneau, puis vous la déclenchez avec le bouton **\[Générer l'édition]**.
 
 <figure><img src="../../.gitbook/assets/6-cm108.png" alt="Écran Balance générale"><figcaption><p>Écran « Balance générale » de la nouvelle interface</p></figcaption></figure>
 

@@ -38,7 +38,7 @@ Il édite les comparaisons.
 
 **Pictogramme « Supprimer la sélection » (corbeille)**
 
-Il supprime les comparaisons sélectionnées dans la navigation (non vérifié : aucune comparaison n'est enregistrée sur le dossier consulté).
+Il supprime les comparaisons sélectionnées dans la navigation.
 
 ## La fiche : comment la lire
 

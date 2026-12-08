@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran règle les paramètres partagés par plusieurs modules (devise, décimales, longueur des comptes, analytique, échéances…) ; toute modification vaut aussi pour les autres modules.
 
-* Pour modifier un paramètre commun : changez sa valeur dans la rubrique « Informations », puis bouton \[Enregistrer].
+* Pour modifier un paramètre commun : changez sa valeur dans la section concernée, puis bouton \[Enregistrer].
 {% endhint %}
 
 Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert..
@@ -16,11 +16,13 @@ Cette page permet de paramétrer des options dont plusieurs modules ont besoin p
 
 Cet écran s'ouvre par le panneau « Paramètres » : rubrique « Généraux », onglet « Configuration », seul onglet de la rubrique.
 
-L'écran ne comporte ni liste ni bouton de retour : c'est un formulaire, en deux rubriques présentées sous forme de cartes côte à côte, « Informations » à gauche et « Type de revenus et mode d'imposition » à droite.
+L'écran ne comporte ni liste ni bouton de retour : c'est un formulaire organisé en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité ». Une seule section est affichée à la fois.
 
-## Rubrique « Informations »
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
 
-La carte s'ouvre sur la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. » À l'écran, les champs se présentent dans cet ordre : Devise locale, Banque par défaut, Nombre de décimales pour les valeurs monétaires, Nombre de décimales pour les champs quantités, Nombre de caractères des numéros de compte comptable, les deux questions sur le référentiel comptable, Activer la comptabilité analytique, Activer la comptabilité multi-établissement, Identifiant Créancier SEPA, Gérer les échéances, Renseigner automatiquement les échéances pour les fournisseurs et les clients, Gérer les quantités et Corps des textes dans les éditions. Les paragraphes ci-dessous gardent l'ordre de la version précédente de la page.
+Les champs ci-dessous se répartissent entre ces cinq sections.
+
+La section « Devise et banque » s'ouvre sur la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. » À l'écran, les champs se présentent dans cet ordre : Devise locale, Banque par défaut, Nombre de décimales pour les valeurs monétaires, Nombre de décimales pour les champs quantités, Nombre de caractères des numéros de compte comptable, les deux questions sur le référentiel comptable, Activer la comptabilité analytique, Activer la comptabilité multi-établissement, Identifiant Créancier SEPA, Gérer les échéances, Renseigner automatiquement les échéances pour les fournisseurs et les clients, Gérer les quantités et Corps des textes dans les éditions. Les paragraphes ci-dessous gardent l'ordre de la version précédente de la page.
 
 | Champ                                                                                              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -37,12 +39,14 @@ La carte s'ouvre sur la phrase « Cette page permet de paramétrer des options d
 | 11. **Gérer les quantités**                                                                        | Interrupteur sans texte.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | 12. **Corps des textes dans les éditions**                                                         | Ce paramètre détermine la taille d'affichage des textes standards dans les éditions ; sa valeur doit être comprise entre 8 et 18.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
-## Rubrique « Type de revenus et mode d'imposition »
+## Section « Fiscalité »
 
-La rubrique affiche d'abord un avertissement : la modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée.
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
+
+La section affiche d'abord un avertissement : la modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée.
 
 **Type de revenus et mode d'imposition** : obligatoire. Vous choisissez dans la liste le régime de la société gérée — bénéfices industriels et commerciaux à l'impôt sur le revenu ou à l'impôt sur les sociétés, bénéfices agricoles, bénéfices non commerciaux, revenus fonciers, non imposable, et ainsi de suite.
 
 bouton **\[Enregistrer]**
 
-Placé en bas à droite, il enregistre les paramètres de la page. C'est le seul bouton de l'écran : il n'y a pas de bouton de retour, fermez le panneau « Paramètres » (croix en haut à droite) ou choisissez un autre onglet si vous ne voulez rien enregistrer.
+Placé en bas à droite, il enregistre toutes les sections de la page. C'est le seul bouton de l'écran : il n'y a pas de bouton de retour, fermez le panneau « Paramètres » (croix en haut à droite) ou choisissez un autre onglet si vous ne voulez rien enregistrer.

@@ -18,9 +18,9 @@ Cet écran est le point d'entrée du module. Il présente la liste des documents
 
 Le dépôt (bouton \[Ouvrir le dépôt]) accepte les documents au format **PDF** ainsi que les **images**, dont le format **HEIC**, celui des photos prises avec un iPhone.
 
-Les traitements portant sur plusieurs documents à la fois se lancent depuis la barre du bas de l'écran, qui affiche les boutons correspondants dès que des documents sont sélectionnés : un clic sur une ligne la sélectionne, Ctrl + clic en ajoute une autre, et les liens « Sélectionner la page » et « Tout sélectionner (n) », sous la grille, sélectionnent respectivement les lignes de la page affichée et tous les documents de la liste. Les traitements propres à un document se font en l'ouvrant, à l'aide de l'entrée « Modifier » du menu « Autres actions » (trois points) de sa ligne.
+Les traitements portant sur plusieurs documents à la fois se lancent depuis la barre du bas de l'écran, qui affiche les boutons correspondants dès que des documents sont sélectionnés : un clic sur une ligne la sélectionne, Ctrl + clic en ajoute une autre, et les liens « Sélectionner la page » et « Tout sélectionner (n) », sous la grille, sélectionnent respectivement les lignes de la page affichée et tous les documents de la liste. Un seul document sélectionné suffit pour que cette barre propose « Transférer ». Les traitements propres à un document se font en l'ouvrant, à l'aide de l'entrée « Modifier » du menu « Autres actions » (trois points) de sa ligne.
 
-À droite de chaque ligne, trois commandes : « Télécharger » (flèche vers le bas) télécharge le document sur votre poste, « Afficher l'aperçu » (œil) en affiche l'aperçu, et « Autres actions » (trois points) ouvre un menu qui propose « Modifier », pour ouvrir le document et le traiter, et « Supprimer ».
+À droite de chaque ligne, trois commandes : « Télécharger » (flèche vers le bas) télécharge le document sur votre poste, « Afficher l'aperçu » (œil) en affiche l'aperçu, et « Autres actions » (trois points) ouvre un menu qui propose « Modifier », pour ouvrir le document et le traiter, « Transférer » et « Supprimer ».
 
 **Filtrer la liste**
 
@@ -73,7 +73,7 @@ Le statut indique où en est le traitement du document.
 
 bouton **\[Ouvrir le dépôt]**
 
-Il se trouve dans la barre du bas, à gauche de \[Récupérer les factures PA Septeo]. Il ouvre un panneau latéral, à droite de l'écran, intitulé « Dépôt » (avec le nom du dossier et l'exercice), dont la première zone porte le titre « Pièces comptables → OCR » et l'indication « Glissez ou cliquez · dossier ouvert ». Ouvrez votre explorateur de fichiers, sélectionnez les fichiers souhaités et glissez-les dans cette zone, ou cliquez dans la zone pour les choisir ; le lien « Liste » de la zone mène à la liste des pièces déposées.
+Il se trouve dans la barre du bas, à gauche de \[Récupérer les factures PA Septeo]. Il ouvre un panneau latéral, à droite de l'écran, intitulé « Dépôt » (avec le nom du dossier et l'exercice), dont la première zone porte le titre « Pièces comptables → OCR » et l'indication « Glissez ou cliquez · dossier ouvert ». Ouvrez votre explorateur de fichiers, sélectionnez les fichiers souhaités et glissez-les dans cette zone, ou cliquez dans la zone pour les choisir ; le lien « Liste » de la zone mène à la liste des pièces déposées. Si votre profil ne vous donne pas accès à l'« Accès rapide » (profil du module « Tableau de bord »), ou si le dossier ne fait pas partie de votre portefeuille, le bouton ouvre à la place le panneau « Lier un document », dans lequel vous choisissez les fichiers de votre poste : ils sont déposés dans l'OCR de la même façon.
 
 Les fichiers déposés sont d'abord conservés dans votre navigateur, puis envoyés un par un : si vous changez de page pendant l'envoi, celui-ci reprend sur la page suivante (message « Reprise de l'envoi de N fichiers déposés avant le changement de page. »), pendant une heure au plus. Une liste « Fichiers en cours d'envoi » apparaît en tête du panneau, avec l'état de chaque fichier et deux pictogrammes, « Réessayer l'envoi » et « Retirer de la file ». Si vous changez de dossier ou de société avant que l'envoi soit terminé, un bandeau propose le Bouton \[Envoyer] (vers le dossier du dépôt) ou le Bouton \[Abandonner]. Sur un exercice clôturé, le dépôt est refusé. Se déconnecter vide la file et la fenêtre de déconnexion prévient qu'un envoi est en cours.
 
@@ -102,6 +102,13 @@ Cette entrée du menu « ⋮ » de la barre du bas ouvre la fenêtre « Mise à 
 Une question vous est posée : **Souhaitez-vous supprimer de l'historique les comptes absents des écritures actuelles :** elle vaut « Non » par défaut et une infobulle l'accompagne.
 
 Cliquez sur **\[Valider]** pour lancer l'opération, ou sur **\[Annuler]** pour y renoncer.
+
+## Pourquoi ça bloque ?
+
+* **Le bouton \[Ouvrir le dépôt] n'apparaît pas.** Il n'est proposé que si votre profil du module OCR vous autorise à déposer plusieurs documents à la fois. Demandez à l'administrateur de votre abonnement de vérifier votre profil (Mon compte › Gestion des utilisateurs › Profils, module « OCR »).
+* **Le bouton ouvre « Lier un document » et non le panneau « Dépôt ».** C'est le cas lorsque votre profil ne vous donne pas accès à l'« Accès rapide », ou lorsque le dossier ne fait pas partie de votre portefeuille : le dépôt passe alors par « Lier un document », et vos fichiers arrivent dans l'OCR de la même façon.
+* **Le panneau « Dépôt » affiche « Aucune zone de dépôt disponible pour ce dossier. ».** Aucune zone de dépôt ne vous est proposée sur ce dossier. La zone « Pièces comptables → OCR » n'est présentée qu'à un utilisateur dont le rôle donne accès au module OCR ; un client du cabinet, qui dépose ses pièces pour que le cabinet les traite, la voit toujours. Vérifiez le dossier ouvert (sélecteur « Dossier » de la barre latérale), puis, avec l'administrateur de votre abonnement, vos accès au module OCR.
+* **Le dépôt est refusé.** Sur un dossier annuel clôturé, le dépôt est refusé. Vérifiez aussi que votre fichier est un PDF ou une image : ce sont les formats que le dépôt accepte.
 
 ## Autres vues de l'écran
 

@@ -43,7 +43,7 @@ Il n'y a pas d'entrée de suppression : un mouvement de stock ne se supprime pas
 
 La barre d'outils placée au-dessus de la liste remplace les pictogrammes d'en-tête : elle porte le champ de recherche, la liste « Sens du mouvement », le bouton \[Filtres], le bouton \[Vue], le bouton \[Exporter] et le bouton \[Sélectionner la page], qui sélectionne toutes les lignes de la page. Cet écran ne propose pas de bouton \[Tout sélectionner (n)] : seule la sélection de la page est offerte.
 
-Un clic sur une ligne la sélectionne : un bandeau marine remplace alors la barre du bas et affiche « 1 mouvement sélectionnée » avec le lien « Tout désélectionner ». Il ne porte aucun bouton d'action (il n'y a aucun Bouton \[Supprimer] sur cet écran) et le bouton \[Créer un mouvement de stock] n'est plus affiché tant qu'une ligne est sélectionnée.
+Un clic sur une ligne la sélectionne : un bandeau marine apparaît alors au-dessus du pied de l'écran et affiche « 1 mouvement sélectionnée » avec une croix « × » qui annule la sélection (la touche Échap aussi). Il ne porte aucun bouton d'action (il n'y a aucun Bouton \[Supprimer] sur cet écran) et le bouton \[Créer un mouvement de stock] reste affiché pendant la sélection.
 
 Le bouton \[Exporter] ouvre un menu qui propose l'aperçu de l'édition en HTML, l'impression, l'export en Excel ou en PDF, l'envoi de la liste par e-mail, l'orientation Portrait ou Paysage, le format Ajustée ou Fixe et le lancement de l'édition. Il en va de même sur les autres listes du logiciel.
 

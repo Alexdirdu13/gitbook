@@ -31,7 +31,7 @@ La liste comporte six colonnes, toutes triables : cliquez sur l'en-tête de la c
 
 La liste n'affiche pas si un salarié est actif ou sorti : cet état se lit dans sa fiche, ou se retrouve par les trois onglets décrits ci-dessus.
 
-Pour agir sur plusieurs salariés à la fois, sélectionnez des lignes : un clic sur une ligne la sélectionne. La liste n'a plus de case à cocher visible, ni de case d'en-tête, ni de pictogramme « Roue crantée ». Au pied de la liste, les liens « Sélectionner la page » et « Tout sélectionner (N) » étendent la sélection ; une fois une ligne sélectionnée, un bandeau de sélection apparaît, qui porte le bouton \[Supprimer].
+Pour agir sur plusieurs salariés à la fois, sélectionnez des lignes : un clic sur une ligne la sélectionne. La liste n'a plus de case à cocher visible, ni de case d'en-tête, ni de pictogramme « Roue crantée ». Au pied de la liste, les liens « Sélectionner la page » et « Tout sélectionner (N) » étendent la sélection ; une fois une ligne sélectionnée, une barre de sélection apparaît au-dessus du pied de l'écran, qui porte le bouton \[Supprimer] puis une croix « × ». Le pied de l'écran garde ses boutons pendant la sélection ; la croix de la barre ou la touche Échap annule la sélection.
 
 La barre d'outils comporte, à droite du champ de recherche et de la liste « Type de salariés », trois boutons : le bouton \[Filtres], pour poser des critères sur les colonnes ; le bouton \[Vue], pour choisir les colonnes affichées, ce qui remplace la personnalisation des colonnes de l'ancienne roue crantée ; le bouton \[Exporter], dont le menu propose l'aperçu, l'impression, l'export Excel ou PDF de la liste affichée et son envoi par courriel. La liste dispose donc d'un filtre et d'une impression.
 
@@ -65,7 +65,7 @@ Entrée du menu « Autres actions » du pied.
 
 bouton **\[Supprimer]**
 
-Vous supprimez les salariés que vous avez sélectionnés. Ce bouton se trouve dans le bandeau de sélection, qui n'apparaît qu'une fois une ligne sélectionnée.
+Vous supprimez les salariés que vous avez sélectionnés. Ce bouton se trouve dans la barre de sélection, qui n'apparaît qu'une fois une ligne sélectionnée.
 
 Après avoir cliqué sur le bouton \[Créer un salarié], le logiciel vous affiche le formulaire de saisie. Il comporte sept rubriques, toutes déployées, que vous atteignez en faisant défiler l'écran : « Etat civil », « Adresse », « Emploi », « Contrat », « Fin de contrat », « Coordonnées bancaires » et « Pénibilité ». Une huitième rubrique, « Historique », s'ajoute en fin de fiche lorsque vous ouvrez un salarié existant.
 
@@ -112,7 +112,7 @@ Entrée du menu « Autres actions » de la fiche. Elle porte sur le compte utili
 
 Elle remplace le bouton \[Retour] : vous quittez la fiche et revenez à la liste des salariés.
 
-La suppression d'un salarié ne se fait pas depuis sa fiche : elle est portée par l'entrée « Supprimer » du menu « Autres actions » de sa ligne et par le bouton \[Supprimer] du bandeau de sélection de la liste.
+La suppression d'un salarié ne se fait pas depuis sa fiche : elle est portée par l'entrée « Supprimer » du menu « Autres actions » de sa ligne et par le bouton \[Supprimer] de la barre de sélection de la liste.
 
 Un salarié déjà employé dans vos saisies ne se supprime pas librement : si sa saisie est validée, le logiciel refuse la suppression et vous l'indique ; si sa saisie est seulement en cours, il vous demande de confirmer et vous avertit que les lignes de saisie contenant ce salarié seront elles aussi détruites.
 

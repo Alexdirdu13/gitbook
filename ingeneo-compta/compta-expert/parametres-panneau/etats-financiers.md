@@ -141,7 +141,7 @@ Toutes les autres fonctions attendent le même type d'argument : une racine de c
 
 **\[FWP]** reprend la valeur d'une cellule d'une feuille de travail personnalisée, selon la nomenclature \[FWP]\(libellé!!Réf).
 
-**\[NBP]** n'est utile que dans les éditions du bilan et du compte de résultat. Elle renvoie la valeur contenue dans l'un des champs des notes de bas de page. Ces champs se renseignent dans la page d'édition du bilan et du compte de résultat tant que la liasse fiscale n'est pas validée, puis sont renseignés automatiquement à la validation de la liasse.
+**\[NBP]** n'est utile que dans les éditions du bilan et du compte de résultat. Elle renvoie la valeur contenue dans l'un des champs des notes de bas de page. Ces champs se renseignent dans le panneau d'édition du bilan et du compte de résultat, par le bouton \[Notes de bas de page] placé dans son pied, tant que la liasse fiscale n'est pas validée, puis sont renseignés automatiquement à la validation de la liasse.
 
 Champs de notes de bas de page disponibles pour le **bilan** :
 

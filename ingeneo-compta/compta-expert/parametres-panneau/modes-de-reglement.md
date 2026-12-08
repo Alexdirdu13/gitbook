@@ -40,9 +40,9 @@ Vous supprimez les modes de règlement que vous avez cochés dans la liste.
 
 La fenêtre « Filtres », ouverte par le pictogramme « Entonnoir », vous permet de restreindre la liste sur le libellé et le descriptif, mais aussi sur des données qui ne sont pas présentées en colonne : compte de règlement, journal d'intégration, modèle d'impression et les trois données de la facture électronique. Les boutons « Filtrer », « Mémoriser les paramètres », « Charger les paramètres », « Vider les filtres » et « Fermer » y sont proposés.
 
-La fiche d'un mode de règlement comporte quatre rubriques, présentées les unes sous les autres. La création et la modification affichent les mêmes champs.
+La fiche d'un mode de règlement remplace la liste dans le panneau. Elle est organisée en quatre [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (libellé, descriptif), « Facturation » (compte et journal d'intégration), « Modèle d'impression » (modèle proposé à l'impression) et « Facture électronique » (code du moyen de paiement normé). La création et la modification affichent les mêmes champs.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/6-cm126-11-rubrique-informations-generales.png" alt="Modes de règlement, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -51,7 +51,7 @@ La fiche d'un mode de règlement comporte quatre rubriques, présentées les une
 | <p>1. <strong>Libellé</strong><br><em>Obligatoire</em></p> | —                                                                                                 |
 | 2. **Descriptif**                                          | Champ facultatif, sur plusieurs lignes. Il est repris dans la colonne « Descriptif » de la liste. |
 
-## Rubrique « Facturation »
+## Section « Facturation »
 
 <figure><img src="../../.gitbook/assets/6-cm126-12-rubrique-facturation.png" alt="Modes de règlement, Rubrique « Rubrique « Facturation » »"><figcaption><p>Rubrique « Rubrique « Facturation » »</p></figcaption></figure>
 
@@ -62,7 +62,7 @@ Ces informations ne sont utiles que si vous utilisez le module "Facturation" et 
 | <p>1. <strong>Compte utilisé pour ce mode de règlement</strong><br><em>Obligatoire</em></p> | C'est le compte dans lequel les écritures de règlement seront générées à partir du module facturation pour ce mode de règlement. Vous saisissez le numéro de compte, ou vous le cherchez par le pictogramme « Loupe » ; le logiciel affiche l'intitulé du compte à côté, en lecture seule.                                                                                      |
 | <p>2. <strong>Journal d'intégration</strong><br><em>Obligatoire</em></p>                    | C'est le journal dans lequel les écritures de règlement seront générées à partir du module Facturation pour ce mode de règlement. Vous le choisissez dans une liste déroulante qui reprend les journaux de la société, sous la forme « code - libellé ». Le pictogramme d'information rappelle : « Journal utilisé pour comptabiliser les règlements issus de la facturation. » |
 
-## Rubrique « Modèle d'impression »
+## Section « Modèle d'impression »
 
 <figure><img src="../../.gitbook/assets/6-cm126-13-rubrique-modele-d-impression.png" alt="Modes de règlement, Rubrique « Rubrique « Modèle d&#x27;impression » »"><figcaption><p>Rubrique « Rubrique « Modèle d'impression » »</p></figcaption></figure>
 
@@ -74,11 +74,11 @@ Si vous avez aussi indiqué un modèle d'impression de facture par défaut, c'es
 
 Vous choisissez le modèle dans une liste déroulante qui reprend les modèles d'impression de facture de la société. Tant que vous n'avez rien choisi, la liste reste sur l'invite « Sélectionnez ».
 
-## Rubrique « Facture électronique »
+## Section « Facture électronique »
 
 <figure><img src="../../.gitbook/assets/6-cm126-14-rubrique-facture-electronique.png" alt="Modes de règlement, Rubrique « Rubrique « Facture électronique » »"><figcaption><p>Rubrique « Rubrique « Facture électronique » »</p></figcaption></figure>
 
-Le logiciel affiche en tête de cette rubrique le texte suivant : « Cette rubrique est présente pour une période de transition le temps de la généralisation de la facture électronique. La norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation les moyens de paiement actuels avec ce fichier. »
+Le logiciel affiche en tête de cette section le texte suivant : « Rubrique de transition, le temps de la généralisation de la facture électronique : la norme exige un fichier normé, chaque moyen de paiement doit donc être mis en relation avec un code normé. »
 
 | Champ                                                    | Ce qu'il faut savoir                                                                                                                      |
 | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |

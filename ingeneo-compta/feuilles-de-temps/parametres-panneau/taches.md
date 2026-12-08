@@ -37,18 +37,18 @@ En bas à droite du panneau, le bouton **\[Créer une tâche]** ouvre une fiche 
 
 Une tâche déjà employée dans une saisie de temps ne peut pas être supprimée, pas plus qu'une tâche utilisée par le module « Gestion interne » ; le logiciel vous l'indique et nomme la tâche concernée.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/12-cm62-11-informations-generales.png" alt="Tâches, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-La fiche d'une tâche ne comporte que cette seule rubrique.
+La fiche d'une tâche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, descriptif) et « Historique » (création). Le **Libellé** et le **Descriptif** relèvent de la première ; **Créé le** et **Créé par** relèvent de la seconde.
 
-| Champ                         | Ce qu'il faut savoir                                                                                                                                                                                                                                                    |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Libellé**                | Limité à 20 caractères. C'est le nom sous lequel la tâche vous est proposée en saisie des temps. Il n'est saisissable qu'à la création : sur une tâche existante, ce champ n'est plus modifiable, et l'astérisque qui marque son caractère obligatoire n'y figure plus. |
-| 2. **Descriptif**             | Zone de texte libre, limitée à 1 024 caractères.                                                                                                                                                                                                                        |
-| 3. **Créé le**                | Non saisissable. Ce champ est renseigné avec la date du jour à la création, puis conserve la date de création de la tâche.                                                                                                                                              |
-| 4. **NomIntervenantCreation** | Non saisissable. Malgré son libellé, ce champ porte le nom de l'utilisateur qui a créé la tâche ; il est renseigné avec le vôtre à la création.                                                                                                                         |
+| Champ             | Ce qu'il faut savoir                                                                                                                                                                                                                                                    |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Libellé**    | Limité à 20 caractères. C'est le nom sous lequel la tâche vous est proposée en saisie des temps. Il n'est saisissable qu'à la création : sur une tâche existante, ce champ n'est plus modifiable, et l'astérisque qui marque son caractère obligatoire n'y figure plus. |
+| 2. **Descriptif** | Zone de texte libre, limitée à 1 024 caractères.                                                                                                                                                                                                                        |
+| 3. **Créé le**    | Non saisissable. Ce champ est renseigné avec la date du jour à la création, puis conserve la date de création de la tâche.                                                                                                                                              |
+| 4. **Créé par**   | Non saisissable. Ce champ porte le nom de l'utilisateur qui a créé la tâche ; il est renseigné avec le vôtre à la création.                                                                                                                                             |
 
 ## Bouton \[Enregistrer]
 

@@ -8,7 +8,7 @@
 **En bref** — Cet écran permet d'ajouter vos propres champs, jusqu'à 10 par fichier ; la page en décrit la création sur l'écran « Sociétés gérées » du module « Administration ».
 
 * Pour ouvrir le réglage : petit bouton \[⋮] en bas à droite de la liste des sociétés gérées, puis « Champs dynamiques ».
-* Pour créer un champ : bouton \[Créer un champ dynamique], renseignez « Libellé » et « Type », puis bouton \[Enregistrer].
+* Pour créer un champ : bouton \[+ Créer un champ dynamique], renseignez « Libellé » et « Type », puis bouton \[Enregistrer].
 * Pour afficher le champ dans la liste : bouton \[Vue], cochez-le sous « Colonnes affichées », puis bouton \[Appliquer].
 {% endhint %}
 
@@ -22,7 +22,7 @@ Les champs dynamiques permettent de personnaliser un écran en lui ajoutant vos 
 
 Sur la liste des sociétés gérées, en bas à droite de la page, un petit bouton « ⋮ » (« Autres actions ») se trouve à droite du bouton « Ajouter une société ». Il ouvre un menu qui propose « Champs dynamiques ». Cette entrée n'apparaît que si votre droit de gestion des champs vous est accordé.
 
-## La fenêtre « Champs dynamiques »
+## Le panneau « Champs dynamiques »
 
 <figure><img src="../../.gitbook/assets/1-cm9024-12-la-fenetre-champs-dynamiques.png" alt="Champs dynamiques, Rubrique « La fenêtre « Champs dynamiques » »"><figcaption><p>Rubrique « La fenêtre « Champs dynamiques » »</p></figcaption></figure>
 
@@ -30,13 +30,13 @@ Sur la liste des sociétés gérées, en bas à droite de la page, un petit bout
 
 <figure><img src="../../.gitbook/assets/1-cm9024-22-bouton-creer-un-champ-dynamique.png" alt="Champs dynamiques, Bouton [Créer un champ dynamique]"><figcaption><p>Bouton [Créer un champ dynamique]</p></figcaption></figure>
 
-Elle présente la liste des champs déjà définis, avec les colonnes « Libellé », « Obligatoire », « Type », « Taille » et « Nom », puis le menu « ⋮ » de la ligne, qui propose « Modifier » et « Supprimer ». Par exemple, un champ de libellé « Collab » apparaît avec le type « Texte » et la taille « 30 ». Le pied de la fenêtre indique la pagination et le nombre de champs (« 1 à 1 sur 1 »).
+Il s'ouvre à droite de l'écran, avec pour titre « Champs dynamiques » et pour sous-titre le nom de l'écran (« Sociétés gérées »). Il présente la liste des champs déjà définis, avec les colonnes « Libellé », « Obligatoire », « Type », « Taille » et « Nom », puis le menu « ⋮ » de la ligne, qui propose « Modifier » et « Supprimer ». Par exemple, un champ de libellé « Collab » apparaît avec le type « Texte » et la taille « 30 ». Sous la liste figurent la pagination et le nombre de champs (« 1 à 1 sur 1 »).
 
-bouton **\[Créer un champ dynamique]**
+bouton **\[+ Créer un champ dynamique]**
 
-Il ouvre la fenêtre « Champs dynamiques - Création ». Quand vous avez déjà défini 10 champs pour le fichier, le logiciel refuse d'en créer un onzième.
+Placé dans le pied du panneau, il ouvre un second panneau, « Nouveau champ dynamique ». Quand vous avez déjà défini 10 champs pour le fichier, le logiciel refuse d'en créer un onzième.
 
-## La fenêtre « Champs dynamiques - Création »
+## Le panneau « Nouveau champ dynamique »
 
 <figure><img src="../../.gitbook/assets/1-cm9024-14-la-fenetre-champs-dynamiques-creation.png" alt="Champs dynamiques, Rubrique « La fenêtre « Champs dynamiques - Création » »"><figcaption><p>Rubrique « La fenêtre « Champs dynamiques - Création » »</p></figcaption></figure>
 
@@ -52,16 +52,14 @@ Il ouvre la fenêtre « Champs dynamiques - Création ». Quand vous avez déjà
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Nom**                                                 | Proposé par le logiciel (par exemple « ChampDynamique2 »), il n'est pas modifiable.                                                                                                                                                                                                                                                                                                                                                   |
 | <p><strong>Libellé</strong><br><em>Obligatoire</em></p> | L'intitulé du champ, tel qu'il sera affiché (50 caractères au plus).                                                                                                                                                                                                                                                                                                                                                                  |
-| <p><strong>Type</strong><br><em>Obligatoire</em></p>    | <p>La nature des données. La liste propose « Sélectionnez », puis « Texte », « Date », « Booléen », « Numérique », « Numérique (entier) », « Numérique (monétaire) », « Numérique (quantité) » et « Liste ». Selon le type choisi, la fenêtre ajoute des champs :<br>• « Texte » ajoute « Taille * » ;<br>• « Liste » ajoute « Taille * » et « Eléments de la liste * » ;<br>• les autres types n'ajoutent ni taille ni éléments.</p> |
+| <p><strong>Type</strong><br><em>Obligatoire</em></p>    | <p>La nature des données. La liste propose « Sélectionnez », puis « Texte », « Date », « Booléen », « Numérique », « Numérique (entier) », « Numérique (monétaire) », « Numérique (quantité) » et « Liste ». Selon le type choisi, le panneau ajoute des champs :<br>• « Texte » ajoute « Taille * » ;<br>• « Liste » ajoute « Taille * » et « Eléments de la liste * » ;<br>• les autres types n'ajoutent ni taille ni éléments.</p> |
 | **Obligatoire**                                         | Un interrupteur, désactivé au départ.                                                                                                                                                                                                                                                                                                                                                                                                 |
 
 bouton **\[Enregistrer]**
 
-Il enregistre le champ.
+Placé dans le pied du panneau, il enregistre le champ.
 
-bouton **\[Fermer]**
-
-Le bouton rouge ferme la fenêtre sans créer le champ ; la croix du haut la ferme aussi.
+La croix du panneau le ferme sans créer le champ ; elle referme aussi le panneau « Champs dynamiques » : vous revenez directement à la liste de l'écran.
 
 ## Modifier un champ
 
@@ -77,7 +75,7 @@ Le menu « ⋮ » de la ligne propose « Modifier ». Des valeurs ayant pu être
 
 **Dans la fiche**
 
-Une rubrique « Champs dynamiques » est ajoutée à la fiche de création d'une société ; c'est sa dernière rubrique, après « Établissement déclarant ». Chaque champ y occupe une zone de saisie précédée de son libellé et de deux-points (« Collab : »), avec la taille maximale prévue pour un champ de type « Texte ».
+Une section « Champs dynamiques » est ajoutée à la fiche d'une société ; c'est sa dernière section, dans le groupe « Facturation et autres », après « Facturation ». Chaque champ y occupe une zone de saisie précédée de son libellé et de deux-points (« Collab : »), avec la taille maximale prévue pour un champ de type « Texte ».
 
 **Dans la liste**
 

@@ -50,9 +50,9 @@ Le menu se termine par les boutons bouton **\[Vider les filtres]** et bouton **\
 
 ## Bouton \[Créer un modèle d'e-mail]
 
-Situé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un nouveau modèle d'e-mail. La fiche comporte deux rubriques, « Informations générales » à gauche et « Documents » à droite.
+Situé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un nouveau modèle d'e-mail. La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : une liste à gauche et une seule section affichée à la fois. Elle en comporte trois, dans cet ordre : « Informations générales », « Objet et message » et « Documents ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 | Champ                                      | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -60,10 +60,15 @@ Situé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un no
 | **Type**                                   | Liste déroulante, sans invite de choix : le logiciel propose d'emblée « Envoi de pièces ». Le type désigne la circonstance dans laquelle le modèle sera proposé — « Envoi de pièces » pour l'envoi d'une pièce commerciale, « Relance » pour les relances clients. La liste n'est pas restreinte au module : elle contient aussi des types qui relèvent d'autres domaines du logiciel, comme la création d'un utilisateur ou l'envoi de déclarations. |
 | **Texte modifiable lors de l’utilisation** | Interrupteur sans texte, désactivé à la création. Ce libellé porte un astérisque d'obligation.                                                                                                                                                                                                                                                                                                                                                        |
 | **E-mail par défaut**                      | Interrupteur sans texte, désactivé à la création. Le modèle ainsi désigné est celui que signale la colonne **Par défaut** de la liste.                                                                                                                                                                                                                                                                                                                |
-| **Objet de l'e-mail**                      | 50 caractères au maximum. C'est l'objet que portera le message envoyé. Un pictogramme placé à droite du champ, d'infobulle « Insérer un champ dynamique », ouvre la fenêtre « Champs » décrite ci-dessous.                                                                                                                                                                                                                                            |
-| **Corps de l'e-mail**                      | 10 000 caractères au maximum. Le logiciel remplace la zone de saisie par un éditeur de texte enrichi, dont la barre d'outils offre les commandes habituelles de mise en forme — gras, listes, alignements, couleurs, tableau, insertion d'un lien, annulation — ainsi que le bouton « Insérer un champ » et l'icône « Code source HTML ».                                                                                                             |
 
-Le changement du type ne modifie pas la composition de la fiche : les mêmes rubriques et les mêmes champs sont présentés quel que soit le type retenu.
+Le changement du type ne modifie pas la composition de la fiche : les mêmes sections et les mêmes champs sont présentés quel que soit le type retenu.
+
+## Section « Objet et message »
+
+| Champ                 | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                      |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objet de l'e-mail** | 50 caractères au maximum. C'est l'objet que portera le message envoyé. Un pictogramme placé à droite du champ, d'infobulle « Insérer un champ dynamique », ouvre la fenêtre « Champs » décrite ci-dessous.                                                                                                                                |
+| **Corps de l'e-mail** | 10 000 caractères au maximum. Le logiciel remplace la zone de saisie par un éditeur de texte enrichi, dont la barre d'outils offre les commandes habituelles de mise en forme — gras, listes, alignements, couleurs, tableau, insertion d'un lien, annulation — ainsi que le bouton « Insérer un champ » et l'icône « Code source HTML ». |
 
 ## Fenêtre « Champs » : les champs dynamiques
 
@@ -90,9 +95,9 @@ La liste des codes est la même quel que soit le type du modèle.
 
 La fenêtre « Champs » se referme par bouton **\[Annuler]**.
 
-## Rubrique « Documents »
+## Section « Documents »
 
-Cette rubrique, placée à droite de la rubrique « Informations générales », présente les documents attachés au modèle. Tant qu'aucun document n'est lié, elle affiche « Aucun document lié ». Le bouton **\[Lier un document]**, à droite de ce message, permet d'ajouter un document.
+Cette section présente les documents attachés au modèle. Tant qu'aucun document n'est lié, elle affiche « Aucun document lié ». Le bouton **\[Lier un document]** permet d'ajouter un document.
 
 ## Bouton \[Enregistrer]
 

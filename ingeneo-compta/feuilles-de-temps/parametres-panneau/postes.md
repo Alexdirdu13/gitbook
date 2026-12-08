@@ -15,7 +15,7 @@ Le fichier « Postes » recense les postes que peuvent occuper vos collaborateur
 
 <figure><img src="../../.gitbook/assets/12-cm1401.jpg" alt="Écran Postes"><figcaption><p>Écran « Postes » de la nouvelle interface</p></figcaption></figure>
 
-Un poste est ensuite proposé à deux endroits : dans la rubrique « Composition » d'un groupe de travail, dans le panneau Paramètres, onglet « Données », catégorie « Organisation et temps », puis « Groupes de travail (GI) », où chaque membre du groupe occupe un poste ; et dans la rubrique « Postes » de la fiche d'un utilisateur, dans le panneau Paramètres, rubrique « Feuilles de temps », puis « Utilisateurs ».
+Un poste est ensuite proposé à deux endroits : dans la section « Composition » d'un groupe de travail, dans le panneau Paramètres, onglet « Données », catégorie « Organisation et temps », puis « Groupes de travail (GI) », où chaque membre du groupe occupe un poste ; et dans la rubrique « Postes » de la fiche d'un utilisateur, dans le panneau Paramètres, rubrique « Feuilles de temps », puis « Utilisateurs ».
 
 Un poste peut être déclaré **tête de groupe** : c'est ce qui permettra de désigner comme responsable le collaborateur qui l'occupe au sein d'un groupe de travail. Il doit toujours exister au moins un poste tête de groupe.
 
@@ -41,9 +41,9 @@ En bas à droite du panneau, le bouton **\[Créer un poste]** ouvre une fiche vi
 
 Deux situations empêchent la suppression d'un poste, et le logiciel vous l'indique alors : le poste est le seul à être déclaré tête de groupe, ou il a déjà été affecté à au moins un collaborateur.
 
-## Rubrique « Poste »
+## Section « Informations générales »
 
-La fiche d'un poste ne comporte que cette seule rubrique.
+La fiche d'un poste est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, tête de groupe) et « Historique » (création). La rubrique « Poste » n'existe plus : ses champs sont répartis entre ces deux sections.
 
 | Champ                         | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                 |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -51,7 +51,9 @@ La fiche d'un poste ne comporte que cette seule rubrique.
 | **Tête de groupe de travail** | Interrupteur, désactivé sur une fiche vierge. Lorsque le poste que vous consultez est le seul poste tête de groupe existant, l'interrupteur est activé et verrouillé (grisé) et une infobulle vous en donne la raison : « Il doit exister au moins une tête de groupe. » Cette infobulle n'apparaît que sur la fiche d'un poste existant, alors que la règle vaut dans tous les cas. |
 | **Descriptif**                | Zone de texte libre.                                                                                                                                                                                                                                                                                                                                                                 |
 
-Sur la fiche d'un poste existant, deux informations supplémentaires vous sont présentées, sur la même ligne et sans être saisissables : **Créé le**, qui porte la date de création du poste, et **par**, qui porte le nom de l'utilisateur qui l'a créé.
+## Section « Historique »
+
+Cette section présente deux informations, sans être saisissables : **Créé le**, qui porte la date de création du poste, et **par**, qui porte le nom de l'utilisateur qui l'a créé.
 
 bouton **\[Enregistrer]**
 

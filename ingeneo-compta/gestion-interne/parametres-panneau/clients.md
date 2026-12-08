@@ -16,7 +16,9 @@ Le fichier « Clients » est commun à plusieurs modules d'Ingeneo Compta. Ainsi
 
 <figure><img src="../../.gitbook/assets/16-cm60.png" alt="Écran Clients"><figcaption><p>Écran « Clients » de la nouvelle interface</p></figcaption></figure>
 
-La fiche client ne présente pas les mêmes rubriques selon le module depuis lequel vous l'ouvrez. Ce chapitre décrit la fiche telle qu'elle se présente **depuis la gestion interne**.
+La fiche client ne présente pas les mêmes sections selon le module depuis lequel vous l'ouvrez. Ce chapitre décrit la fiche telle qu'elle se présente **depuis la gestion interne**.
+
+La fiche s'organise en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), réparties en deux groupes. Le groupe « Fiche » réunit « Identification », « Activité », « Suivi commercial », « Adresses », « Coordonnées bancaires », « Documents » et « Historique ». Le groupe « Comptabilité et facturation » réunit notamment « Informations comptables », « Règlement », « Facturation », « Relances » et « Modèles d'impression ». Le même bouton \[Enregistrer] enregistre l'ensemble des sections.
 
 ## La liste des clients
 
@@ -47,24 +49,37 @@ Les autres commandes n'apparaissent que lorsque des clients sont sélectionnés,
 
 Un client qui sert ne peut pas être supprimé : le logiciel refuse et vous répond « _Le client "…" ne peut être supprimé car il est lié à des projets, des actions, des opportunités, des pièces commerciales ou des règlements._ ». Un client auquel est rattachée une mission est concerné : dans ce message, vos missions comptent parmi les « projets ». Si vous en supprimez plusieurs à la fois, le logiciel s'arrête sur le premier client concerné.
 
-## Rubrique « Identification »
+## Section « Identification »
 
 <figure><img src="../../.gitbook/assets/16-cm60-11-identification.png" alt="Clients, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/16-cm60-12-identification.png" alt="Clients, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
 
-| Champ                 | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                           |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Code client**    | Vous ne le saisissez qu'à la création : sur la fiche d'un client existant, il n'est plus modifiable.                                                                                                                                                                                                           |
-| 2. **Raison sociale** | <p><br><strong>N° de TVA intracommunautaire</strong>, <strong>Forme juridique</strong>, <strong>Capital</strong>, <strong>Groupe</strong>, <strong>Nombre de salariés</strong>, <strong>Descriptif</strong> : facultatifs, en saisie libre.</p>                                                                |
-| 3. **N° de Siren**    | Le bouton **\[Lire Siren]**, accolé au numéro, va chercher les informations publiques de l'entreprise correspondante : il complète le numéro de TVA intracommunautaire, la forme juridique, le capital, le code NAF, le nombre de salariés et le descriptif, et ajoute son adresse à la rubrique « Adresses ». |
-| 4. **Code NAF**       | Le code n'est pas saisissable directement ; vous le choisissez par son libellé, à l'aide du pictogramme « Loupe ».                                                                                                                                                                                             |
+| Champ                 | Ce qu'il faut savoir                                                                                                                                                                                                                                            |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code client**    | Vous ne le saisissez qu'à la création : sur la fiche d'un client existant, il n'est plus modifiable.                                                                                                                                                            |
+| 2. **Raison sociale** | Obligatoire.                                                                                                                                                                                                                                                    |
+| 3. **N° de Siren**    | Le bouton **\[Lire Siren]**, accolé au numéro, va chercher les informations publiques de l'entreprise correspondante : il reprend la raison sociale, le numéro de TVA intracommunautaire, le capital, la forme juridique, le code NAF, l'effectif et l'adresse. |
 
-**Secteur d'activité**, **Famille** et **Vendeur** : facultatifs, choisis dans une liste. **Origine** : facultatif, avec une loupe de recherche.
+**N° de TVA intracommunautaire**, **Forme juridique** et **Capital** : facultatifs, en saisie libre.
+
+## Section « Activité »
+
+| Champ           | Ce qu'il faut savoir                                                                                               |
+| --------------- | ------------------------------------------------------------------------------------------------------------------ |
+| 1. **Code NAF** | Le code n'est pas saisissable directement ; vous le choisissez par son libellé, à l'aide du pictogramme « Loupe ». |
+
+**Secteur d'activité** et **Famille** : facultatifs, choisis dans une liste. **Groupe** et **Nombre de salariés** : facultatifs, en saisie libre.
+
+## Section « Suivi commercial »
+
+**Origine** (facultatif, avec une loupe de recherche), **Vendeur** (facultatif, choisi dans une liste) et **Descriptif** (saisie libre).
+
+## Section « Historique »
 
 **Date de création** et **Créé par** : renseignés par le logiciel, ils ne se modifient pas.
 
-## Rubrique « Adresses »
+## Section « Adresses »
 
 <figure><img src="../../.gitbook/assets/16-cm60-13-adresses.png" alt="Clients, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
@@ -74,9 +89,9 @@ Un client qui sert ne peut pas être supprimé : le logiciel refuse et vous rép
 
 <figure><img src="../../.gitbook/assets/16-cm60-25-adresses.png" alt="Clients, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
-La rubrique présente les adresses du client sur trois colonnes, **Intitulé**, **Contact** et **Adresse par défaut**, et affiche « Liste vide » tant qu'aucune adresse n'a été saisie. Chaque adresse porte les commandes « Modifier », « Supprimer » et « Dupliquer », et le bouton **\[Nouvelle adresse]** (son libellé est précédé d'un « + ») en ajoute une.
+La section présente les adresses du client sur trois colonnes, **Intitulé**, **Contact** et **Adresse par défaut**, et affiche « Liste vide » tant qu'aucune adresse n'a été saisie. Chaque adresse porte les commandes « Modifier », « Supprimer » et « Dupliquer », et le bouton **\[Nouvelle adresse]** (son libellé est précédé d'un « + ») en ajoute une.
 
-## Rubrique « Informations comptables »
+## Section « Informations comptables »
 
 | Champ                       | Ce qu'il faut savoir                                                                                                                                    |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -85,19 +100,19 @@ La rubrique présente les adresses du client sur trois colonnes, **Intitulé**, 
 
 Ces deux comptes ne se saisissent qu'à la création : sur la fiche d'un client existant, ils ne sont plus modifiables.
 
-## Rubrique « Informations générales »
+## Section « Règlement »
 
 <figure><img src="../../.gitbook/assets/16-cm60-14-informations-generales.png" alt="Clients, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
 **Délai de règlement** (par exemple « 30 jours fin de mois ») et **Mode de règlement** (par exemple « Virement ») : facultatifs, choisis dans une liste.
 
-## Rubrique « Facturation »
+## Section « Facturation »
 
 <figure><img src="../../.gitbook/assets/16-cm60-15-facturation.png" alt="Clients, Rubrique « Facturation »"><figcaption><p>Rubrique « Facturation »</p></figcaption></figure>
 
 **Régime de TVA** : obligatoire. Choisissez « DOM-TOM », « Export » ou « France métropolitaine », ce dernier étant proposé par défaut. Le pictogramme d'information précise qu'il est « _Appliqué par défaut et modifiable lors de l'édition d'une pièce commerciale._ ».
 
-## Rubrique « Relances »
+## Section « Relances »
 
 <figure><img src="../../.gitbook/assets/16-cm60-16-relances.png" alt="Clients, Rubrique « Relances »"><figcaption><p>Rubrique « Relances »</p></figcaption></figure>
 
@@ -107,25 +122,25 @@ Ces deux comptes ne se saisissent qu'à la création : sur la fiche d'un client 
 | 2. **Autoriser les relances automatiques** | Positionné sur « Non ». À « Oui », le logiciel affiche une liste **Scénario**, obligatoire cette fois. |
 | 3. **Date de la dernière relance**         | Présente seulement sur la fiche d'un client existant ; elle ne se saisit pas.                          |
 
-## Rubrique « Coordonnées bancaires »
+## Section « Coordonnées bancaires »
 
 <figure><img src="../../.gitbook/assets/16-cm60-17-coordonnees-bancaires.png" alt="Clients, Rubrique « Coordonnées bancaires »"><figcaption><p>Rubrique « Coordonnées bancaires »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/16-cm60-26-coordonnees-bancaires.png" alt="Clients, Rubrique « Coordonnées bancaires »"><figcaption><p>Rubrique « Coordonnées bancaires »</p></figcaption></figure>
 
-La rubrique présente les banques du client sur trois colonnes, **Intitulé**, **IBAN** et **Défaut**, et affiche « Liste vide » tant qu'aucune n'a été saisie. Le bouton **\[Nouvelle coordonnée bancaire]** (son libellé est précédé d'un « + ») en ajoute une.
+La section présente les banques du client sur trois colonnes, **Intitulé**, **IBAN** et **Défaut**, et affiche « Liste vide » tant qu'aucune n'a été saisie. Le bouton **\[Nouvelle coordonnée bancaire]** (son libellé est précédé d'un « + ») en ajoute une.
 
-## Rubrique « Documents »
+## Section « Documents »
 
 <figure><img src="../../.gitbook/assets/16-cm60-18-documents.png" alt="Clients, Rubrique « Documents »"><figcaption><p>Rubrique « Documents »</p></figcaption></figure>
 
-La rubrique présente les documents rattachés au client sur quatre colonnes, **Description**, **Nom du fichier**, **Date** et **Créé par** ; tant qu'aucun n'est rattaché, elle affiche « Aucun document lié ». Le bouton **\[Lier un document]** vous permet d'en rattacher un.
+La section présente les documents rattachés au client sur quatre colonnes, **Description**, **Nom du fichier**, **Date** et **Créé par** ; tant qu'aucun n'est rattaché, elle affiche « Aucun document lié ». Le bouton **\[Lier un document]** vous permet d'en rattacher un.
 
-## Rubrique « Editions »
+## Section « Modèles d'impression »
 
 <figure><img src="../../.gitbook/assets/16-cm60-19-editions.png" alt="Clients, Rubrique « Editions »"><figcaption><p>Rubrique « Editions »</p></figcaption></figure>
 
-Sous l'intitulé « Modèles d'impression par défaut : », vous pouvez choisir, pour les **Devis**, les **Factures** et les **Avoirs**, le modèle d'impression propre à ce client — par exemple « Modèle facture d'honoraire » pour ses factures.
+Cette section s'appelait auparavant « Editions ». Vous pouvez y choisir, pour les **Devis**, les **Factures** et les **Avoirs**, le modèle d'impression propre à ce client — par exemple « Modèle facture d'honoraire » pour ses factures.
 
 ## Les boutons de la fiche
 

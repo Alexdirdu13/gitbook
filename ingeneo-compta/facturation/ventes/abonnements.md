@@ -14,7 +14,7 @@
 
 Cette option permet de décrire des abonnements, à partir desquels le logiciel émet automatiquement des factures aux dates voulues. Chaque abonnement s'appuie sur un devis ou une facture qui existe déjà, et qui est répliqué selon la périodicité que vous paramétrez.
 
-<figure><img src="../../.gitbook/assets/25-cm806.jpg" alt="Écran Abonnements"><figcaption><p>Écran « Abonnements » de la nouvelle interface</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/25-cm806 (1).jpg" alt="Écran Abonnements"><figcaption><p>Écran « Abonnements » de la nouvelle interface</p></figcaption></figure>
 
 Contrairement aux listes de pièces commerciales, cette liste n'est restreinte par aucun filtre à l'ouverture de l'écran : le nombre de lignes qu'elle annonce est bien le nombre d'abonnements du dossier, abonnements fermés compris.
 
@@ -28,7 +28,7 @@ La colonne **Fermé le** porte la date à laquelle l'abonnement a été fermé, 
 
 Un clic sur une ligne la sélectionne. Sous le tableau, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les abonnements de la page ou tous les abonnements. En dernière colonne de chaque ligne, un pictogramme « Autres actions » (trois points) ouvre un menu de trois entrées : « Modifier », « Dupliquer » et « Supprimer ». Cet écran n'envoie aucune facture.
 
-bouton **\[Créer un abonnement]**, en bas à droite de l'écran, ouvre une fiche vide. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran à la place de ce bouton : il indique le nombre d'abonnements sélectionnés, propose « Tout désélectionner » et porte bouton **\[Supprimer]**, qui supprime les abonnements sélectionnés, et bouton **\[Génération manuelle des factures]**, qui déclenche la génération sans attendre le traitement automatique.
+bouton **\[Créer un abonnement]**, en bas à droite de l'écran, ouvre une fiche vide. Dès qu'une ligne est sélectionnée, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer ce bouton : elle indique le nombre d'abonnements sélectionnés et porte bouton **\[Supprimer]**, qui supprime les abonnements sélectionnés, et bouton **\[Génération manuelle des factures]**, qui déclenche la génération sans attendre le traitement automatique, puis une croix « × » qui annule la sélection (la touche Échap aussi).
 
 ## La fiche d'un abonnement
 

@@ -24,7 +24,7 @@ L'écran présente la liste des commentaires types du dossier, une ligne par com
 
 Au-dessus de cette liste, la barre « Rechercher un commentaire… » permet de retrouver un commentaire type par saisie, et le bouton \[Filtres] de poser des critères sur les colonnes ; à l'extrémité droite, le bouton \[Vue] permet de gérer vos vues et de choisir les colonnes affichées, et le bouton \[Exporter] ouvre le menu d'édition de la liste. Si la liste vous paraît courte alors qu'aucun critère n'est posé, c'est donc qu'elle contient réellement peu de commentaires types, et non qu'un filtre en masque une partie.
 
-Un clic sur une ligne la sélectionne. Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les commentaires de la page ou tous les commentaires. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place de la barre du bas : il propose « Tout désélectionner » et le bouton \[Supprimer].
+Un clic sur une ligne la sélectionne. Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les commentaires de la page ou tous les commentaires. Dès qu'une ligne est sélectionnée, un bandeau apparaît au-dessus du pied de l'écran, dont les boutons restent affichés : il propose le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne et ouvre un menu à trois entrées : « Modifier », pour modifier le commentaire type, « Dupliquer », pour le dupliquer, et « Supprimer », pour le supprimer. La duplication reprend les informations du commentaire d'origine dans une nouvelle fiche que vous complétez avant de l'enregistrer ; le libellé y est proposé sous la forme « Copie de » suivi du libellé d'origine, et rien n'est créé tant que vous n'avez pas cliqué sur \[Enregistrer].
 
@@ -36,11 +36,11 @@ bouton **\[Supprimer]**
 
 Il s'affiche dans le bandeau de sélection, en bas de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime les commentaires types sélectionnés.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm805-11-informations-generales.png" alt="Commentaires types, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-La fiche d'un commentaire type ne comporte que cette rubrique, et deux champs, tous deux obligatoires.
+La fiche d'un commentaire type ne comporte que cette [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), dont le résumé est « Libellé, texte », et deux champs, tous deux obligatoires.
 
 | Champ          | Ce qu'il faut savoir                                                                                          |
 | -------------- | ------------------------------------------------------------------------------------------------------------- |

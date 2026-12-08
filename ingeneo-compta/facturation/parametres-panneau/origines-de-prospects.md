@@ -39,11 +39,11 @@ Placé en bas à droite de l'écran, il ouvre une fiche vierge pour créer une n
 
 ## Bouton \[Supprimer]
 
-Il apparaît dans le bandeau de sélection, au bas de l'écran, dès qu'une ligne est sélectionnée par un clic ; le bandeau remplace alors le bouton \[Créer une origine] et propose « Tout désélectionner ». Le bouton porte sur les origines sélectionnées.
+Il apparaît dans la barre de sélection, au-dessus du pied de l'écran, dès qu'une ligne est sélectionnée par un clic ; le bouton \[Créer une origine] reste affiché dans le pied, et la croix « × » de la barre (comme la touche Échap) annule la sélection. Le bouton porte sur les origines sélectionnées.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
-La fiche d'une origine de prospect ne comporte que cette seule rubrique, avec deux champs :
+La fiche d'une origine de prospect ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), avec deux champs :
 
 | Champ           | Ce qu'il faut savoir                                                                                                                                                                           |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

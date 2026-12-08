@@ -41,7 +41,7 @@ Contrairement à l'option « Import Excel » du même menu, cet écran ne propos
 
 Ce volet s'ouvre sur le côté droit de l'écran. Il ne propose ni liste de banque, ni liste de compte, ni modèle d'import.
 
-**Source du document** : deux onglets, « Depuis mon poste » (affiché à l'ouverture) et « Depuis la GED ». Sous « Depuis mon poste », une zone invite à « Déposer un document ici ou parcourir vos fichiers » : le fichier remis par votre banque se dépose dans cette zone ou se choisit dans le sélecteur de fichiers de votre poste. Vous ne pouvez sélectionner **qu'un seul fichier à la fois**. L'onglet « Depuis la GED » ouvre un second volet « Sélection d'un document » : non vérifié, onglet non ouvert.
+**Source du document** : deux onglets, « Depuis mon poste » (affiché à l'ouverture) et « Depuis la GED ». Sous « Depuis mon poste », une zone invite à « Déposer un document ici ou parcourir vos fichiers » : le fichier remis par votre banque se dépose dans cette zone ou se choisit dans le sélecteur de fichiers de votre poste. Vous ne pouvez sélectionner **qu'un seul fichier à la fois**.
 
 Le volet annonce « Formats acceptés : .ofx, .qfx — nom de 100 caractères maximum » et **le sélecteur ne propose que les fichiers de ces deux extensions**. Vérifiez donc, avant de cliquer, que le fichier sélectionné est bien celui que vous avez téléchargé depuis votre banque au format OFX.
 

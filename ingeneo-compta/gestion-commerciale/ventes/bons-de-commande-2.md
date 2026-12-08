@@ -43,7 +43,7 @@ Sous le tableau, « Sélectionner la page » sélectionne les lignes de la page 
 
 Selon les droits qui vous ont été attribués, certaines de ces commandes peuvent ne pas vous être proposées.
 
-En bas à droite de l'écran, bouton **\[Créer un bon de commande]** ouvre une fiche de bon de commande vide. Dès qu'au moins un bon est sélectionné, un bandeau remplace cette barre et indique « 1 bon de commande sélectionnée », suivi du lien « Tout désélectionner » ; il propose bouton **\[Supprimer]**, qui supprime tous les bons de commande sélectionnés, bouton **\[Envoyer tout par mail]**, et deux boutons qui transfèrent en une seule fois tous ceux qui ont été sélectionnés : bouton **\[Générer les factures]** et bouton **\[Générer les bons de livraison]**, décrits plus bas.
+En bas à droite de l'écran, bouton **\[Créer un bon de commande]** ouvre une fiche de bon de commande vide. Dès qu'au moins un bon est sélectionné, un bandeau apparaît au-dessus de cette barre, qui reste affichée, et indique « 1 bon de commande sélectionnée », suivi d'une croix « × » qui annule la sélection (la touche Échap aussi) ; il propose bouton **\[Supprimer]**, qui supprime tous les bons de commande sélectionnés, bouton **\[Envoyer tout par mail]**, et deux boutons qui transfèrent en une seule fois tous ceux qui ont été sélectionnés : bouton **\[Générer les factures]** et bouton **\[Générer les bons de livraison]**, décrits plus bas.
 
 ## Rubrique « Informations générales »
 

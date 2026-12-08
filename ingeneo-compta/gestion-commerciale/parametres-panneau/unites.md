@@ -24,7 +24,7 @@ Chaque unité comporte un code et un libellé, et peut être mise en relation av
 
 La liste présente deux colonnes : **Code** et **Libellé**. Elle est triée par défaut sur le code, dans l'ordre croissant, et chacune des deux colonnes peut servir de critère de tri.
 
-Au-dessus de la liste, la barre « Rechercher une unité… » et le bouton \[Filtres] permettent de restreindre l'affichage ; sans critère, la totalité des unités créées pour la société est affichée. Les deux champs de la rubrique « Facture électronique » de la fiche ne figurent pas dans la liste : le rattachement d'une unité au fichier normé n'est donc visible qu'en ouvrant la fiche.
+Au-dessus de la liste, la barre « Rechercher une unité… » et le bouton \[Filtres] permettent de restreindre l'affichage ; sans critère, la totalité des unités créées pour la société est affichée. Les deux champs de la section « Facture électronique » de la fiche ne figurent pas dans la liste : le rattachement d'une unité au fichier normé n'est donc visible qu'en ouvrant la fiche.
 
 Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît à son extrémité droite et ouvre un menu à trois entrées : « Modifier » ouvre la fiche de l'unité en modification, « Dupliquer » ouvre une fiche préremplie à partir de l'unité choisie et « Supprimer » supprime l'unité. Au-dessus de la liste, le bouton \[Vue] permet de choisir les colonnes affichées et d'enregistrer des vues, et le bouton \[Exporter] donne accès à l'aperçu, à l'impression et aux exports de la liste. Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » étendent la sélection à la page affichée ou à toutes les unités.
 
@@ -34,24 +34,26 @@ Situé dans la barre du bas, à droite, hors du tableau, il ouvre une fiche vier
 
 ## Bouton \[Supprimer]
 
-Il apparaît dans le bandeau de sélection, qui s'affiche au bas de l'écran dès qu'une ligne est sélectionnée (« 1 unité sélectionnée », avec le lien « Tout désélectionner ») et remplace alors la barre où figure \[Créer une unité] ; il supprime toutes les unités sélectionnées. Tant qu'aucune ligne n'est sélectionnée, il n'est pas affiché.
+Il apparaît dans le bandeau de sélection, qui s'affiche au-dessus du pied de l'écran dès qu'une ligne est sélectionnée (« 1 unité sélectionnée », avec une croix « × » qui annule la sélection, comme la touche Échap) ; la barre où figure \[Créer une unité] reste affichée ; il supprime toutes les unités sélectionnées. Tant qu'aucune ligne n'est sélectionnée, il n'est pas affiché.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm290-11-informations-generales.png" alt="Unités, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-| Champ          | Ce qu'il faut savoir                                                                                                                                                                                                                     |
-| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Code**    | 10 caractères au maximum. C'est le code sous lequel l'unité est proposée dans les autres écrans, et c'est aussi la clé de tri de la liste. Si vous le laissez vide, le logiciel affiche le message « Le champ "Code" est obligatoire. ». |
-| 2. **Libellé** | 50 caractères au maximum. Il précise en clair ce que le code désigne, par exemple « Kilogrammes » pour le code « Kg ».                                                                                                                   |
+La fiche d'une unité est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md). La section « Informations générales » a pour résumé « Code, libellé ».
 
-## Rubrique « Facture électronique »
+| Champ          | Ce qu'il faut savoir                                                                                                                                                                                                                                                                  |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code**    | 10 caractères au maximum, non modifiable une fois l'unité enregistrée. C'est le code sous lequel l'unité est proposée dans les autres écrans, et c'est aussi la clé de tri de la liste. Si vous le laissez vide, le logiciel affiche le message « Le champ "Code" est obligatoire. ». |
+| 2. **Libellé** | 50 caractères au maximum. Il précise en clair ce que le code désigne, par exemple « Kilogrammes » pour le code « Kg ».                                                                                                                                                                |
+
+## Section « Facture électronique »
 
 <figure><img src="../../.gitbook/assets/18-cm290-12-facture-electronique.png" alt="Unités, Rubrique « Facture électronique »"><figcaption><p>Rubrique « Facture électronique »</p></figcaption></figure>
 
-Le logiciel affiche en tête de cette rubrique le texte suivant : « Cette rubrique est présente pour une période de transition le temps de la généralisation de la facture électronique. La norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation les unités actuelles avec ce fichier. »
+Cette section n'apparaît que selon le paramétrage : elle n'était pas proposée sur la fiche relevée. Le logiciel affiche en tête de cette section le texte suivant : « Cette rubrique est présente pour une période de transition le temps de la généralisation de la facture électronique. La norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation les unités actuelles avec ce fichier. »
 
-Autrement dit, vos unités restent les vôtres, avec vos propres codes et vos propres libellés ; cette rubrique sert à indiquer, pour chacune, à quelle unité de la norme elle correspond. Les unités de la norme sont mises à disposition par votre cabinet, chacune avec un code court et un libellé.
+Autrement dit, vos unités restent les vôtres, avec vos propres codes et vos propres libellés ; cette section sert à indiquer, pour chacune, à quelle unité de la norme elle correspond. Les unités de la norme sont mises à disposition par votre cabinet, chacune avec un code court et un libellé.
 
 Elle comporte deux champs :
 

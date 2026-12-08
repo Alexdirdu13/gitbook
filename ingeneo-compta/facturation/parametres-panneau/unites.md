@@ -16,7 +16,7 @@ Cet écran s'ouvre depuis le panneau « Paramètres » : « Paramètres > Donné
 
 Cette option vous permet de gérer les unités de mesure que vous utilisez avec les quantités : elles sont proposées dans les fiches articles ainsi que dans les comptes généraux et auxiliaires qui gèrent des quantités.
 
-Une unité se compose d'un code, obligatoire, et d'un libellé, facultatif. Une rubrique complémentaire vous permet de mettre chaque unité en relation avec le fichier normé de la facture électronique.
+Une unité se compose d'un code, obligatoire, et d'un libellé, facultatif. Une section complémentaire, « Facture électronique », vous permet de mettre chaque unité en relation avec le fichier normé de la facture électronique ; elle n'apparaît que selon le paramétrage.
 
 ## La liste des unités
 
@@ -24,7 +24,7 @@ La liste présente deux colonnes : **Code** et **Libellé**. Elle est triée par
 
 Au-dessus de la liste, la barre « Rechercher une unité… » et le bouton **\[Filtres]** permettent de restreindre l'affichage ; sans critère, la totalité des unités est affichée. La liste ne comporte pas de colonne de statut.
 
-Les deux champs de la rubrique « Facture électronique » de la fiche ne figurent pas dans la liste : le rattachement d'une unité au fichier normé n'est donc pas visible depuis la liste, seulement depuis la fiche de l'unité.
+Les deux champs de la section « Facture électronique » de la fiche ne figurent pas dans la liste : le rattachement d'une unité au fichier normé n'est donc pas visible depuis la liste, seulement depuis la fiche de l'unité.
 
 Lorsqu'aucune unité n'a encore été créée, le logiciel affiche le message « Aucun élément à afficher. ». Le pied de la liste indique le nombre d'unités affichées (« 1 à 6 sur 6 »).
 
@@ -36,20 +36,20 @@ Situé dans la barre du bas, à droite, hors du tableau, il ouvre une fiche vier
 
 ## Bouton \[Supprimer]
 
-Il apparaît dans le bandeau de sélection, qui s'affiche au bas de l'écran dès qu'une ligne est sélectionnée (avec le lien « Tout désélectionner ») et remplace alors la barre où figure \[Créer une unité] ; il porte sur les unités sélectionnées.
+Il apparaît dans la barre de sélection, qui s'affiche au-dessus du pied de l'écran dès qu'une ligne est sélectionnée (avec une croix « × » qui annule la sélection, comme la touche Échap) ; \[Créer une unité] reste affiché dans le pied ; il porte sur les unités sélectionnées.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
-La fiche d'une unité s'ouvre sur cette rubrique, suivie de la rubrique « Facture électronique » ; les deux sont affichées simultanément.
+La fiche d'une unité est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md). Elle s'ouvre sur la section « Informations générales » (résumé « Code, libellé »), qui est toujours présente ; la section « Facture électronique » n'apparaît que selon le paramétrage.
 
-| Champ       | Ce qu'il faut savoir      |
-| ----------- | ------------------------- |
-| **Code**    | 10 caractères au maximum. |
-| **Libellé** | 50 caractères au maximum. |
+| Champ       | Ce qu'il faut savoir                                                             |
+| ----------- | -------------------------------------------------------------------------------- |
+| **Code**    | 10 caractères au maximum. Une fois l'unité enregistrée, son code ne change plus. |
+| **Libellé** | 50 caractères au maximum.                                                        |
 
-## Rubrique « Facture électronique »
+## Section « Facture électronique »
 
-Le logiciel affiche en tête de cette rubrique le texte suivant : « Cette rubrique est présente pour une période de transition le temps de la généralisation de la facture électronique. La norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation les unités actuelles avec ce fichier. »
+Lorsqu'elle est affichée, le logiciel présente en tête de cette section le texte suivant : « Cette rubrique est présente pour une période de transition le temps de la généralisation de la facture électronique. La norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation les unités actuelles avec ce fichier. »
 
 | Champ                                      | Ce qu'il faut savoir                                                                                                                                                                                                                      |
 | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

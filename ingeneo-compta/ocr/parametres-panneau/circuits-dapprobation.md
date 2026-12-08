@@ -7,8 +7,8 @@
 {% hint style="success" %}
 **En bref** — Un circuit d'approbation soumet une pièce à l'accord d'une ou plusieurs personnes, niveau par niveau, avant sa comptabilisation.
 
-* Pour créer un circuit : bouton \[Nouveau], saisissez le « Libellé », puis bouton \[Enregistrer].
-* Pour ajouter un niveau d'approbation : bouton \[Nouvelle ligne], choisissez un poste ou un utilisateur, puis pictogramme « Valider ».
+* Pour créer un circuit : bouton \[Créer un circuit de validation], saisissez le « Libellé », puis bouton \[Enregistrer].
+* Pour ajouter un niveau d'approbation : section « Niveaux de validation », bouton « Ajouter un niveau », choisissez un poste ou un utilisateur, puis pictogramme « Valider ».
 * Pour n'approuver que les pièces importantes : renseignez le « Montant minimum d'application », puis bouton \[Enregistrer].
 {% endhint %}
 
@@ -22,11 +22,11 @@ Vous définissez ici autant de circuits que nécessaire. Chacun se compose de **
 
 La grille présente la liste des circuits existants, avec pour chacun son **Libellé**, son **Nombre de niveaux** et l'indication **Par défaut**. Les pictogrammes présents sur chaque ligne, « Modifier » (un crayon) et « Supprimer » (une corbeille), permettent de modifier ou de supprimer un circuit.
 
-En bas de l'écran, le bouton **\[Nouveau]** crée un circuit et le bouton **\[Supprimer]** supprime ceux que vous avez cochés.
+En bas de l'écran, le bouton **\[Créer un circuit de validation]** crée un circuit et le bouton **\[Supprimer]** supprime ceux que vous avez cochés.
 
 **Créer ou modifier un circuit**
 
-Le formulaire tient dans une seule rubrique, **Informations générales**, dont les éléments sont décrits ci-dessous dans leur ordre d'affichage.
+Le formulaire est organisé en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Informations générales » (le libellé, le circuit par défaut et le montant minimum d'application), « Niveaux de validation » et « Notifications ». Leurs éléments sont décrits ci-dessous dans leur ordre d'affichage.
 
 ## Libellé
 
@@ -46,7 +46,7 @@ Si vous n'entrez pas de montant, toutes les factures, quel que soit leur montant
 
 Ce texte est également accessible à l'écran : un pictogramme « Information » suit le champ et l'affiche lorsque vous cliquez dessus.
 
-## Les niveaux d'approbation
+## Les niveaux d'approbation (section « Niveaux de validation »)
 
 Chaque niveau désigne qui doit donner son accord. Vous disposez de deux manières de le faire :
 
@@ -59,17 +59,17 @@ Les niveaux s'enchaînent dans l'ordre indiqué : le niveau 2 n'est sollicité q
 
 Le tableau des niveaux porte trois colonnes — **Niveau**, **Poste** et **Utilisateur** — et affiche « Liste vide » tant qu'aucun niveau n'est défini.
 
-Ses deux boutons lui sont propres : bouton **\[Nouvelle ligne]** ajoute un niveau, bouton **\[Supprimer]** retire ceux que vous avez cochés. Ne confondez pas ce dernier avec le bouton de même nom situé en bas de l'écran, qui supprime des circuits.
+Ses deux boutons lui sont propres : bouton « Ajouter un niveau » ajoute un niveau, bouton « Supprimer les niveaux cochés » retire ceux que vous avez cochés. Ne confondez pas ce dernier avec le bouton de même nom situé en bas de l'écran, qui supprime des circuits.
 
-Lorsque vous cliquez sur bouton **\[Nouvelle ligne]**, le logiciel ajoute une ligne au tableau. Il attribue lui-même le numéro de la colonne **Niveau**, qui n'est pas modifiable : les niveaux se numérotent donc dans leur ordre de création. Les colonnes **Poste** et **Utilisateur** sont deux listes déroulantes ; vous renseignez l'une ou l'autre. La ligne porte enfin une case à cocher (infobulle « Sélectionner »), qui sert à la désigner pour le bouton **\[Supprimer]**, et deux pictogrammes : « Valider », qui valide la ligne saisie, et « Effacer », qui l'abandonne. Une fois la ligne validée, le pictogramme « Valider » est remplacé par « Modifier » (un crayon), qui permet de la reprendre.
+Lorsque vous cliquez sur « Ajouter un niveau », le logiciel ajoute une ligne au tableau. Il attribue lui-même le numéro de la colonne **Niveau**, qui n'est pas modifiable : les niveaux se numérotent donc dans leur ordre de création. Les colonnes **Poste** et **Utilisateur** sont deux listes déroulantes ; vous renseignez l'une ou l'autre. La ligne porte enfin une case à cocher (infobulle « Sélectionner »), qui sert à la désigner pour le bouton « Supprimer les niveaux cochés », et deux pictogrammes : « Valider », qui valide la ligne saisie, et « Effacer », qui l'abandonne. Une fois la ligne validée, le pictogramme « Valider » est remplacé par « Modifier » (un crayon), qui permet de la reprendre.
 
 Un niveau doit désigner **soit** un poste, **soit** un utilisateur — jamais les deux, jamais aucun. Si vous ne respectez pas cette règle, le logiciel affiche le message « Vous devez choisir un poste ou un utilisateur. »
 
-## Notification par e-mail
+## Notification par e-mail (section « Notifications »)
 
 <figure><img src="../../.gitbook/assets/33-cm561-13-chevron-retour.png" alt="Circuits d’approbation, Rubrique « Chevron « Retour » »"><figcaption><p>Rubrique « Chevron « Retour » »</p></figcaption></figure>
 
-**Souhaitez-vous notifier par e-mail les attentes d'approbation nominatives ?**
+**Notifier par e-mail les approbations attendues**
 
 Si l'interrupteur est activé, lorsqu'une approbation est attendue par un utilisateur nommé (et non un poste générique), ledit utilisateur recevra un e-mail d'information.
 

@@ -11,13 +11,15 @@
 * Pour gérer les échéances : activez « Gérer les échéances », choisissez les délais de règlement par défaut, puis bouton \[Enregistrer].
 {% endhint %}
 
-Cette option est ainsi nommée parce qu'elle regroupe des paramètres dont plusieurs modules ont besoin pour fonctionner de concert. L'écran l'annonce lui-même par la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
+Cette option est ainsi nommée parce qu'elle regroupe des paramètres dont plusieurs modules ont besoin pour fonctionner de concert. La section « Devise et banque » l'annonce elle-même par la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
 
 <figure><img src="../../.gitbook/assets/7-cm205.jpg" alt="Écran Multimodules"><figcaption><p>Écran « Multimodules » de la nouvelle interface</p></figcaption></figure>
 
-L'écran se compose de deux rubriques, sans onglet ni liste. Les champs suivis d'un astérisque sont obligatoires. Certaines questions n'apparaissent qu'en fonction de vos réponses aux précédentes : la liste des champs affichés n'est donc pas la même pour tous les dossiers.
+L'écran est organisé en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité ». Il n'a ni onglet ni liste. Les champs suivis d'un astérisque sont obligatoires. Certaines questions n'apparaissent qu'en fonction de vos réponses aux précédentes : la liste des champs affichés n'est donc pas la même pour tous les dossiers.
 
-## Rubrique « Paramètres - Informations relevant de plusieurs modules »
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
+
+Les champs ci-dessous se répartissent entre ces cinq sections.
 
 | Champ                                                                                                | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -36,9 +38,11 @@ L'écran se compose de deux rubriques, sans onglet ni liste. Les champs suivis d
 | **Banque par défaut**                                                                                | Liste déroulante alimentée par les banques du dossier ; tant que vous n'avez rien choisi, elle affiche « Sélectionnez ».                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | <p><strong>Corps des textes dans les éditions</strong><br><em>Obligatoire</em></p>                   | Ce paramètre détermine la taille d'affichage des textes standards dans les éditions ; sa valeur doit être comprise entre 8 et 18.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
-## Rubrique « Type de revenus et mode d'imposition »
+## Section « Fiscalité »
 
-Un avertissement en rouge ouvre cette rubrique : « La modification du type de revenus et mode d’imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. » Lisez-le avant toute modification : la portée de ce changement dépasse le dossier annuel sur lequel vous êtes positionné.
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
+
+Un avertissement en rouge ouvre cette section : « La modification du type de revenus et mode d’imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. » Lisez-le avant toute modification : la portée de ce changement dépasse le dossier annuel sur lequel vous êtes positionné.
 
 **Type de revenus et mode d’imposition** \* : indiquez le régime auquel est soumise la société gérée. La liste propose « Bénéfices Agricoles », « Bénéfices Industriels et Commerciaux / Impôts sur le Revenu », « Bénéfices Industriels et Commerciaux / Impôts sur les Sociétés », « Bénéfices Non Commerciaux », « Non imposable », « Nouvelle-Calédonie », « Revenus Fonciers », « Revenus Fonciers Professionnels » et « Revenus Fonciers professionnels et non professionnels ». Tant que vous n'avez rien choisi, la liste affiche « Sélectionnez ».
 
@@ -46,4 +50,4 @@ Prenez garde aux deux dernières valeurs, qui se ressemblent beaucoup : « Reven
 
 bouton **\[Enregistrer]**
 
-Il enregistre l'ensemble des paramètres de l'écran. C'est le seul bouton de cet écran : il n'y a ni retour, ni annulation, ni impression.
+Il enregistre l'ensemble des sections de l'écran. C'est le seul bouton de cet écran : il n'y a ni retour, ni annulation, ni impression.

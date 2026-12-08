@@ -55,9 +55,9 @@ Selon les droits qui vous sont accordés, l'un ou l'autre de ces pictogrammes pe
 
 Il ouvre une fiche vide. C'est le seul bouton de la barre basse de la liste, et il vous est proposé même lorsque la liste est vide.
 
-## La fiche d'une famille — rubrique « Informations générales »
+## La fiche d'une famille — section « Informations générales »
 
-La fiche ne comporte qu'une rubrique et deux champs.
+La fiche remplace la liste dans le panneau. Elle ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), « Informations générales » (résumé « Libellé, description »), et deux champs.
 
 | Champ                                                   | Ce qu'il faut savoir                                                                                                                                                                                    |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

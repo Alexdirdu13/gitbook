@@ -142,4 +142,4 @@ Si vous transférez plusieurs bons de livraison d'un même client, le logiciel v
 
 bouton **\[Créer un bon de livraison]** : placé en bas à droite de l'écran, il crée un bon de livraison.
 
-bouton **\[Supprimer]** : présent dans le bandeau de sélection (« 1 bon de livraison sélectionné », suivi du lien « Tout désélectionner ») une fois des bons sélectionnés, il supprime tous les bons de livraison sélectionnés dans la liste. Le même bandeau propose aussi bouton **\[Envoyer tout par mail]** et bouton **\[Générer les factures]** ; il prend la place de \[Créer un bon de livraison] tant qu'un bon est sélectionné.
+bouton **\[Supprimer]** : présent dans le bandeau de sélection (« 1 bon de livraison sélectionné », suivi d'une croix « × » qui annule la sélection, comme la touche Échap) une fois des bons sélectionnés, il supprime tous les bons de livraison sélectionnés dans la liste. Le même bandeau propose aussi bouton **\[Envoyer tout par mail]** et bouton **\[Générer les factures]** ; il apparaît au-dessus du pied de l'écran, où \[Créer un bon de livraison] reste affiché.

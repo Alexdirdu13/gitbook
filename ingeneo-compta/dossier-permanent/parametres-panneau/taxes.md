@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran est le fichier de référence des taxes que la société peut déclarer ou payer, avec leur périodicité et leurs échéances ; elles sont ensuite proposées dans « Fiscal », « Autres taxes ».
 
-* Pour créer une taxe : bouton \[Nouveau], renseignez la fiche, puis bouton \[Enregistrer].
+* Pour créer une taxe : bouton \[Créer une taxe], renseignez la fiche, puis bouton \[Enregistrer].
 * Pour reprendre des taxes prédéfinies : bouton \[Chargement taxes], puis cochez celles qui vous intéressent.
 * Pour retirer des taxes : cochez leurs cases, puis bouton \[Supprimer].
 {% endhint %}
@@ -58,18 +58,18 @@ Il est placé à côté du Bouton \[Créer une taxe] : l'un ouvre une fiche vide
 
 bouton **\[Supprimer]**
 
-Sélectionnez les taxes à supprimer en cliquant sur leurs lignes : un bandeau apparaît en bas de l'écran, à la place des deux boutons précédents ; il indique le nombre de taxes sélectionnées, propose le lien « Tout désélectionner » et porte ce bouton.
+Sélectionnez les taxes à supprimer en cliquant sur leurs lignes : une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer les deux boutons précédents ; elle indique le nombre de taxes sélectionnées, porte ce bouton et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 **Supprimer une taxe supprime aussi toutes les lignes qui s'y rapportent dans le menu « Fiscal », sous-option « Autres taxes ».** Avant de supprimer une taxe de référence, allez donc voir dans « Autres taxes » ce qui lui est rattaché : c'est la seule façon de savoir ce que vous perdez. Il en va de même lorsque la même taxe est supprimée depuis la commande de suppression d'une ligne de la liste.
 
-La fiche comporte deux rubriques.
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales », « Planification », « Document lié » et « Historique ». « Libellé », « Description » et « Commentaire » se trouvent dans « Informations générales » ; « Périodicité » et les échéances, dans « Planification ».
 
 * **Libellé** \* : le nom de la taxe. Champ obligatoire, **limité à vingt caractères** : la plupart des taxes doivent donc être abrégées, et c'est la description qui porte leur nom complet.
 * **Description** : le libellé complet ou la définition de la taxe, sur plusieurs lignes, jusqu'à mille caractères. C'est ce texte qui apparaît dans la colonne « Description » de la liste.
-* **Périodicité** \* : quatre boutons, « Mensuelle », « Trimestrielle », « Annuelle » et « Personnalisée ». Champ obligatoire. Le choix que vous faites ici **change la suite de la rubrique** (voir ci-dessous).
+* **Périodicité** \* : quatre boutons, « Mensuelle », « Trimestrielle », « Annuelle » et « Personnalisée ». Champ obligatoire. Le choix que vous faites ici **change la suite de la section « Planification »** (voir ci-dessous).
 * **Commentaire** : une seconde zone de texte libre, sur plusieurs lignes, jusqu'à mille caractères.
 
-La rubrique se termine par les informations de suivi, qui ne sont jamais saisissables : **Date de création :**, **Créé par :**, **Date de modification :** et **Modifié par :**. Elles n'apparaissent pas sur une fiche de création.
+La section « Historique » présente les informations de suivi, qui ne sont jamais saisissables : **Date de création :**, **Créé par :**, **Date de modification :** et **Modifié par :**. Elles n'apparaissent pas sur une fiche de création.
 
 Sur une fiche de création, la périodicité « Annuelle » est **proposée par défaut**. En revanche, lorsque vous ouvrez une taxe déjà enregistrée, il est possible qu'aucun des quatre boutons ne soit retenu : la fiche s'ouvre alors sur un champ obligatoire sans valeur, et aucun message ne vous l'indique. Vérifiez donc la périodicité de vos taxes existantes avant de vous appuyer dessus.
 
@@ -94,9 +94,9 @@ bouton **\[Supprimer ligne]**
 
 Vous retirez une échéance du tableau.
 
-Cette rubrique vous permet de joindre **un** document à la taxe — la rubrique est au singulier, et il n'existe pas de liste des documents joints.
+La section « Document lié » vous permet de joindre **un** document à la taxe — son titre est au singulier, et il n'existe pas de liste des documents joints.
 
-Le document n'est pas obligatoire. Tant qu'aucun n'est joint, la rubrique affiche « Aucun document lié » ; le Bouton \[Lier un document] sert à en joindre un.
+Le document n'est pas obligatoire. Tant qu'aucun n'est joint, la section affiche « Aucun document lié » ; le Bouton \[Lier un document] sert à en joindre un.
 
 bouton **\[Enregistrer]**
 

@@ -26,7 +26,7 @@ L'écran présente la liste des modes de règlement du dossier, une ligne par mo
 
 Au-dessus de la liste, la barre « Rechercher un mode de règlement… » et les boutons \[Filtres], \[Vue] et \[Exporter] permettent de chercher un mode, de filtrer la liste, de personnaliser les colonnes et de l'imprimer ou de l'exporter (voir plus bas le bouton \[Exporter] de la barre d'outils).
 
-Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne, un second clic la désélectionne. Sous la liste, le lien « Sélectionner la page » sélectionne toutes les lignes affichées et le lien « Tout sélectionner (10) » étend la sélection à toutes les pages (le nombre entre parenthèses est celui des modes de la liste). Tant qu'une ligne est sélectionnée, un bandeau « 1 mode de règlement sélectionné » avec le lien « Tout désélectionner » et les boutons \[Supprimer] et \[Exporter] remplace le bouton de création.
+Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne, un second clic la désélectionne. Sous la liste, le lien « Sélectionner la page » sélectionne toutes les lignes affichées et le lien « Tout sélectionner (10) » étend la sélection à toutes les pages (le nombre entre parenthèses est celui des modes de la liste). Tant qu'une ligne est sélectionnée, un bandeau « 1 mode de règlement sélectionné » avec les boutons \[Supprimer] et \[Exporter] et une croix « × » apparaît au-dessus du pied de l'écran ; le bouton de création reste affiché. La croix, comme la touche Échap, annule la sélection.
 
 Au survol d'une ligne, le pictogramme « Autres actions » (trois points verticaux) apparaît à droite de la ligne. Il ouvre deux entrées : « Modifier », qui ouvre la fiche du mode de règlement, et « Supprimer », qui le supprime.
 
@@ -50,9 +50,9 @@ bouton **\[Supprimer]**
 
 Il se trouve dans le bandeau de sélection, à gauche du bouton \[Exporter], et supprime les modes de règlement sélectionnés dans la liste.
 
-La fiche comporte quatre rubriques, présentées ci-dessous dans leur ordre d'affichage. Elles sont toutes les quatre affichées, aussi bien en création qu'en modification, et aucun champ n'apparaît ou ne disparaît d'un cas à l'autre. Le bandeau bleu en haut de l'écran précise toutefois que les zones propres à la facturation ne sont pas proposées depuis Freefact ; depuis la Gestion commerciale, les quatre rubriques sont affichées.
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), présentées ci-dessous dans leur ordre d'affichage : « Informations générales » (« Libellé, descriptif »), « Facturation » (« Compte et journal d'intégration »), « Modèle d'impression » (« Modèle proposé à l'impression ») et « Facture électronique » (« Code du moyen de paiement normé »). Elles sont toutes les quatre affichées, aussi bien en création qu'en modification, et aucun champ n'apparaît ou ne disparaît d'un cas à l'autre. Le bandeau bleu en haut de l'écran précise toutefois que les zones propres à la facturation ne sont pas proposées depuis Freefact ; depuis la Gestion commerciale, les quatre sections sont affichées.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm165-11-informations-generales.png" alt="Modes de règlement, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -61,7 +61,7 @@ La fiche comporte quatre rubriques, présentées ci-dessous dans leur ordre d'af
 | 1. **Libellé**    | Il doit être unique. |
 | 2. **Descriptif** | Champ facultatif.    |
 
-## Rubrique « Facturation »
+## Section « Facturation »
 
 <figure><img src="../../.gitbook/assets/18-cm165-12-facturation.png" alt="Modes de règlement, Rubrique « Facturation »"><figcaption><p>Rubrique « Facturation »</p></figcaption></figure>
 
@@ -72,7 +72,7 @@ Ces informations ne sont utiles que si vous utilisez le module « Facturation »
 | 1. **Compte utilisé pour ce mode de règlement** | C'est le compte dans lequel les écritures de règlement seront générées à partir du module Facturation pour ce mode de règlement. Saisissez directement le numéro de compte, ou cliquez sur le pictogramme « Loupe » pour le rechercher dans le plan comptable. Le logiciel affiche à côté du numéro l'intitulé du compte retenu ; cette seconde zone n'est pas saisissable. |
 | 2. **Journal d'intégration**                    | C'est le journal dans lequel les écritures de règlement seront générées à partir du module Facturation pour ce mode de règlement. Le sélecteur propose les journaux du dossier sous la forme « Code - Libellé ». Le pictogramme « Information » placé à côté du champ rappelle qu'il s'agit du journal utilisé pour comptabiliser les règlements issus de la facturation.   |
 
-## Rubrique « Modèle d'impression »
+## Section « Modèle d'impression »
 
 <figure><img src="../../.gitbook/assets/18-cm165-13-modele-d-impression.png" alt="Modes de règlement, Rubrique « Modèle d&#x27;impression »"><figcaption><p>Rubrique « Modèle d'impression »</p></figcaption></figure>
 
@@ -84,11 +84,11 @@ Le sélecteur propose les modèles d'impression de facture existants ; laissé s
 
 Un pictogramme « Information » est placé sous le libellé du champ : il reprend l'explication ci-dessus.
 
-## Rubrique « Facture électronique »
+## Section « Facture électronique »
 
 <figure><img src="../../.gitbook/assets/18-cm165-14-facture-electronique.png" alt="Modes de règlement, Rubrique « Facture électronique »"><figcaption><p>Rubrique « Facture électronique »</p></figcaption></figure>
 
-Le logiciel rappelle en tête de rubrique : « Cette rubrique est présente pour une période de transition le temps de la généralisation de la facture électronique. La norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation les moyens de paiement actuels avec ce fichier. »
+Le logiciel rappelle en tête de section : « Rubrique de transition, le temps de la généralisation de la facture électronique : la norme exige un fichier normé, chaque moyen de paiement doit donc être mis en relation avec un code normé. »
 
 | Champ                                                    | Ce qu'il faut savoir                                                                                                                                                                                          |
 | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

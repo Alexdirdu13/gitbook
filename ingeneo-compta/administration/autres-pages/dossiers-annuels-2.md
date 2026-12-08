@@ -3,7 +3,7 @@
 {% hint style="success" %}
 **En bref** — La clôture d'un dossier annuel est une opération irréversible, avec ou sans réouverture de l'exercice suivant. Elle se déclenche depuis la fiche du dossier annuel, et non depuis la liste.
 
-* Pour clôturer : menu « Dossiers annuels », choisissez la société gérée, ouvrez le dossier en modification, puis bouton \[Clôturer].
+* Pour clôturer : dans « Sociétés gérées », cliquez sur le pictogramme de dossier de la cellule « Code client » de la société, ouvrez le dossier annuel dans le panneau, puis bouton \[Clôturer].
 * Pour clore un dossier importé sans aucun traitement : bouton \[Clôturer sans traitement] sur la fiche du dossier annuel.
 {% endhint %}
 
@@ -23,7 +23,7 @@ Ce chapitre décrit les deux formes de la clôture : la clôture avec réouvertu
 
 La clôture ne dispose pas d'option de menu qui lui soit propre et ne se déclenche pas depuis la liste des dossiers annuels.
 
-Pour débuter la procédure, allez dans le menu "Dossiers annuels", indiquez la société gérée concernée, puis ouvrez en modification le dossier annuel que vous souhaitez clôturer. Deux des boutons proposés en bas de la fiche déclenchent une clôture : le bouton **\[Clôturer]** et le bouton **\[Clôturer sans traitement]**.
+Pour débuter la procédure, allez dans « Sociétés gérées » et cliquez sur le pictogramme de dossier de la cellule « Code client » de la société concernée (selon votre profil, le menu du module peut aussi proposer une entrée « Dossiers annuels »). Le panneau « Dossiers annuels » s'ouvre : ouvrez-y le dossier annuel que vous souhaitez clôturer. Deux des boutons proposés en bas de la fiche déclenchent une clôture : le bouton **\[Clôturer]** et le bouton **\[Clôturer sans traitement]**.
 
 bouton **\[Clôturer]**
 
@@ -37,7 +37,7 @@ bouton **\[Clôturer sans traitement]**
 
 Il ouvre une fenêtre distincte, sans aucun paramètre à renseigner. Cette clôture fait passer le dossier annuel à l'état clos sans effectuer aucune opération ; elle est prévue pour les dossiers annuels qui ont été importés. Elle est décrite dans l'option "Dossiers annuels" de la présente aide.
 
-Ces trois commandes — le bouton **\[Clôturer]**, le bouton **\[Clôturer sans traitement]** et le bouton **\[Fusion]** — ne sont présents que sur la fiche d'un dossier annuel qui n'est pas encore clôturé. Dès qu'un dossier annuel est clôturé, sa fiche ne propose plus que le bouton **\[Enregistrer]** ; pour revenir à la liste, utilisez la flèche "Revenir en arrière" placée à gauche du fil d'Ariane.
+Ces trois commandes — le bouton **\[Clôturer]**, le bouton **\[Clôturer sans traitement]** et le bouton **\[Fusion]** — ne sont présents que sur la fiche d'un dossier annuel qui n'est pas encore clôturé. Dès qu'un dossier annuel est clôturé, sa fiche ne propose plus que le bouton **\[Enregistrer]** ; pour la quitter, utilisez la croix du panneau, qui ferme le panneau tout entier (fiche et liste).
 
 ## Ce que le logiciel vérifie avant de clôturer
 

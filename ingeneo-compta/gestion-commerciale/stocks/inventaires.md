@@ -97,4 +97,4 @@ Les entrées « Modifier » et « Supprimer » du menu « Autres actions » rest
 
 ## Bouton \[Supprimer]
 
-Le bouton \[Supprimer] n'est plus proposé en bas de la liste. Il se trouve dans le bandeau de sélection qui apparaît au bas de l'écran, à la place de la barre où figure \[Créer un inventaire], dès que vous avez sélectionné des inventaires en cliquant sur leur ligne. Le bandeau affiche « 1 inventaire sélectionnée » et le lien « Tout désélectionner » à gauche, et le bouton \[Supprimer] à droite, en blanc sur le fond marine : il supprime les inventaires sélectionnés.
+Le bouton \[Supprimer] n'est plus proposé en bas de la liste. Il se trouve dans le bandeau de sélection qui apparaît au-dessus du pied de l'écran, où la barre portant \[Créer un inventaire] reste affichée, dès que vous avez sélectionné des inventaires en cliquant sur leur ligne. Le bandeau affiche « 1 inventaire sélectionnée » à gauche, une croix « × » qui annule la sélection (la touche Échap aussi), et le bouton \[Supprimer] à droite, en blanc sur le fond marine : il supprime les inventaires sélectionnés.

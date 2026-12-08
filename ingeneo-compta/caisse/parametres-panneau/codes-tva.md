@@ -31,7 +31,9 @@ En bas de la liste, le pagineur vous permet de vous déplacer d'une, de dix ou d
 
 La liste présente aussi une barre de recherche, bouton **\[Filtres]**, bouton **\[Vue]** et bouton **\[Exporter]**. Leur fonctionnement, commun à toutes les listes — dont le choix des colonnes affichées —, est décrit dans la page commune « Les listes ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un code TVA est organisée en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche dans cet ordre : « Informations générales », « TVA déductible » et « TVA collectée ».
 
 <figure><img src="../../.gitbook/assets/31-cm467-12-informations-generales.png" alt="Codes TVA, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -42,7 +44,7 @@ La liste présente aussi une barre de recherche, bouton **\[Filtres]**, bouton *
 | 3. **Libellé**                            | Il désigne le code TVA partout où celui-ci vous est présenté.                                                                     |
 | 4. **Est-ce le taux de TVA par défaut ?** | Activez cet interrupteur pour que ce code TVA soit proposé chaque fois qu'un code TVA est demandé. Un seul code TVA joue ce rôle. |
 
-## Rubrique « TVA déductible »
+## Section « TVA déductible »
 
 <figure><img src="../../.gitbook/assets/31-cm467-13-tva-deductible.png" alt="Codes TVA, Rubrique « TVA déductible »"><figcaption><p>Rubrique « TVA déductible »</p></figcaption></figure>
 
@@ -56,17 +58,17 @@ Chaque ligne se compose de la même façon : une zone de saisie du numéro de co
 
 Les six derniers cas — de « B2 - Acquisitions intra » à « A5 - Sortie de régime fiscal suspensif » — relèvent de l'autoliquidation : ils sont donc accompagnés, à droite, d'un champ **Contrepartie :** dans lequel vous indiquez le compte de contrepartie pour la TVA collectée. Ce champ se compose d'une zone de saisie du numéro de compte, d'une loupe de recherche et de l'intitulé du compte en lecture seule ; il n'a pas de pictogramme de création de compte.
 
-## Rubrique « TVA collectée »
+## Section « TVA collectée »
 
 <figure><img src="../../.gitbook/assets/31-cm467-15-tva-collectee.png" alt="Codes TVA, Rubrique « TVA collectée »"><figcaption><p>Rubrique « TVA collectée »</p></figcaption></figure>
 
-Indiquez ici les comptes qui devront être utilisés lors de la génération des écritures liées à ce code TVA pour la TVA collectée. Deux comptes vous sont demandés, « Sur débits » et « Sur encaissements », l'un et l'autre facultatifs, et présentés comme ceux de la rubrique précédente.
+Indiquez ici les comptes qui devront être utilisés lors de la génération des écritures liées à ce code TVA pour la TVA collectée. Deux comptes vous sont demandés, « Sur débits » et « Sur encaissements », l'un et l'autre facultatifs, et présentés comme ceux de la section précédente.
 
 ## Bouton \[Créer un code TVA]
 
 <figure><img src="../../.gitbook/assets/31-cm467-11-bouton-creer-un-code-tva-creer-un-code-tva.png" alt="Codes TVA, Bouton [Créer un code TVA]"><figcaption><p>Bouton [Créer un code TVA]</p></figcaption></figure>
 
-Il ouvre une fiche vierge. Les trois rubriques et les mêmes champs vous y sont présentés, avec trois différences : le « Code » est saisissable, le « Taux » est prérenseigné à 0 et l'interrupteur « Est-ce le taux de TVA par défaut ? » est désactivé.
+Il ouvre une fiche vierge. Les trois sections et les mêmes champs vous y sont présentés, avec trois différences : le « Code » est saisissable, le « Taux » est prérenseigné à 0 et l'interrupteur « Est-ce le taux de TVA par défaut ? » est désactivé.
 
 ## Bouton \[Enregistrer]
 

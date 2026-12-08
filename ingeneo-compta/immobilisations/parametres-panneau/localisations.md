@@ -46,9 +46,9 @@ Selon les droits qui vous sont accordés, l'un ou l'autre de ces pictogrammes pe
 
 Il ouvre une fiche vide. C'est le seul bouton de la barre basse de la liste.
 
-## La fiche d'une localisation — rubrique « Informations générales »
+## La fiche d'une localisation — section « Informations générales »
 
-La fiche ne comporte qu'une rubrique et deux champs. La création et la modification présentent le même formulaire, et les deux champs restent modifiables après enregistrement — y compris le libellé.
+La fiche remplace la liste dans le panneau. Elle ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), « Informations générales » (résumé « Libellé, description »), et deux champs. La création et la modification présentent le même formulaire, et les deux champs restent modifiables après enregistrement — y compris le libellé.
 
 | Champ                                                   | Ce qu'il faut savoir                                                                                                                                                                                         |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

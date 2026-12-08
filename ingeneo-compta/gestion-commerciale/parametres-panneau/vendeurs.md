@@ -49,13 +49,13 @@ Placé en bas à droite de l'écran, il ouvre la fiche d'un nouveau vendeur, dé
 
 ## Bouton \[Supprimer]
 
-Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 vendeur sélectionné », « Tout désélectionner ») remplace la barre du bas et porte le bouton \[Supprimer], qui supprime en une seule fois tous les vendeurs sélectionnés.
+Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 vendeur sélectionné », avec une croix « × » qui annule la sélection, comme la touche Échap) apparaît au-dessus du pied de l'écran, dont les boutons restent affichés, et porte le bouton \[Supprimer], qui supprime en une seule fois tous les vendeurs sélectionnés.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm322-11-informations-generales.png" alt="Vendeurs, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-C'est la rubrique unique de la fiche.
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md). En création, la liste de gauche ne propose que cette section, dont le résumé est « Code, nom, prénom ».
 
 | Champ         | Ce qu'il faut savoir                                                                              |
 | ------------- | ------------------------------------------------------------------------------------------------- |
@@ -65,12 +65,12 @@ C'est la rubrique unique de la fiche.
 
 La fiche prévoit par ailleurs deux informations d'archivage, **Archivé le :** et **Archivé par :**, qui ne sont ni l'une ni l'autre modifiables.
 
-Il n'y a pas d'onglet sur cette fiche, et aucune autre rubrique.
+Il n'y a pas d'onglet sur cette fiche, et en création aucune autre section.
 
 ## Les boutons de la fiche
 
 Un seul bouton dans la barre du bas, à la création comme sur un vendeur déjà enregistré.
 
-Bouton \[Enregistrer] : il valide votre saisie.
+Bouton \[Enregistrer] : il valide votre saisie. La barre commune du bas de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé.
 
 Pour revenir à la liste sans conserver les modifications en cours, utilisez le chevron « Retour » à gauche de la barre d'onglets du panneau Paramètres.

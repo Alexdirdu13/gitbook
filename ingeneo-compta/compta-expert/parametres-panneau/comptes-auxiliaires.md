@@ -29,7 +29,7 @@ Au-dessus de la grille, une ligne vous permet de restreindre l'affichage :
 | **N° de compte** | Saisissez tout ou partie d'un numéro de compte.                                 |
 | **Catégorie**    | Choisissez « Tous », « Divers », « Clients », « Fournisseurs » ou « Salariés ». |
 
-Un groupe de deux boutons vous permet ensuite d'afficher « Tous les comptes » — c'est le choix retenu à l'ouverture de l'écran — ou seulement les « Comptes mouvementés ».
+Un groupe de deux boutons, « Comptes », avec leur compteur, vous permet ensuite d'afficher « Tous » les comptes ou seulement les « Mouvementés ». Il n'y a pas de groupe « Utilisation » sur cet écran.
 
 Le bouton **\[Filtrer]** applique vos critères ; le bouton **\[Annuler les filtres]**, qui apparaît alors, vous ramène à la liste complète.
 
@@ -69,7 +69,11 @@ bouton **\[Supprimer]**
 
 Le logiciel supprime les comptes dont vous avez coché la case de sélection, dans les conditions rappelées en tête de cette page.
 
-## Rubrique « Informations générales »
+La fiche d'un compte auxiliaire s'ouvre à la place de la liste. Elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche en deux groupes, avec un résumé d'une ligne ; une seule est affichée à la fois. Le groupe « Identité » comprend « Informations générales », « Identification », « Adresses », « Coordonnées bancaires » et « Documents ». Le groupe « Comptabilité » comprend « Saisie », « Options du compte » et « Soldes ». La section « Prestataire », décrite plus bas, ne s'affiche pas pour tous les comptes.
+
+## Sections « Informations générales » et « Identification »
+
+La section « Identification » (résumé « TVA intracommunautaire, Siren, forme juridique ») porte les champs **N° de TVA intracommunautaire**, **N° de Siren** (avec le bouton \[Lire Siren]), **Forme juridique**, **Code DGFIP**, **Code juridique usuel**, **Capital** et **Code NAF**. La section « Informations générales » garde le compte collectif, le numéro, l'intitulé, la catégorie, le mode de règlement, les observations et la traçabilité (**Créé le**).
 
 <figure><img src="../../.gitbook/assets/6-cm102-11-rubrique-informations-generales.png" alt="Comptes auxiliaires, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -91,9 +95,9 @@ Le logiciel supprime les comptes dont vous avez coché la case de sélection, da
 | **Mode de règlement**                                               | Champ facultatif. Il s'agit du mode de règlement par défaut qui sera repris en différents lieux du logiciel. Le sélecteur propose une valeur vide, puis les modes de règlement du dossier.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **Soumis à TVA autoliquidée**                                       | Ce champ n'est présenté que sur un compte de catégorie « Fournisseurs ». Il est notamment utile pour générer les écritures d'autoliquidation de la TVA dans le module OCR lorsqu'un fournisseur est situé dans la zone CEE. Choisissez entre « Non soumis », « Acquisitions intracommunautaires de biens », « Prestations de services intracommunautaires », « Importations hors EU » et « Sous-traitance BTP ».                                                                                                                                                                                                                                                                                                                                                                 |
 
-## Rubrique « Adresses »
+## Section « Adresses »
 
-Le logiciel affiche la liste des adresses du compte, avec les colonnes **Intitulé**, **Contact** et **Adresse par défaut**. Chaque ligne porte les pictogrammes « Crayon » (Modifier), « Croix » (Supprimer) et « Ajout » (Dupliquer), et le bouton \[Nouveau] placé sous la liste vous permet d'en ajouter une. Tant qu'aucune adresse n'est enregistrée, le logiciel affiche « Liste vide ».
+Le logiciel affiche la liste des adresses du compte, avec les colonnes **Intitulé**, **Contact** et **Adresse par défaut**. Chaque ligne porte les pictogrammes « Crayon » (Modifier), « Croix » (Supprimer) et « Ajout » (Dupliquer), et le bouton « + Nouvelle adresse » placé sous la liste vous permet d'en ajouter une. Tant qu'aucune adresse n'est enregistrée, le logiciel affiche « Liste vide ».
 
 Une fiche peut contenir autant d'adresses que vous le souhaitez. Chaque adresse doit contenir au moins un intitulé, un nom de contact et sa civilité.
 
@@ -103,7 +107,11 @@ Le "Code Officiel Géographique Insee" est nécessaire pour la DAS2.
 
 Les adresses sont communes aux fichiers clients et comptes auxiliaires.
 
-## Rubrique « Propriétés »
+## Section « Saisie »
+
+Cette section (résumé « Sens, contrepartie et TVA par défaut ») réunit deux intertitres, « Propriétés » et « Accélérateur de saisie », décrits ci-dessous. Ce ne sont plus des rubriques à part.
+
+### Propriétés
 
 <figure><img src="../../.gitbook/assets/6-cm102-12-rubrique-proprietes.png" alt="Comptes auxiliaires, Rubrique « Rubrique « Propriétés » »"><figcaption><p>Rubrique « Rubrique « Propriétés » »</p></figcaption></figure>
 
@@ -117,7 +125,7 @@ Si la catégorie est "Salariés", le sens par défaut se positionne automatiquem
 
 Si la catégorie est "Divers", le sens par défaut se positionne automatiquement sur "Débit".
 
-## Rubrique « Accélérateur de saisie »
+### Accélérateur de saisie
 
 <figure><img src="../../.gitbook/assets/6-cm102-13-rubrique-accelerateur-de-saisie.png" alt="Comptes auxiliaires, Rubrique « Rubrique « Accélérateur de saisie » »"><figcaption><p>Rubrique « Rubrique « Accélérateur de saisie » »</p></figcaption></figure>
 
@@ -131,13 +139,17 @@ Vous avez la possibilité de définir un accélérateur de saisie qui générera
 | 2. **Code TVA**     | Si un code et un taux sont renseignés, l'écriture générée comprend une ligne de TVA dont le montant est calculé automatiquement. Le pictogramme d'information placé à côté du champ rappelle d'« Indiquez un code TVA si vous souhaitez générer automatiquement une ligne de TVA. » Le logiciel affiche le taux correspondant dans le champ **Taux de TVA :**, que vous ne pouvez pas modifier. |
 | 3. **N° de compte** | Choisissez parmi les comptes de TVA celui qui devra être repris dans l'écriture. Le logiciel affiche son intitulé à droite. Sur un compte de catégorie « Fournisseurs », le sélecteur propose les comptes de TVA déductible renseignés dans le fichier "Codes TVA".                                                                                                                             |
 
-## Rubrique « Échéances »
+## Section « Options du compte »
+
+Cette section (résumé « Échéances, quantités, analytique, devises ») réunit les intertitres « Échéances », « Quantités », « Analytique » et « Devises », décrits ci-dessous. Ce ne sont plus des rubriques à part.
+
+### Échéances
 
 <figure><img src="../../.gitbook/assets/6-cm102-14-rubrique-echeances.png" alt="Comptes auxiliaires, Rubrique « Rubrique « Échéances » »"><figcaption><p>Rubrique « Rubrique « Échéances » »</p></figcaption></figure>
 
 Cette option n'est accessible que si vous avez activé la gestion des échéances dans le menu "Paramétrages", sous-menu "Paramètres généraux".
 
-La rubrique vous pose une seule question : **Gérer les échéances pour ce compte :**
+Cet intertitre vous pose une seule question : **Gérer les échéances pour ce compte :**
 
 Si vous indiquez vouloir gérer les échéances pour le compte, vous pourrez saisir une date d'échéance sur les lignes d'écritures liées à ce compte.
 
@@ -145,11 +157,11 @@ Vous devez également indiquer si vous souhaitez que le logiciel renseigne autom
 
 La gestion de cette option nécessite d'avoir défini au préalable des délais de règlement dans le menu "Fichiers", sous-menu "Délais de règlement".
 
-## Rubrique « Quantités »
+### Quantités
 
 <figure><img src="../../.gitbook/assets/6-cm102-15-rubrique-quantites.png" alt="Comptes auxiliaires, Rubrique « Rubrique « Quantités » »"><figcaption><p>Rubrique « Rubrique « Quantités » »</p></figcaption></figure>
 
-La rubrique vous pose une seule question : **Gérer les quantités pour ce compte :**
+Cet intertitre vous pose une seule question : **Gérer les quantités pour ce compte :**
 
 Si dans les paramètres généraux, vous avez indiqué que vous souhaitiez gérer des quantités dans les lignes d'écritures, vous avez la possibilité, pour chaque compte, de définir les unités correspondant à ces quantités.
 
@@ -157,28 +169,28 @@ Choisissez pour les deux quantités saisissables par ligne d'écriture, l'unité
 
 Les différents types d'unités sont paramétrables dans le menu "Paramètres", sous-option "Unités".
 
-## Rubrique « Gestion analytique »
+### Analytique
 
 <figure><img src="../../.gitbook/assets/6-cm102-16-rubrique-gestion-analytique.png" alt="Comptes auxiliaires, Rubrique « Rubrique « Gestion analytique » »"><figcaption><p>Rubrique « Rubrique « Gestion analytique » »</p></figcaption></figure>
 
-Cette rubrique n'apparaît que si vous avez activé l'analytique dans le menu "Paramétrages", sous-menu "Paramètres généraux".
+Cet intertitre n'apparaît que si vous avez activé l'analytique dans le menu "Paramétrages", sous-menu "Paramètres généraux".
 
-La rubrique vous pose une seule question : **Gérer ce compte analytiquement :**
+Il vous pose une seule question : **Gérer ce compte analytiquement :**
 
 Si vous souhaitez gérer ce compte analytiquement, vous devez également indiquer quels axes sont concernés (au moins 1) et pour chacun des axes, s'il y a une ventilation type à appliquer lors de l'enregistrement d'une ligne d'écriture sur ce compte. La ventilation type est facultative.
 
-## Rubrique « Prestataire »
+## Section « Prestataire »
 
-Cette rubrique n'est disponible que pour les comptes auxiliaires de catégorie "Fournisseurs".
+Cette section n'est disponible que pour les comptes auxiliaires de catégorie "Fournisseurs".
 
 | Champ                                          | Ce qu'il faut savoir                                                                                                                                                                                                          |
 | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Prestataire de services au sens de la DAS2** | Si le compte auxiliaire correspond à un prestataire de services, répondez « Oui » pour l'intégrer à votre déclaration DAS2. Entrez ensuite la profession et s'il s'agit d'une "Personne morale" ou d'une "Personne physique". |
 | **Prestataire de services au sens de la TVA**  | Le pictogramme d'information placé à côté du champ précise que cette option est « A activer uniquement pour les prestataires de services qui n'ont pas opté pour la TVA sur les débits. »                                     |
 
-## Rubrique « Coordonnées bancaires »
+## Section « Coordonnées bancaires »
 
-Le logiciel affiche la liste des coordonnées bancaires du tiers, avec les colonnes **Intitulé**, **Iban** et **Défaut**, et une colonne de commandes. Tant qu'aucune n'est enregistrée, le logiciel affiche « Liste vide ». Le bouton \[Nouveau] placé sous la liste vous permet d'en créer une : vous avez la possibilité de créer autant de banques que nécessaire pour un tiers.
+Le logiciel affiche la liste des coordonnées bancaires du tiers, avec les colonnes **Intitulé**, **Iban** et **Défaut**, et une colonne de commandes. Tant qu'aucune n'est enregistrée, le logiciel affiche « Liste vide ». Le bouton « + Nouvelle coordonnée bancaire » placé sous la liste vous permet d'en créer une : vous avez la possibilité de créer autant de banques que nécessaire pour un tiers.
 
 | Champ                 | Ce qu'il faut savoir                                                                                                                                 |
 | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -187,7 +199,7 @@ Le logiciel affiche la liste des coordonnées bancaires du tiers, avec les colon
 
 **Référence unique de mandat** et **Date de signature de mandat :** ces deux champs (qui n'apparaissent que si le compte auxiliaire est de type "Clients") sont utilisés pour déclencher les prélèvements automatiques. Reportez-vous à l'aide traitant de ce sujet pour plus d'informations.
 
-## Rubrique « Devises »
+## Section « Options du compte » : intertitre « Devises »
 
 <figure><img src="../../.gitbook/assets/6-cm102-17-rubrique-devises.png" alt="Comptes auxiliaires, Rubrique « Rubrique « Devises » »"><figcaption><p>Rubrique « Rubrique « Devises » »</p></figcaption></figure>
 
@@ -198,9 +210,9 @@ Le logiciel affiche la liste des coordonnées bancaires du tiers, avec les colon
 
 Reportez-vous au menu "Fichiers", sous-menu "Devises" pour en savoir plus sur le paramétrage des devises utilisables dans un dossier annuel.
 
-## Rubrique « Approbation »
+## Section « Approbation »
 
-Cette rubrique n'est disponible que pour les comptes auxiliaires de catégorie "Fournisseurs". Elle enchaîne jusqu'à trois questions, chacune n'apparaissant qu'en fonction de la réponse donnée à la précédente.
+Cette section n'est disponible que pour les comptes auxiliaires de catégorie "Fournisseurs". Elle enchaîne jusqu'à trois questions, chacune n'apparaissant qu'en fonction de la réponse donnée à la précédente.
 
 | Champ                                                                                   | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                             |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -210,11 +222,11 @@ Cette rubrique n'est disponible que pour les comptes auxiliaires de catégorie "
 
 Lorsque cette troisième question est positionnée sur « Non », le logiciel affiche le sélecteur **Libellé du circuit d'approbation :**, qui propose les circuits déjà paramétrés.
 
-## Rubrique « Soldes »
+## Section « Soldes »
 
-Cette rubrique contient un certain nombre de valeurs, qui sont calculées et mises à jour par le logiciel au moment où vous entrez dans la fiche du compte. Aucune n'est modifiable : **Solde à date**, **Solde n-1**, **Mouvementé en n-1**, **Ecart n vs n-1**, **Solde n-2** et **Ecart n-1 vs n-2**.
+Cette section contient un certain nombre de valeurs, qui sont calculées et mises à jour par le logiciel au moment où vous entrez dans la fiche du compte. Aucune n'est modifiable : **Solde à date**, **Solde n-1**, **Mouvementé en n-1**, **Ecart n vs n-1**, **Solde n-2** et **Ecart n-1 vs n-2**.
 
-## Rubrique « Documents »
+## Section « Documents »
 
 Le logiciel affiche la liste des documents rattachés au compte, avec les colonnes **Description**, **Nom du fichier**, **Date** et **Créé par**, et une colonne de commandes. Tant qu'aucun document n'est rattaché, le logiciel affiche « Liste vide ».
 

@@ -43,15 +43,15 @@ Situé dans la barre d'outils au-dessus de la liste, après \[Vue], il exporte l
 
 bouton **\[Supprimer]**
 
-Il apparaît dans le bandeau de sélection, au bas de l'écran (« 1 modèle sélectionné », lien « Tout désélectionner »), qui remplace alors \[Créer un modèle] et \[Charger les nouveaux modèles]. Il supprime les modèles sélectionnés dans la liste.
+Il apparaît dans le bandeau de sélection, au-dessus du pied de l'écran (« 1 modèle sélectionné », avec une croix « × » qui annule la sélection, comme la touche Échap), où \[Créer un modèle] et \[Charger les nouveaux modèles] restent affichés. Il supprime les modèles sélectionnés dans la liste.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales », « Format du fichier » et « Montants »
 
 <figure><img src="../../.gitbook/assets/18-cm385-11-informations-generales.png" alt="Modèles d&#x27;export, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/18-cm385-12-informations-generales.png" alt="Modèles d&#x27;export, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-La rubrique regroupe d'abord le type de fichier, le libellé et la description, puis deux cartes : « Structure du fichier » (type de séparation, séparateur, caractère d'encadrement, format des dates, séparateur des décimales, nombre de décimales) et « Lignes et valeurs » (les trois interrupteurs).
+La fiche d'un modèle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (« Sens, type, nom »), « Format du fichier » (« Séparation, dates, lignes »), « Montants » (« Décimales, débit et crédit, devises »), « Comptes de tiers » (« Auxiliaires et collectifs ») et « Données du modèle » (« Colonnes et positions »). Le tableau ci-dessous décrit les champs des trois premières : le type de fichier, le libellé et la description sont dans « Informations générales » ; le type de séparation, le séparateur, le caractère d'encadrement, le format du fichier d'export et l'interrupteur « Afficher un en-tête » sont dans « Format du fichier » ; le séparateur des décimales et le nombre de décimales sont dans « Montants ». La section « Informations générales » porte aussi le type de modèle, « Import » ou « Export » : le sens d'un modèle existant n'est pas modifiable, car ses données (colonnes, positions) sont propres au type de fichier, donc au sens.
 
 | Champ                                                              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -68,19 +68,19 @@ La rubrique regroupe d'abord le type de fichier, le libellé et la description, 
 | **Afficher un en-tête**                                            | Interrupteur sans texte. Activé, le fichier produit comporte une première ligne d'en-tête contenant, dans le même ordre, les libellés de tous les champs présents dans le fichier.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Supprimer les caractères '0' terminaux des comptes auxiliaires** | Interrupteur sans texte. Activé, les zéros de fin des numéros de comptes auxiliaires ne sont pas repris dans le fichier produit.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-## Rubrique « Comptes auxiliaires et collectifs »
+## Section « Comptes de tiers »
 
 <figure><img src="../../.gitbook/assets/18-cm385-13-comptes-auxiliaires-et-collectifs.png" alt="Modèles d&#x27;export, Rubrique « Comptes auxiliaires et collectifs »"><figcaption><p>Rubrique « Comptes auxiliaires et collectifs »</p></figcaption></figure>
 
-La rubrique rappelle d'abord comment le logiciel tient les comptes de tiers : Ingeneo Compta gère les comptes auxiliaires dans un fichier distinct des comptes généraux, et dans une écriture concernant un tiers il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire.
+La section rappelle d'abord comment le logiciel tient les comptes de tiers : Ingeneo Compta gère les comptes auxiliaires dans un fichier distinct des comptes généraux, et dans une écriture concernant un tiers il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire.
 
-**Les écritures exportées sont-elles gérées de la même manière ?** : interrupteur sans texte, que l'écran affiche sous l'intitulé « ComptesAuxiliairesSepares » (la question ci-contre n'y apparaît pas). Activez-le si le logiciel destinataire du fichier distingue, comme Ingeneo Compta, le compte collectif et le compte auxiliaire.
+**Les comptes exportés sont-ils gérés de la même manière ?** : interrupteur. Activez-le si le logiciel destinataire du fichier distingue, comme Ingeneo Compta, le compte collectif et le compte auxiliaire.
 
-## Rubrique « Données du modèle »
+## Section « Données du modèle »
 
 <figure><img src="../../.gitbook/assets/18-cm385-14-donnees-du-modele.png" alt="Modèles d&#x27;export, Rubrique « Données du modèle »"><figcaption><p>Rubrique « Données du modèle »</p></figcaption></figure>
 
-Pour finaliser le modèle, il faut indiquer la place de chaque champ dans la ligne du fichier. La rubrique présente une ligne par champ exportable, avec cinq colonnes : **Champ Ingeneo Compta**, **Numéro de colonne**, **Pos. du 1er caractère**, **Taille du champ** et **Longueur maximale**.
+Pour finaliser le modèle, il faut indiquer la place de chaque champ dans la ligne du fichier. La section présente une ligne par champ exportable, avec cinq colonnes : **Champ Ingeneo Compta**, **Numéro de colonne**, **Pos. du 1er caractère**, **Taille du champ** et **Longueur maximale**.
 
 Si le type de séparation est « Séparateur de champs », vous indiquez pour chaque champ son **numéro de colonne**, c'est-à-dire son numéro d'ordre dans les lignes du fichier exporté.
 

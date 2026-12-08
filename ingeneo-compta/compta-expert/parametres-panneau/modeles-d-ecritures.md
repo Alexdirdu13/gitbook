@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran permet de définir des modèles d'écriture (comptes, position du montant, formules de calcul) utilisés dans la saisie sur trame pour accélérer les écritures similaires.
 
-* Pour créer un modèle : bouton \[Nouveau], saisissez le libellé, ajoutez les lignes avec le bouton \[Nouvelle ligne], puis bouton \[Enregistrer].
+* Pour créer un modèle : bouton \[Nouveau], saisissez le libellé, ajoutez les lignes avec le bouton \[Ajouter une ligne], puis bouton \[Enregistrer].
 * Pour supprimer des modèles : cochez-les, puis bouton \[Supprimer].
 {% endhint %}
 
@@ -41,13 +41,15 @@ bouton **\[Supprimer]**
 
 Supprime les modèles que vous avez cochés dans la liste.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un modèle remplace la liste dans le panneau. Elle est organisée en deux [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (libellé) et « Lignes du modèle » (comptes, sens, calcul du montant).
 
 <figure><img src="../../.gitbook/assets/6-cm50-11-rubrique-informations-generales.png" alt="Modèles d&#x27;écritures, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
 **Libellé** : obligatoire.
 
-## Les lignes du modèle
+## Section « Lignes du modèle »
 
 <figure><img src="../../.gitbook/assets/6-cm50-12-c-les-lignes-du-modele.png" alt="Modèles d&#x27;écritures, Rubrique « c) Les lignes du modèle »"><figcaption><p>Rubrique « c) Les lignes du modèle »</p></figcaption></figure>
 
@@ -63,7 +65,7 @@ Les lignes qui composeront l'écriture se renseignent une à une, dans le tablea
 | **Réf**                  | Le logiciel affecte automatiquement une lettre à chaque ligne, dans l'ordre du tableau — A pour la première, B pour la deuxième, et ainsi de suite. Vous ne pouvez pas la choisir.                                                                                                                                                                                                        |
 | **Calcul montant**       | La zone n'est pas saisissable sur la première ligne, celle dont la référence est A.                                                                                                                                                                                                                                                                                                       |
 
-bouton **\[Nouvelle ligne]**
+bouton **\[Ajouter une ligne]**
 
 Ajoute une ligne en bas du tableau.
 

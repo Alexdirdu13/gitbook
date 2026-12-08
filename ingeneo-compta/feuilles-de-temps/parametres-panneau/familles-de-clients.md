@@ -11,7 +11,7 @@
 * Pour supprimer des familles : sélectionnez-les dans la liste, puis bouton \[Supprimer].
 {% endhint %}
 
-Les familles de clients vous permettent de classer vos clients selon votre propre classification. Une fois créée, une famille est proposée dans la liste déroulante **Famille** de la rubrique « Identification » de chaque fiche client ; tant qu'aucune famille n'a été créée, cette liste ne propose que l'entrée « Sélectionnez ».
+Les familles de clients vous permettent de classer vos clients selon votre propre classification. Une fois créée, une famille est proposée dans la liste déroulante **Famille** de la section « Activité » de chaque fiche client ; tant qu'aucune famille n'a été créée, cette liste ne propose que l'entrée « Sélectionnez ».
 
 <figure><img src="../../.gitbook/assets/12-cm332.jpg" alt="Écran Familles de clients"><figcaption><p>Écran « Familles de clients » de la nouvelle interface</p></figcaption></figure>
 

@@ -31,7 +31,9 @@ En bas de la liste, le pagineur vous permet de vous déplacer d'une, de dix ou d
 
 La liste présente aussi une barre de recherche, bouton **\[Filtres]** et bouton **\[Vue]**. Leur fonctionnement, commun à toutes les listes — dont le choix des colonnes affichées —, est décrit dans la page commune « Les listes ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un mode de règlement est organisée en quatre [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche dans cet ordre : « Informations générales », « Facturation », « Modèle d'impression » et « Facture électronique ».
 
 <figure><img src="../../.gitbook/assets/31-cm165-12-informations-generales.png" alt="Modes de règlement, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -40,18 +42,18 @@ La liste présente aussi une barre de recherche, bouton **\[Filtres]** et bouton
 | 1. **Libellé**    | Il désigne le mode de règlement partout où celui-ci vous est présenté ; il doit être unique.                                                                     |
 | 2. **Descriptif** | Cette zone de texte accepte plusieurs lignes et vous permet de préciser ce que recouvre le mode de règlement — par exemple « Chèques bancaires, postaux, etc. ». |
 
-## Rubrique « Facturation »
+## Section « Facturation »
 
 <figure><img src="../../.gitbook/assets/31-cm165-13-facturation.png" alt="Modes de règlement, Rubrique « Facturation »"><figcaption><p>Rubrique « Facturation »</p></figcaption></figure>
 
-Cette rubrique n'est présentée que si vous avez accès au module Facturation ou au module Gestion commerciale ; ces deux informations ne sont utiles que si vous gérez les règlements dans le module de facturation.
+Cette section n'est présentée que si vous avez accès au module Facturation ou au module Gestion commerciale ; ces deux informations ne sont utiles que si vous gérez les règlements dans le module de facturation.
 
 | Champ                                           | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                  |
 | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1. **Compte utilisé pour ce mode de règlement** | C'est le compte dans lequel les écritures de règlement seront générées pour ce mode de règlement. Saisissez le numéro de compte, ou recherchez-le par la loupe ; l'intitulé du compte s'affiche à droite, en lecture seule.                                                                           |
 | 2. **Journal d'intégration**                    | C'est le journal dans lequel ces écritures de règlement seront générées. Le sélecteur propose les journaux du dossier annuel sous la forme « code - libellé ». Un pictogramme d'information rappelle le rôle du champ : le journal utilisé pour comptabiliser les règlements issus de la facturation. |
 
-## Rubrique « Modèle d'impression »
+## Section « Modèle d'impression »
 
 <figure><img src="../../.gitbook/assets/31-cm165-14-modele-d-impression.png" alt="Modes de règlement, Rubrique « Modèle d&#x27;impression »"><figcaption><p>Rubrique « Modèle d'impression »</p></figcaption></figure>
 
@@ -59,11 +61,11 @@ Cette rubrique n'est présentée que si vous avez accès au module Facturation o
 
 Un pictogramme d'information en précise l'intérêt : vous pouvez ainsi avoir un modèle d'impression par mode de règlement. Pour les clients en prélèvement automatique, par exemple, vous pouvez affecter un modèle qui contient toutes les informations propres à ce type de paiement. Si vous avez par ailleurs indiqué un modèle d'impression de facture par défaut, c'est le modèle du mode de règlement qui s'appliquera en priorité.
 
-## Rubrique « Facture électronique »
+## Section « Facture électronique »
 
 <figure><img src="../../.gitbook/assets/31-cm165-15-facture-electronique.png" alt="Modes de règlement, Rubrique « Facture électronique »"><figcaption><p>Rubrique « Facture électronique »</p></figcaption></figure>
 
-Le logiciel vous rappelle en tête de rubrique que celle-ci est présente pour une période de transition, le temps de la généralisation de la facture électronique : la norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation vos moyens de paiement actuels avec ce fichier.
+Le logiciel vous rappelle en tête de section que celle-ci est présente pour une période de transition, le temps de la généralisation de la facture électronique : la norme exige l'utilisation d'un fichier normé, il est donc nécessaire de mettre en relation vos moyens de paiement actuels avec ce fichier.
 
 | Champ                                                    | Ce qu'il faut savoir                                                                                                                                                                                                                                                    |
 | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -74,7 +76,7 @@ Le logiciel vous rappelle en tête de rubrique que celle-ci est présente pour u
 
 <figure><img src="../../.gitbook/assets/31-cm165-11-bouton-creer-un-mode-de-reglement-creer-un-mode-de-reglement.png" alt="Modes de règlement, Bouton [Créer un mode de règlement]"><figcaption><p>Bouton [Créer un mode de règlement]</p></figcaption></figure>
 
-Il ouvre une fiche vierge. Les mêmes rubriques et les mêmes champs vous y sont présentés, avec les mêmes caractères obligatoires : seules les valeurs sont vides, les deux sélecteurs étant positionnés sur « Sélectionnez ».
+Il ouvre une fiche vierge. Les mêmes sections et les mêmes champs vous y sont présentés, avec les mêmes caractères obligatoires : seules les valeurs sont vides, les deux sélecteurs étant positionnés sur « Sélectionnez ».
 
 ## Bouton \[Exporter]
 

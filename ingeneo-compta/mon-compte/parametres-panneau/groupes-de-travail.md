@@ -8,7 +8,7 @@
 **En bref** — Cet écran permet de réunir des collaborateurs du cabinet en groupes de travail et de choisir les sociétés gérées auxquelles chaque groupe a accès, sans les activer une à une.
 
 * Pour créer un groupe : bouton \[Créer un groupe de travail], saisissez le Libellé, puis bouton \[Enregistrer].
-* Pour en désigner les membres : rubrique « Composition », bouton \[Nouvelle ligne], choisissez le Collaborateur et le Poste, puis validez par le pictogramme « Coche verte ».
+* Pour en désigner les membres : rubrique « Composition », bouton \[Ajouter un collaborateur], choisissez le Collaborateur et le Poste, puis validez la ligne par la coche.
 * Pour ouvrir des sociétés au groupe : activez Accès autorisé sur leur ligne, puis bouton \[Enregistrer].
 {% endhint %}
 
@@ -48,11 +48,11 @@ La fiche comporte trois rubriques, dans cet ordre : « Informations générales 
 
 ## Rubrique « Composition »
 
-Cette rubrique liste les membres du groupe : le **Collaborateur**, le **Poste** qu'il occupe dans le groupe et s'il en est la **Tête de groupe**.
+Cette rubrique liste les membres du groupe : le **Collaborateur**, le **Poste** qu'il occupe dans le groupe et s'il en est la **Tête de groupe**. Les commandes d'une ligne sont dans sa dernière colonne : un crayon pour la modifier et une croix rouge (« Retirer ce collaborateur du groupe ») ; sur une ligne en cours de saisie, une coche pour la valider et une croix rouge (« Annuler la saisie de la ligne »).
 
-bouton **\[Nouvelle ligne]**
+bouton **\[Ajouter un collaborateur]**
 
-Ce bouton, placé sous la liste, ajoute un membre.
+Ce bouton, placé sous la liste et précédé d'un « + », ajoute un membre : une ligne vierge s'ouvre en saisie, avec le champ Collaborateur et sa loupe de recherche.
 
 ## Rubrique « Liste des sociétés auxquelles le groupe à accès »
 

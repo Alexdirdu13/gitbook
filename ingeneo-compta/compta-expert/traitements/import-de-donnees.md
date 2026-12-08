@@ -12,7 +12,7 @@
 * Pour terminer l'import : bouton \[Générer les écritures].
 {% endhint %}
 
-L'import de données permet d'intégrer des fichiers d'écritures ou des balances issus d'autres logiciels.
+L'import de données permet d'intégrer des fichiers d'écritures ou des balances issus d'autres logiciels, par exemple un fichier des écritures comptables (FEC).
 
 <figure><img src="../../.gitbook/assets/6-cm191.png" alt="Écran Import de données"><figcaption><p>Écran « Import de données » de la nouvelle interface</p></figcaption></figure>
 

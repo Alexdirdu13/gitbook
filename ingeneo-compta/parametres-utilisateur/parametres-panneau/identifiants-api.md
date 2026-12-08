@@ -15,13 +15,13 @@ Cet écran vous permet de rattacher votre compte utilisateur au fournisseur d'id
 
 <figure><img src="../../.gitbook/assets/8-identifiants-api.jpg" alt="Écran Identifiants API"><figcaption><p>Écran « Identifiants API » de la nouvelle interface</p></figcaption></figure>
 
-Il s'ouvre par Paramètres (en bas de la barre latérale) > Utilisateur > Sécurité, où il constitue la carte « Identifiants SSO Septeo », la troisième et dernière des trois cartes de l'écran.
+Il s'ouvre par Paramètres (en bas de la barre latérale) > Utilisateur > Sécurité, où il constitue la section « Identifiants SSO Septeo » (résumé « Connexion avec SSO Septeo »), la troisième et dernière des trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) de l'écran, listées à gauche.
 
-## Rubrique « Identifiants SSO Septeo »
+## Section « Identifiants SSO Septeo »
 
 <figure><img src="../../.gitbook/assets/8-cm1205-11-rubrique-identifiants-sso-septeo.png" alt="Identifiants API, Rubrique « Rubrique « Identifiants SSO Septeo » »"><figcaption><p>Rubrique « Rubrique « Identifiants SSO Septeo » »</p></figcaption></figure>
 
-Les trois champs de cette rubrique sont en **lecture seule** : ils ne sont pas saisissables et restent vides tant que vous n'avez pas généré vos identifiants.
+Les trois champs de cette section sont en **lecture seule** : ils ne sont pas saisissables et restent vides tant que vous n'avez pas généré vos identifiants.
 
 ## Adresse du SSO :
 
@@ -35,7 +35,7 @@ Le compte auquel votre compte utilisateur est lié. Tant qu'aucun compte n'est l
 
 L'identifiant qui vous désigne chez ce fournisseur.
 
-Les deux boutons de cette rubrique sont placés dans la carte « Identifiants SSO Septeo », qui n'a pas de bouton \[Enregistrer]. Ils n'apparaissent que si le droit d'accès correspondant vous a été accordé ; s'ils sont absents, rapprochez-vous de l'administrateur de votre abonnement.
+Les deux boutons de cette section sont placés dans la section « Identifiants SSO Septeo » ; ils ne passent pas par le bouton \[Enregistrer] de l'écran. Ils n'apparaissent que si le droit d'accès correspondant vous a été accordé ; s'ils sont absents, rapprochez-vous de l'administrateur de votre abonnement.
 
 bouton **\[Générer les identifiants]**
 

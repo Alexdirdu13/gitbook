@@ -33,9 +33,9 @@ bouton **\[Supprimer]**
 
 Ce bouton supprime les délais de règlement sélectionnés dans la liste. Le pictogramme « Supprimer » d'une ligne supprime le seul délai de cette ligne.
 
-La fiche d'un délai de règlement s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Le bouton **\[Enregistrer]** valide votre saisie et le bouton **\[Retour]** revient à la liste sans enregistrer.
+La fiche d'un délai de règlement s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Elle remplace la liste dans le panneau. Elle est organisée en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Informations générales » (code, libellé, descriptif), « Calcul de l'échéance » (nombre de jours, mode, jour de paiement) et « Vérification » (échéance d'une date de facture d'essai). Le bouton **\[Enregistrer]** valide votre saisie ; la flèche « ‹ » en haut à gauche du panneau ramène à la liste.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales » et « Calcul de l'échéance »
 
 <figure><img src="../../.gitbook/assets/13-cm414-12-informations-generales.png" alt="Délais de règlement, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -48,9 +48,9 @@ La fiche d'un délai de règlement s'ouvre par le bouton **\[Nouveau]** ou par l
 | 5. **Jour de paiement**  | Définit un jour fixe dans le mois, de 1 à 31. La date obtenue par les deux champs précédents est alors reportée au prochain jour portant ce rang : au même mois si ce rang n'est pas encore passé, au mois suivant sinon. Si le mois est plus court que le rang indiqué, le dernier jour du mois est retenu. Laissez le champ à zéro pour ne pas appliquer de jour de paiement.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | 6. **Descriptif**        | <p>C'est une zone de commentaire libre.<br>Les trois champs suivants définissent la manière dont l'échéance est calculée, et ils se combinent entre eux.</p>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-## Vérifier votre méthode de calcul
+## Section « Vérification »
 
-Le bas de la fiche permet de contrôler les critères saisis sur un exemple.
+Cette section permet de contrôler les critères saisis sur un exemple.
 
 **Date de facture** : proposée à la date du jour, elle est modifiable ; le pictogramme voisin ouvre le calendrier. Ce champ doit rester renseigné pour que la fiche puisse être enregistrée.
 

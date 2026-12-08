@@ -10,7 +10,7 @@
 * Pour créer une famille : bouton \[Créer une famille], saisissez son libellé, puis bouton \[Enregistrer].
 {% endhint %}
 
-Les familles de clients vous permettent de classer vos clients selon votre propre classification. Une fois créée, une famille est proposée dans la liste déroulante **Famille** de la rubrique « Identification » de chaque fiche client.
+Les familles de clients vous permettent de classer vos clients selon votre propre classification. Une fois créée, une famille est proposée dans la liste déroulante **Famille** de la section « Activité » de chaque fiche client.
 
 <figure><img src="../../.gitbook/assets/25-cm332.jpg" alt="Écran Familles de clients"><figcaption><p>Écran « Familles de clients » de la nouvelle interface</p></figcaption></figure>
 
@@ -28,7 +28,7 @@ Au-dessus de la liste, la barre « Rechercher une famille… » permet de retrou
 
 Lorsqu'aucune famille n'a encore été créée, le logiciel affiche le message « Aucun élément à afficher. ».
 
-Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne : il ouvre un menu à deux entrées, « Modifier », qui ouvre la fiche, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les lignes de la page ou toutes les lignes. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place de la barre du bas : il indique « 1 famille sélectionnée » et propose « Tout désélectionner » et le bouton \[Supprimer].
+Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne : il ouvre un menu à deux entrées, « Modifier », qui ouvre la fiche, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les lignes de la page ou toutes les lignes. Dès qu'une ligne est sélectionnée, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer la barre du bas : elle indique « 1 famille sélectionnée », porte le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 ## Bouton \[Créer une famille]
 
@@ -36,11 +36,11 @@ Situé en bas à droite de l'écran, il ouvre une fiche vierge pour créer une n
 
 ## Bouton \[Supprimer]
 
-Il s'affiche dans le bandeau de sélection, en bas de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime toutes les lignes sélectionnées. Une ligne peut aussi être supprimée seule par l'entrée « Supprimer » du menu « Autres actions » de la ligne.
+Il s'affiche dans la barre de sélection, au-dessus du pied de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime toutes les lignes sélectionnées. Une ligne peut aussi être supprimée seule par l'entrée « Supprimer » du menu « Autres actions » de la ligne.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
-La fiche d'une famille de clients ne comporte que cette seule rubrique, avec deux champs :
+La fiche d'une famille de clients ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), avec deux champs :
 
 | Champ           | Ce qu'il faut savoir                                                             |
 | --------------- | -------------------------------------------------------------------------------- |

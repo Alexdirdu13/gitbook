@@ -35,7 +35,11 @@ En bas de la liste, le pagineur vous permet de vous déplacer d'une, de dix ou d
 
 La liste présente aussi une barre de recherche, bouton **\[Filtres]** et bouton **\[Vue]**, grâce auquel vous faites apparaître les colonnes « Modèle éditeur » et « Dernière modification ». Leur fonctionnement, commun à toutes les listes, est décrit dans la page commune « Les listes ».
 
-## Rubrique « Informations générales »
+## Sections « Informations générales », « Format du fichier » et « Montants »
+
+La fiche d'un modèle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Informations générales », « Format du fichier », « Montants », « Comptes de tiers » et « Données du modèle ». Les sections « Numéros de compte » et « Journaux » n'apparaissent que selon le type de modèle.
+
+Dans le tableau ci-dessous, « Type de fichier », « Libellé » et « Description » sont dans la section « Informations générales » ; « Type de séparation », « Séparateur », « Caractère d'encadrement » et « Afficher un en-tête » dans « Format du fichier » ; « Séparateur des décimales » et « Nombre de décimales » dans « Montants ».
 
 <figure><img src="../../.gitbook/assets/31-cm385-12-informations-generales.png" alt="Modèles d&#x27;export, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -56,15 +60,15 @@ La liste présente aussi une barre de recherche, bouton **\[Filtres]** et bouton
 | **Afficher un en-tête**                                            | Sur « Oui », le fichier produit comporte une première ligne contenant, dans le même ordre, les libellés de tous les champs exportés.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | **Supprimer les caractères '0' terminaux des comptes auxiliaires** | Interrupteur.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-## Rubrique « Gestion des comptes auxiliaires et collectifs »
+## Section « Comptes de tiers »
 
 <figure><img src="../../.gitbook/assets/31-cm385-15-gestion-des-comptes-auxiliaires-et-collectifs.png" alt="Modèles d&#x27;export, Rubrique « Gestion des comptes auxiliaires et collectifs »"><figcaption><p>Rubrique « Gestion des comptes auxiliaires et collectifs »</p></figcaption></figure>
 
-Le logiciel vous rappelle en tête de rubrique qu'il gère les comptes auxiliaires dans un fichier distinct des comptes généraux, et que dans une écriture concernant un tiers il gère à la fois le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire.
+Le logiciel vous rappelle en tête de section qu'il gère les comptes auxiliaires dans un fichier distinct des comptes généraux, et que dans une écriture concernant un tiers il gère à la fois le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire.
 
-**Les écritures exportées sont-elles gérées de la même manière ?** : laissez l'interrupteur sur « Oui » si le fichier attendu distingue lui aussi les deux comptes. Sur « Non », les deux lignes « N° de compte auxiliaire » et « Intitulé du compte auxiliaire » disparaissent du tableau de la rubrique suivante :
+**Les comptes exportés sont-ils gérés de la même manière ?** : laissez l'interrupteur sur « Oui » si le fichier attendu distingue lui aussi les deux comptes. Sur « Non », les deux lignes « N° de compte auxiliaire » et « Intitulé du compte auxiliaire » disparaissent du tableau de la section suivante :
 
-## Rubrique « Données du modèle »
+## Section « Données du modèle »
 
 <figure><img src="../../.gitbook/assets/31-cm385-17-donnees-du-modele.png" alt="Modèles d&#x27;export, Rubrique « Données du modèle »"><figcaption><p>Rubrique « Données du modèle »</p></figcaption></figure>
 
@@ -83,7 +87,7 @@ Les champs qui vous sont proposés vont du code et du libellé du journal au num
 
 <figure><img src="../../.gitbook/assets/31-cm385-11-bouton-creer-un-modele-creer-un-modele.png" alt="Modèles d&#x27;export, Bouton [Créer un modèle]"><figcaption><p>Bouton [Créer un modèle]</p></figcaption></figure>
 
-Il ouvre une fiche vierge. Les trois rubriques, les mêmes champs et le même tableau vous y sont présentés. Les champs sont vides, les sélecteurs positionnés sur leur entrée vide, le « Type de séparation » sur « Séparateur de champs », les trois interrupteurs de la première rubrique sur « Non », et celui de la gestion des comptes auxiliaires sur « Oui ».
+Il ouvre une fiche vierge. Les mêmes sections, les mêmes champs et le même tableau vous y sont présentés. Les champs sont vides, les sélecteurs positionnés sur leur entrée vide, le « Type de séparation » sur « Séparateur de champs », les trois interrupteurs de la fiche sur « Non », et celui de la gestion des comptes auxiliaires sur « Oui ».
 
 ## Bouton \[Charger les nouveaux modèles]
 

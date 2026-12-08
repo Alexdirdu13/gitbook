@@ -1,42 +1,44 @@
 # Dossiers annuels
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Dossiers annuels**
+**Où le trouver :** Administration › **Sociétés gérées**, pictogramme de dossier de la cellule « Code client » de la société. Selon votre profil, le menu du module peut aussi proposer une entrée **Dossiers annuels**.
 {% endhint %}
 
 {% hint style="success" %}
-**En bref** — Cet écran présente les dossiers annuels (exercices comptables) d'une société gérée à la fois : création, dates d'exercice et de période de saisie, enchaînement des exercices.
+**En bref** — Cet écran présente, dans un panneau, les dossiers annuels (exercices comptables) d'une société gérée à la fois : création, dates d'exercice et de période de saisie, enchaînement des exercices.
 
-* Pour afficher les dossiers d'une société : saisissez les premières lettres de son code ou de sa raison sociale dans la zone « Rechercher une société… », puis cliquez sur la société.
-* Pour créer un dossier annuel : bouton \[Créer un dossier annuel], puis désignez la Société gérée et renseignez le Libellé et les dates.
-* Pour clôturer un dossier annuel : ouvrez-le en modification par le pictogramme « Modifier », puis bouton \[Clôturer].
+* Pour afficher les dossiers d'une société : dans « Sociétés gérées », cliquez sur le pictogramme de dossier de la cellule « Code client » de la société.
+* Pour créer un dossier annuel : bouton \[+ Créer un dossier annuel] du pied du panneau, puis renseignez le Libellé et les dates (la société gérée est déjà remplie).
+* Pour clôturer un dossier annuel : ouvrez-le (double-clic ou commande « Modifier »), puis bouton \[Clôturer].
 {% endhint %}
 
-## Choix de la société gérée
+## Ouvrir les dossiers annuels d'une société
 
 <figure><img src="../../.gitbook/assets/2-cm48.jpg" alt="Écran Dossiers annuels"><figcaption><p>Écran « Dossiers annuels » de la nouvelle interface</p></figcaption></figure>
 
-Tant que vous n'avez pas indiqué de société gérée, la liste affiche ses titres de colonnes et la mention "Aucun élément à afficher.".
+Il n'y a plus d'entrée « Dossiers annuels » dans la barre de menus du module Administration (selon votre profil, elle peut toutefois être proposée). Les dossiers annuels d'une société s'ouvrent depuis « Sociétés gérées » : dans la cellule « Code client » de chaque ligne, un pictogramme de dossier suivi du nombre de dossiers annuels de la société vous y conduit.
 
-Pour choisir la société, tapez les premières lettres de son code ou de sa raison sociale dans la zone "Rechercher une société…", placée en haut à gauche de la liste : le logiciel vous propose les sociétés correspondantes, cliquez sur celle qui vous intéresse.
+Un clic sur ce pictogramme ouvre le panneau « Dossiers annuels », dont le sous-titre rappelle la société choisie. Il n'y a pas de sélecteur de société : le panneau ne présente que les dossiers de la société dont vous avez cliqué le pictogramme. Pour consulter ceux d'une autre société, refermez le panneau par sa croix et cliquez sur le pictogramme de l'autre société.
 
-Vous pouvez aussi utiliser le pictogramme "Loupe" placé à droite de cette zone. La fenêtre "Recherche" qui s'ouvre contient une zone de recherche "Contenu recherché" et présente les sociétés avec leur code client, leur raison sociale et l'indication d'un éventuel accès par mot de passe. Cliquez sur une ligne pour la sélectionner.
-
-Une fois la société choisie, son libellé s'inscrit dans la zone et la liste se remplit. Pour consulter les dossiers annuels d'une autre société, choisissez-la de la même manière.
+Les dossiers annuels d'une société se retrouvent aussi dans sa fiche, à la section « Dossiers annuels » du groupe « Exercices » : voir la page [Sociétés gérées](societes-gerees.md).
 
 ## La liste des dossiers annuels
 
-Elle présente, pour la société choisie, le libellé de chaque dossier annuel, sa date de création, ses dates de début et de fin d'exercice et sa date de clôture.
+Elle présente, pour la société du panneau, le libellé de chaque dossier annuel, sa date de création, ses dates de début et de fin d'exercice et sa date de clôture.
 
 Il n'y a pas de colonne indiquant l'état du dossier : un dossier annuel est clôturé si, et seulement si, sa date de clôture est renseignée.
 
 Le bouton **\[Vue]**, placé en haut à droite de la liste, ouvre un menu qui vous permet de choisir les colonnes affichées (partie "Colonnes affichées", avec le bouton **\[Rétablir les colonnes d'origine]** et le bouton **\[Appliquer]**) et d'enregistrer la présentation de la liste (partie "Mes vues", bouton **\[Enregistrer la vue actuelle]**).
 
-Les commandes d'une ligne apparaissent à son extrémité droite lorsque vous la survolez : le pictogramme "Modifier", le pictogramme "Dupliquer" et le pictogramme "Autres actions" (trois points verticaux), qui déroule la commande "Supprimer". La commande "Supprimer" n'est pas proposée sur le dossier annuel déclaré comme dossier par défaut, c'est-à-dire celui dont la rubrique "Propriétés" répond "Oui" à "Dossier par défaut sur lequel positionner l'utilisateur" : pour le supprimer, désignez d'abord un autre dossier annuel comme dossier par défaut.
+Au-dessus de la liste, la zone "Rechercher un dossier annuel" et les boutons **\[Filtres]**, **\[Vue]** et **\[Exporter]**. Le menu "Autres actions" (trois points verticaux) placé à l'extrémité droite de chaque ligne propose les commandes "Modifier", "Dupliquer" et "Supprimer". La commande "Supprimer" n'est pas proposée sur le dossier annuel déclaré comme dossier par défaut de la société, c'est-à-dire celui dont la section "Propriétés" répond "Oui" à "Dossier annuel par défaut de la société" : pour le supprimer, désignez d'abord un autre dossier annuel comme dossier par défaut.
 
-La clôture ne se déclenche pas depuis cette liste : il n'y a pas de pictogramme de clôture. Ouvrez le dossier annuel en modification (voir le chapitre "Clôture d'un dossier annuel").
+La clôture ne se déclenche pas depuis cette liste : il n'y a pas de commande de clôture dans le menu d'une ligne. Ouvrez le dossier annuel (double-clic sur sa ligne ou commande "Modifier"), puis utilisez le bouton \[Clôturer] du pied de la fiche (voir le chapitre "Clôture d'un dossier annuel").
 
-## Rubrique « Informations générales »
+Le pied du panneau porte le bouton **\[+ Créer un dossier annuel]**.
+
+La fiche d'un dossier annuel s'ouvre dans le panneau, par-dessus la liste, et se présente en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : "Informations générales", "Dates", "Propriétés" et, à la création, "Modèle". La croix du panneau ferme tout le panneau, fiche et liste.
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/2-cm48-11-informations-generales.png" alt="Dossiers annuels, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -50,7 +52,7 @@ La clôture ne se déclenche pas depuis cette liste : il n'y a pas de pictogramm
 
 **Date de modification** et **Modifié par :** ces deux champs ne sont présents que sur un dossier annuel qui a déjà été modifié.
 
-## Rubrique « Dates »
+## Section « Dates »
 
 <figure><img src="../../.gitbook/assets/2-cm48-12-dates.png" alt="Dossiers annuels, Rubrique « Dates »"><figcaption><p>Rubrique « Dates »</p></figcaption></figure>
 
@@ -69,17 +71,17 @@ Ce choix n'entraîne aucun changement dans les données des exercices chaînés 
 
 **Date de clôture** et **Clôturé par :** ces deux champs ne sont présents que si le dossier annuel a été clôturé. Ils ne sont pas modifiables.
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/2-cm48-13-proprietes.png" alt="Dossiers annuels, Rubrique « Propriétés »"><figcaption><p>Rubrique « Propriétés »</p></figcaption></figure>
 
-**Dossier par défaut sur lequel positionner l'utilisateur** : si vous répondez "Oui", c'est sur ce dossier annuel que seront positionnés par défaut les utilisateurs. Le fait de l'activer pour un dossier annuel le désactive automatiquement pour le dossier annuel où il l'était éventuellement, de sorte de n'avoir qu'un seul dossier annuel par défaut.
+**Dossier annuel par défaut de la société** : si vous répondez "Oui", c'est sur ce dossier annuel que l'application se positionne à l'ouverture de la société, pour tous les utilisateurs. C'est aussi le dossier ciblé par les traitements automatiques (imports OCR et bancaires, API, génération de factures). Le fait de l'activer pour un dossier annuel le désactive automatiquement pour le dossier annuel où il l'était éventuellement, de sorte de n'avoir qu'un seul dossier annuel par défaut.
 
-## Modèle à utiliser pour la création du dossier annuel
+## Section « Modèle »
 
 <figure><img src="../../.gitbook/assets/2-cm48-17-modele-a-utiliser-pour-la-creation-du-dossier-annu.png" alt="Dossiers annuels, Rubrique « Modèle à utiliser pour la création du dossier annuel »"><figcaption><p>Rubrique « Modèle à utiliser pour la création du dossier annuel »</p></figcaption></figure>
 
-Cette rubrique n'est proposée que lors de la création d'un dossier annuel, par le bouton **\[Créer un dossier annuel]**, en bas à droite de l'écran. Elle contient la question "Indiquez les paramètres que vous souhaitez charger :", qui vous laisse trois possibilités, "Aucun paramètre", "Modèle par défaut" et "Un autre modèle" :
+Cette section ("Paramétrage repris à la création", intitulée « Modèle à utiliser pour la création du dossier annuel » à l'intérieur) n'est proposée que lors de la création d'un dossier annuel, par le bouton **\[+ Créer un dossier annuel]** du pied du panneau. Elle contient la question "Indiquez les paramètres que vous souhaitez charger :", qui vous laisse trois possibilités, "Aucun paramètre", "Modèle par défaut" et "Un autre modèle" :
 
 * "Aucun paramètre" : le dossier annuel est totalement vierge, aucune table ne sera préremplie ;
 * "Modèle par défaut" : vous devrez alors choisir, dans le sélecteur "Choix du modèle", parmi les modèles proposés par Ingeneo Compta, celui à partir duquel les données seront chargées. ;

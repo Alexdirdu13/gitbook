@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran règle les paramètres partagés par plusieurs modules : devise, décimales, longueur des comptes, échéances, analytique, quantités et régime fiscal. Toute modification vaut aussitôt pour tous ces modules.
 
-* Pour modifier un paramètre commun : changez la valeur dans la carte « Informations », puis bouton \[Enregistrer].
+* Pour modifier un paramètre commun : changez la valeur dans la section concernée, puis bouton \[Enregistrer].
 {% endhint %}
 
 Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. C'est ce qui explique son nom : un paramètre modifié ici, quel que soit le module d'où l'on ouvre l'écran, l'est aussi, immédiatement, pour la comptabilité, les feuilles de temps ou les autres modules qui s'en servent.
@@ -16,13 +16,15 @@ Cette page permet de paramétrer des options dont plusieurs modules ont besoin p
 
 C'est de loin l'écran de paramétrage dont les effets portent le plus loin : le format des montants et des quantités, la longueur des numéros de compte, l'existence des échéances, la présence des ventilations analytiques et des quantités sur les écritures, la devise, la taille des textes dans les éditions, et le régime fiscal du dossier. Avant de modifier l'un de ces paramètres, sachez donc que vous n'agissez pas sur le seul écran que vous avez sous les yeux.
 
-Cet écran s'ouvre par le panneau « Paramètres » : rubrique « Généraux », onglet « Configuration », seul onglet de la rubrique. Il comporte deux cartes, côte à côte, « Informations » à gauche et « Type de revenus et mode d'imposition » à droite, et un seul bouton, bouton **\[Enregistrer]**, en bas à droite de l'écran. Il n'y a ni liste, ni fiche, ni bouton de retour.
+Cet écran s'ouvre par le panneau « Paramètres » : rubrique « Généraux », onglet « Configuration », seul onglet de la rubrique. Il est organisé en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité » (une seule est affichée à la fois), et comporte un seul bouton, bouton **\[Enregistrer]**, en bas à droite de l'écran. Il n'y a ni liste, ni fiche, ni bouton de retour.
 
-## Rubrique « Informations »
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
+
+Les champs ci-dessous se répartissent entre ces cinq sections.
 
 <figure><img src="../../.gitbook/assets/18-cm379-11-informations.png" alt="Multimodules, Rubrique « Informations »"><figcaption><p>Rubrique « Informations »</p></figcaption></figure>
 
-La carte s'ouvre sur la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. » À l'écran, les champs se présentent dans cet ordre : Devise locale, Banque par défaut, Nombre de décimales pour les valeurs monétaires, Nombre de décimales pour les champs quantités, Nombre de caractères des numéros de compte comptable, les deux questions sur le référentiel comptable, Activer la comptabilité analytique, Activer la comptabilité multi-établissement, Identifiant Créancier SEPA, Gérer les échéances, Renseigner automatiquement les échéances pour les fournisseurs et les clients, Gérer les quantités et Corps des textes dans les éditions. Les paragraphes ci-dessous gardent l'ordre de la version précédente de la page.
+La section « Devise et banque » s'ouvre sur la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. » À l'écran, les champs se présentent dans cet ordre : Devise locale, Banque par défaut, Nombre de décimales pour les valeurs monétaires, Nombre de décimales pour les champs quantités, Nombre de caractères des numéros de compte comptable, les deux questions sur le référentiel comptable, Activer la comptabilité analytique, Activer la comptabilité multi-établissement, Identifiant Créancier SEPA, Gérer les échéances, Renseigner automatiquement les échéances pour les fournisseurs et les clients, Gérer les quantités et Corps des textes dans les éditions. Les paragraphes ci-dessous gardent l'ordre de la version précédente de la page.
 
 | Champ                                                                                                 | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -47,13 +49,15 @@ La carte s'ouvre sur la phrase « Cette page permet de paramétrer des options d
 
 Si vous devez revenir sur l'un de ces deux choix, prenez contact avec votre interlocuteur habituel.
 
-À ces deux paramètres s'ajoute le **Nombre de décimales pour les valeurs monétaires**, dont la zone s'affiche grisée et n'est pas saisissable : celui-là ne se modifie pas depuis cet écran, et son infobulle vous renvoie au service technique. Les autres paramètres de la rubrique restent modifiables.
+À ces deux paramètres s'ajoute le **Nombre de décimales pour les valeurs monétaires**, dont la zone s'affiche grisée et n'est pas saisissable : celui-là ne se modifie pas depuis cet écran, et son infobulle vous renvoie au service technique. Les autres paramètres de l'écran restent modifiables.
 
-## Rubrique « Type de revenus et mode d'imposition »
+## Section « Fiscalité »
+
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
 
 <figure><img src="../../.gitbook/assets/18-cm379-12-type-de-revenus-et-mode-d-imposition.png" alt="Multimodules, Rubrique « Type de revenus et mode d&#x27;imposition »"><figcaption><p>Rubrique « Type de revenus et mode d'imposition »</p></figcaption></figure>
 
-Cette carte est placée à droite de la précédente. Un avertissement s'affiche en rouge en tête de cette rubrique : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
+Cette section est la dernière de la liste. Un avertissement s'affiche en rouge en tête de cette section : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
 
 Lisez-le avant de toucher au champ : votre modification sort du dossier annuel où vous êtes.
 
@@ -61,4 +65,4 @@ Lisez-le avant de toucher au champ : votre modification sort du dossier annuel o
 
 bouton **\[Enregistrer]**
 
-Enregistre les paramètres de la page. L'écran ne comporte pas de bouton de retour : fermez le panneau « Paramètres » (croix en haut à droite) ou choisissez un autre onglet pour le quitter.
+Enregistre toutes les sections de la page. L'écran ne comporte pas de bouton de retour : fermez le panneau « Paramètres » (croix en haut à droite) ou choisissez un autre onglet pour le quitter.

@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran administre les journaux utilisés pour la saisie comptable, chacun identifié par un code, un libellé et un type de journal.
 
-* Pour créer un journal : bouton \[Nouveau], renseignez « Code », « Libellé du journal » et « Type de journal », puis enregistrez.
+* Pour créer un journal : bouton \[Créer un journal], renseignez « Code », « Libellé du journal » et « Type de journal », puis enregistrez.
 * Pour supprimer des journaux : cochez-les dans la liste, puis bouton \[Supprimer].
 {% endhint %}
 
@@ -15,9 +15,11 @@ Cette option vous permet d’administrer les journaux utilisés pour la saisie c
 
 <figure><img src="../../.gitbook/assets/33-cm609.jpg" alt="Écran Journaux"><figcaption><p>Écran « Journaux » de la nouvelle interface</p></figcaption></figure>
 
-La liste des journaux comporte trois colonnes : **Code**, **Libellé** et **Type de journal**. Chaque ligne porte trois pictogrammes qui permettent respectivement de modifier, de supprimer et de dupliquer le journal. Le bouton **\[Nouveau]** ouvre la fiche d'un nouveau journal et le bouton **\[Supprimer]** supprime les journaux que vous avez cochés dans la liste.
+La liste des journaux comporte trois colonnes : **Code**, **Libellé** et **Type de journal**. Chaque ligne porte trois pictogrammes qui permettent respectivement de modifier, de supprimer et de dupliquer le journal. Le bouton **\[Créer un journal]** ouvre la fiche d'un nouveau journal et le bouton **\[Supprimer]** supprime les journaux que vous avez cochés dans la liste.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un journal est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » et « Propriétés ».
 
 <figure><img src="../../.gitbook/assets/33-cm609-11-informations-generales.png" alt="Journaux, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 

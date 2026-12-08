@@ -31,15 +31,17 @@ Dans l'en-tête de cette même colonne, vous disposez d'une case à cocher qui s
 
 bouton **\[Nouveau]**
 
-Le logiciel ouvre une fiche vierge pour créer une banque. Les trois rubriques décrites ci-dessous y sont présentes, mais les champs de traçabilité (dates et auteurs de création et de modification) n'apparaissent qu'une fois la banque enregistrée.
+Le logiciel ouvre une fiche vierge pour créer une banque. Elle remplace la liste dans le panneau et se compose de six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois : « Informations générales », « Coordonnées bancaires », « Comptabilité », « Import des relevés », « Remises en banque » et « Historique ». Les champs de traçabilité (dates et auteurs de création et de modification) n'apparaissent qu'une fois la banque enregistrée.
 
 bouton **\[Supprimer]**
 
 Le logiciel supprime les banques dont vous avez coché la case de sélection.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales », « Coordonnées bancaires », « Comptabilité » et « Historique »
 
 <figure><img src="../../.gitbook/assets/6-cm85-11-rubrique-informations-generales.png" alt="Banques, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
+
+Le tableau ci-dessous décrit les champs de ces quatre sections. La section « Informations générales » porte le libellé, la domiciliation, le type de compte et le numéro de carte bancaire associé. La section « Coordonnées bancaires » porte le RIB, l'IBAN et le BIC. La section « Comptabilité » porte le journal, le numéro de compte banque et le découvert autorisé. La section « Historique » porte les dates et auteurs de création et de modification.
 
 Si la banque a été créée automatiquement, plusieurs de ses informations sont déjà renseignées.
 
@@ -58,11 +60,11 @@ Si la banque a été créée automatiquement, plusieurs de ses informations sont
 | **Date de création**                                       | **Créée par :** ces deux champs ne sont pas modifiables. Le logiciel les renseigne lui-même.                                                                                                                                                                                                                                      |
 | **Date de modification**                                   | **Modifiée par :** ces deux champs ne sont pas modifiables. Le logiciel les renseigne lui-même lorsque la fiche a été modifiée.                                                                                                                                                                                                   |
 
-## Rubrique « Paramétrage pour l'import des relevés bancaires »
+## Section « Import des relevés »
 
 <figure><img src="../../.gitbook/assets/6-cm85-12-rubrique-parametrage-pour-l-import-des-releves-ban.png" alt="Banques, Rubrique « Rubrique « Paramétrage pour l&#x27;import des relevés bancaires » »"><figcaption><p>Rubrique « Rubrique « Paramétrage pour l'import des relevés bancaires » »</p></figcaption></figure>
 
-Cette rubrique ne contient d'abord qu'une question : **Souhaitez-vous paramétrer les informations nécessaires à la récupération des relevés bancaires ? :**
+Cette section (ancienne rubrique « Paramétrage pour l'import des relevés bancaires ») ne contient d'abord qu'une question : **Souhaitez-vous paramétrer les informations nécessaires à la récupération des relevés bancaires ? :**
 
 Si ce compte banque est utilisé par Scrap banque, vous devez impérativement répondre « Oui » à cette question. Le logiciel déplie alors les champs suivants.
 
@@ -73,11 +75,11 @@ Si ce compte banque est utilisé par Scrap banque, vous devez impérativement r�
 | <p><strong>Compte d'attente</strong><br><em>Obligatoire</em></p> | Champ obligatoire. Entrez le numéro de compte qui sera affecté à toutes les lignes de contrepartie des lignes d'écritures de banque pour lesquelles aucune règle de traduction n'a été prévue. Ainsi les écritures seront bien générées et vous devrez les reclasser dans le logiciel de comptabilité. Le bouton \[+] placé à droite du champ vous permet de créer le compte, et le pictogramme « Loupe » de le rechercher dans le plan comptable. |
 | **Référence par défaut des écritures**                           | Entrez la référence qui sera affectée à toutes les écritures ventilées dans le compte d'attente.                                                                                                                                                                                                                                                                                                                                                   |
 
-## Rubrique « Paramétrage pour la comptabilisation des remises en banque »
+## Section « Remises en banque »
 
 <figure><img src="../../.gitbook/assets/6-cm85-13-rubrique-parametrage-pour-la-comptabilisation-des-.png" alt="Banques, Rubrique « Rubrique « Paramétrage pour la comptabilisation des remises en banque » »"><figcaption><p>Rubrique « Rubrique « Paramétrage pour la comptabilisation des remises en banque » »</p></figcaption></figure>
 
-Cette rubrique ne contient d'abord qu'une question : **Souhaitez-vous enregistrer les remises en banque dans un compte et un journal spécifiques ? :** Le pictogramme d'information placé à droite rappelle l'effet des deux réponses possibles : si vous cochez « Non », les remises en banque saisies dans la saisie de caisse et les paiements SEPA seront enregistrées dans le compte et le journal de la banque ; si vous cochez « Oui », vous devez paramétrer le compte comptable et le journal dans lesquels ces opérations seront comptabilisées.
+Cette section (ancienne rubrique « Paramétrage pour la comptabilisation des remises en banque ») ne contient d'abord qu'une question : **Souhaitez-vous enregistrer les remises en banque dans un compte et un journal spécifiques ? :** Le pictogramme d'information placé à droite rappelle l'effet des deux réponses possibles : si vous cochez « Non », les remises en banque saisies dans la saisie de caisse et les paiements SEPA seront enregistrées dans le compte et le journal de la banque ; si vous cochez « Oui », vous devez paramétrer le compte comptable et le journal dans lesquels ces opérations seront comptabilisées.
 
 Les remises en banque sont donc enregistrées par défaut dans le compte banque associé au journal.
 
@@ -91,10 +93,10 @@ Quand vous récupérerez l'écriture de remise en banque par scraping, la contre
 
 Répondez « Oui » pour faire apparaître les deux champs suivants, tous deux obligatoires.
 
-| Champ                                                        | Ce qu'il faut savoir                                                                                                                                                                                                                              |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <p><strong>N° de compte</strong><br><em>Obligatoire</em></p> | Entrez le numéro du compte de transit. Le bouton \[+] placé à droite du champ vous permet de le créer, et le pictogramme « Loupe » de le rechercher dans le plan comptable.                                                                       |
-| <p><strong>Journal</strong><br><em>Obligatoire</em></p>      | Sélectionnez le journal dans lequel les remises en banque seront comptabilisées. Le sélecteur de cette rubrique propose davantage de journaux que celui de la rubrique « Informations générales », qui n'affiche que les journaux de type banque. |
+| Champ                                                        | Ce qu'il faut savoir                                                                                                                                                                                                                  |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <p><strong>N° de compte</strong><br><em>Obligatoire</em></p> | Entrez le numéro du compte de transit. Le bouton \[+] placé à droite du champ vous permet de le créer, et le pictogramme « Loupe » de le rechercher dans le plan comptable.                                                           |
+| <p><strong>Journal</strong><br><em>Obligatoire</em></p>      | Sélectionnez le journal dans lequel les remises en banque seront comptabilisées. Le sélecteur de cette section propose davantage de journaux que celui de la section « Comptabilité », qui n'affiche que les journaux de type banque. |
 
 bouton **\[Enregistrer]**
 

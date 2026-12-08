@@ -38,9 +38,9 @@ Vous supprimez les journaux que vous avez cochés dans la liste.
 
 La fenêtre « Filtres », ouverte par le pictogramme « Entonnoir », vous permet de restreindre la liste sur les colonnes affichées comme sur des paramètres du journal qui ne sont pas présentés en colonne : contrepartie, type d'écriture, saisie en folio, mode de saisie, accélérateurs de saisie, modèles d'écriture, gestion des échéances, gestion des quantités, nombre de champs QTE, gestion des devises, affichage du numéro d'écriture, affichage du type d'écriture, journal interdit, renseigner le libellé et comptes interdits. Les boutons « Filtrer », « Mémoriser les paramètres », « Charger les paramètres », « Vider les filtres » et « Fermer » y sont proposés.
 
-La fiche d'un journal comporte trois rubriques.
+La fiche d'un journal remplace la liste dans le panneau. Elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (code, libellé, contrepartie, type), « Propriétés » (échéances, quantités, affichage) et « Saisie » (accélérateurs, libellés, contrôles). La section « Saisie » n'apparaît pas pour tous les journaux.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/6-cm127-11-rubrique-informations-generales.png" alt="Journaux — fichier des journaux, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -55,11 +55,11 @@ La fiche d'un journal comporte trois rubriques.
 | **Standard**                                                       | Les écritures de type Standard sont modifiables et supprimables tant qu'elles n'ont pas été validées. Par défaut, c’est ce type d’écritures qui est proposé pour tout nouveau journal.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | **Simulation**                                                     | Les écritures de type Simulation sont modifiables et supprimables. Elles vous permettent de distinguer dans votre saisie des opérations qui n’ont pas d’incidence sur les états financiers de votre société : tests de scénarios fiscaux, situations intermédiaires en cours d’exercice, etc.                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-## Rubrique « Saisie »
+## Section « Saisie »
 
 <figure><img src="../../.gitbook/assets/6-cm127-12-rubrique-saisie.png" alt="Journaux — fichier des journaux, Rubrique « Rubrique « Saisie » »"><figcaption><p>Rubrique « Rubrique « Saisie » »</p></figcaption></figure>
 
-Cette rubrique permet de définir les options applicables lors de la saisie. Chaque option se règle par un interrupteur Oui/Non, sauf la dernière.
+Cette section permet de définir les options applicables lors de la saisie. Chaque option se règle par un interrupteur Oui/Non, sauf la dernière.
 
 | Champ                                                                                        | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -72,7 +72,7 @@ Cette rubrique permet de définir les options applicables lors de la saisie. Cha
 
 Les différentes racines doivent être séparées par des points-virgules.
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/6-cm127-13-rubrique-proprietes.png" alt="Journaux — fichier des journaux, Rubrique « Rubrique « Propriétés » »"><figcaption><p>Rubrique « Rubrique « Propriétés » »</p></figcaption></figure>
 

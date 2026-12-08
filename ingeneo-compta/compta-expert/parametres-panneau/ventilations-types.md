@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran permet de créer des clés de répartition entre sections analytiques, pour ne pas ressaisir des affectations toujours réparties de la même manière.
 
-* Pour créer une ventilation type : bouton \[Nouveau], choisissez l'axe, définissez les lignes de la rubrique « Ventilation », puis bouton \[Enregistrer].
+* Pour créer une ventilation type : bouton \[Nouveau], choisissez l'axe, définissez les lignes de la section « Répartition », puis bouton \[Enregistrer].
 * Pour reprendre des ventilations d'un fichier : bouton \[Importer].
 {% endhint %}
 
@@ -40,7 +40,7 @@ Sur chaque ligne, la case à cocher sert à sélectionner la ventilation type et
 
 bouton **\[Nouveau]**
 
-Ouvre une fiche vierge pour créer une ventilation type (rubriques décrites au paragraphe 3).
+Ouvre une fiche vierge pour créer une ventilation type (sections décrites au paragraphe 3).
 
 bouton **\[Supprimer]**
 
@@ -52,7 +52,9 @@ Ouvre la fenêtre « Import Analytique », commune aux écrans « Axes », « Se
 
 ## La fiche d'une ventilation type
 
-## Rubrique « Informations générales »
+La fiche remplace la liste dans le panneau. Elle est organisée en deux [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois : « Informations générales » (axe, code, libellé, description) et « Répartition » (sections et pourcentages).
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/6-cm6-11-rubrique-informations-generales.png" alt="Ventilations types, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -63,17 +65,17 @@ Ouvre la fenêtre « Import Analytique », commune aux écrans « Axes », « Se
 | 3. **Libellé**     | —                                                                                                        |
 | 4. **Description** | Zone de saisie sur plusieurs lignes ; son contenu est repris dans la colonne **Descriptif** de la liste. |
 
-## Rubrique « Ventilation »
+## Section « Répartition »
 
 <figure><img src="../../.gitbook/assets/6-cm6-12-rubrique-ventilation.png" alt="Ventilations types, Rubrique « Rubrique « Ventilation » »"><figcaption><p>Rubrique « Rubrique « Ventilation » »</p></figcaption></figure>
 
-C'est dans ce tableau que vous définissez les sections concernées par la ventilation, à raison d'une ligne par section. Le tableau comporte trois colonnes :
+Cette section, qui s'appelait « Ventilation » avant la refonte, rappelle que « Les pourcentages des sections doivent totaliser 100 % ». C'est dans son tableau que vous définissez les sections concernées par la ventilation, à raison d'une ligne par section. Le tableau comporte trois colonnes :
 
-* un pictogramme « Effacer » (une corbeille), à gauche de chaque ligne, qui supprime la ligne de ventilation ;
 * **Section** : liste déroulante des sections de l'axe choisi ;
-* **Pourcentage** : la part affectée à cette section.
+* **Pourcentage** : la part affectée à cette section ;
+* **Commandes** : elle porte le pictogramme qui supprime la ligne de ventilation.
 
-Une première ligne vide est proposée d'emblée dans une fiche vierge. Le bouton **\[Nouvelle ligne]** placé sous le tableau, à droite, ajoute une ligne de ventilation supplémentaire ; il ne crée pas de ventilation type, à la différence du bouton **\[Nouveau]** de la liste.
+Le bouton « + Ajouter une section » placé sous le tableau ajoute une ligne de ventilation supplémentaire ; il ne crée pas de ventilation type, à la différence du bouton **\[Nouveau]** de la liste.
 
 **Reste à affecter** : affiché au-dessus du tableau, ce pourcentage indique ce qu'il reste à répartir sur les 100 % initiaux. Il vaut 100,00 % dans une fiche vierge et 0,00 % lorsque la ventilation est complète.
 
@@ -87,9 +89,9 @@ Le bouton \[Retour] n'est plus affiché dans la fiche. La flèche « < », plac�
 
 ## Ce qui change lorsque vous rouvrez une ventilation type existante
 
-La fiche présente les mêmes rubriques et les mêmes champs, avec deux différences :
+La fiche présente les mêmes sections et les mêmes champs, avec deux différences :
 
 * le champ **Code** est grisé : le code d'une ventilation type ne se modifie plus une fois celle-ci enregistrée ;
 * les champs **Axe** et **Code** ne portent plus l'astérisque des champs obligatoires ; la liste déroulante **Axe** est elle aussi grisée, et elle est réellement désactivée : l'axe de rattachement d'une ventilation type ne se modifie plus une fois celle-ci enregistrée.
 
-Le tableau de la rubrique « Ventilation » affiche les lignes déjà enregistrées, chacune avec son pictogramme « Effacer », sa liste **Section** et son **Pourcentage**.
+Le tableau de la section « Répartition » affiche les lignes déjà enregistrées, chacune avec sa liste **Section**, son **Pourcentage** et son pictogramme de suppression.

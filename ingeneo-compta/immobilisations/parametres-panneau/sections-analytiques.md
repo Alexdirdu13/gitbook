@@ -45,9 +45,9 @@ Une fois la gestion analytique activée, l'écran s'ouvre sur la liste de vos se
 
 Il ouvre une fiche vide.
 
-## La fiche d'une section — rubrique « Informations générales »
+## La fiche d'une section — sections « Informations générales » et « Utilisation »
 
-La fiche ne comporte qu'une rubrique et six champs.
+La fiche remplace la liste dans le panneau. Elle est organisée en deux [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois, et compte six champs. La section « Informations générales » (résumé « Axe, code, libellé, description ») porte l'axe, le code, le libellé et la description. La section « Utilisation » (résumé « Ordre, section utilisable ») porte l'ordre et le champ « Section utilisable ».
 
 | Champ                                                              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

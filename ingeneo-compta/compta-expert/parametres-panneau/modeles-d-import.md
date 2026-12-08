@@ -8,7 +8,7 @@
 **En bref** — Cet écran permet de gérer les modèles d'import de données livrés par l'éditeur et de créer les vôtres, en décrivant le format du fichier reçu et les transformations à appliquer.
 
 * Pour récupérer les modèles de l'éditeur : bouton \[Charger les nouveaux modèles].
-* Pour créer votre modèle : bouton \[Nouveau], renseignez les rubriques de la fiche, puis bouton \[Enregistrer].
+* Pour créer votre modèle : bouton \[Nouveau], renseignez les sections de la fiche, puis bouton \[Enregistrer].
 * Pour copier vos modèles dans d'autres sociétés : bouton \[Exporter].
 {% endhint %}
 
@@ -52,9 +52,11 @@ bouton **\[Supprimer]**
 
 Supprime les modèles que vous avez cochés dans la liste.
 
-La fiche d'un modèle présente cinq rubriques dans cet ordre : « Informations générales », « Changement des numéros de compte », « Gestion des comptes auxiliaires et collectifs », « Changement des journaux » et « Données du modèle ». La quatrième ne vous est proposée que pour un import d'écritures. La fiche est longue : vous la parcourez avec la barre de défilement. Elle se termine par les boutons bouton **\[Enregistrer]**, qui enregistre le modèle, et bouton **\[Retour]**, qui vous ramène à la liste sans rien enregistrer.
+La fiche d'un modèle remplace la liste dans le panneau. Elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (sens, type, nom), « Format du fichier » (séparation, dates, lignes), « Montants » (décimales, débit et crédit, devises), « Numéros de compte » (remplacement de racines), « Comptes de tiers » (auxiliaires et collectifs), « Journaux » (remplacement des codes) et « Données du modèle » (colonnes et positions). Les sections « Numéros de compte » et « Journaux » n'apparaissent pas pour tous les types de modèle ; la section « Journaux » ne vous est proposée que pour un import d'écritures. Le bouton **\[Enregistrer]**, dans la barre du bas, enregistre le modèle ; la flèche « ‹ » en haut à gauche du panneau vous ramène à la liste.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales », « Format du fichier » et « Montants »
+
+Le tableau ci-dessous décrit les champs de ces trois sections. « Informations générales » porte le type de fichier, le libellé et la description. « Format du fichier » porte le type de séparation, le séparateur, le caractère d'encadrement, le format des dates et les lignes d'en-tête et de pied à ignorer. « Montants » porte le séparateur des décimales, le nombre de décimales et les champs « Débit et crédit … dans un seul champ ».
 
 <figure><img src="../../.gitbook/assets/6-cm190-11-rubrique-informations-generales.png" alt="Modèles d&#x27;import, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -83,9 +85,9 @@ Le premier champ commande tous les autres : selon la nature des données que vou
 | **Séparateur de champs**                                                             | Les champs n'ont plus de longueur imposée — il n'y a plus d'espaces inutilisés — mais ils sont tous séparés par un caractère facilement identifiable.                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | **Fichier FEC**                                                                      | Proposé pour le seul type **Ecritures**. Répondez « Oui » si le fichier respecte la norme du fichier des écritures comptables. Dans cette norme, une écriture ne peut pas contenir de lignes à des dates différentes. Si le fichier en contient — cas des comptabilités antérieures à l'établissement de la norme — chaque écriture concernée doit être éclatée en plusieurs écritures dont toutes les lignes portent la même date : pour cela, le logiciel génère des lignes de contrepartie sur un compte de transit, toujours soldé, dont le numéro vous sera demandé au moment de l'import. |
 
-En indiquant qu'il s'agit d'un fichier FEC, vous rendez en outre obligatoires certains champs supplémentaires. Dans la rubrique « Données du modèle », ils sont marqués d'un astérisque à droite de leur nom.
+En indiquant qu'il s'agit d'un fichier FEC, vous rendez en outre obligatoires certains champs supplémentaires. Dans la section « Données du modèle », ils sont marqués d'un astérisque à droite de leur nom.
 
-## Rubrique « Changement des numéros de compte »
+## Section « Numéros de compte »
 
 <figure><img src="../../.gitbook/assets/6-cm190-02-bouton-nouveau.png" alt="Modèles d&#x27;import, Bouton [Nouveau]"><figcaption><p>Bouton [Nouveau]</p></figcaption></figure>
 
@@ -93,7 +95,7 @@ En indiquant qu'il s'agit d'un fichier FEC, vous rendez en outre obligatoires ce
 
 <figure><img src="../../.gitbook/assets/6-cm190-13-rubrique-changement-des-numeros-de-compte.png" alt="Modèles d&#x27;import, Rubrique « Rubrique « Changement des numéros de compte » »"><figcaption><p>Rubrique « Rubrique « Changement des numéros de compte » »</p></figcaption></figure>
 
-Cette rubrique vous permet de changer, au passage, les numéros de comptes du fichier importé. Le tableau qu'elle contient est titré « Remplacement de racines de comptes » et comporte trois colonnes.
+Cette section, qui s'appelait « Changement des numéros de compte » avant la refonte, vous permet de changer, au passage, les numéros de comptes du fichier importé. Le tableau qu'elle contient est titré « Remplacement de racines de comptes » et comporte trois colonnes.
 
 | Champ                   | Ce qu'il faut savoir                                                                                                             |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -103,31 +105,31 @@ Cette rubrique vous permet de changer, au passage, les numéros de comptes du fi
 
 Le bouton **\[Nouveau]**, sous le tableau, ajoute une ligne de remplacement.
 
-## Rubrique « Gestion des comptes auxiliaires et collectifs »
+## Section « Comptes de tiers »
 
 <figure><img src="../../.gitbook/assets/6-cm190-14-rubrique-gestion-des-comptes-auxiliaires-et-collec.png" alt="Modèles d&#x27;import, Rubrique « Rubrique « Gestion des comptes auxiliaires et collectifs » »"><figcaption><p>Rubrique « Rubrique « Gestion des comptes auxiliaires et collectifs » »</p></figcaption></figure>
 
-Le logiciel gère les comptes auxiliaires dans un fichier distinct des comptes généraux : dans une écriture concernant un tiers, il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire. La rubrique rappelle ce principe à l'écran, puis vous pose une seule question.
+Le logiciel gère les comptes auxiliaires dans un fichier distinct des comptes généraux : dans une écriture concernant un tiers, il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire. Cette section, qui s'appelait « Gestion des comptes auxiliaires et collectifs » avant la refonte, rappelle ce principe à l'écran, puis vous pose une seule question.
 
-| Champ                                                                 | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Les écritures importées sont-elles gérées de la même manière ?** | Pour le type **Ecritures**. Répondez « Oui » si le fichier que vous recevez distingue lui aussi les deux comptes.                                                                                                                                                                                                                                                                                                                                                               |
-| **Les comptes importés sont-ils gérés de la même manière ?**          | <p>Même question, posée sous cette forme pour les types <strong>Comptes</strong> et <strong>Balance</strong>.<br>Si vous répondez <strong>« Non »</strong>, le fichier ne porte qu'un seul numéro de compte pour les tiers, et les écritures concernées doivent être retraitées. Quatre blocs de saisie apparaissent alors dans la rubrique, un par type de compte auxiliaire géré par le logiciel — fournisseurs, clients, salariés et divers — chacun sur le même modèle.</p> |
-| **Racine fournisseurs dans l'import**                                 | La racine de compte qui, dans le fichier, permet de reconnaître un compte de ce type.                                                                                                                                                                                                                                                                                                                                                                                           |
-| **à rattacher au compte collectif**                                   | Le compte général auquel ces comptes seront rattachés. Deux pictogrammes sont placés à droite de la zone : « Plus », qui vous permet de créer le compte s'il n'existe pas encore, et « Loupe », qui ouvre la recherche d'un compte existant.                                                                                                                                                                                                                                    |
-| **Intitulé**                                                          | L'intitulé du compte collectif.                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Champ                                                                 | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1. **Les écritures importées sont-elles gérées de la même manière ?** | Pour le type **Ecritures**. Répondez « Oui » si le fichier que vous recevez distingue lui aussi les deux comptes.                                                                                                                                                                                                                                                                                                                                                              |
+| **Les comptes importés sont-ils gérés de la même manière ?**          | <p>Même question, posée sous cette forme pour les types <strong>Comptes</strong> et <strong>Balance</strong>.<br>Si vous répondez <strong>« Non »</strong>, le fichier ne porte qu'un seul numéro de compte pour les tiers, et les écritures concernées doivent être retraitées. Quatre blocs de saisie apparaissent alors dans la section, un par type de compte auxiliaire géré par le logiciel — fournisseurs, clients, salariés et divers — chacun sur le même modèle.</p> |
+| **Racine fournisseurs dans l'import**                                 | La racine de compte qui, dans le fichier, permet de reconnaître un compte de ce type.                                                                                                                                                                                                                                                                                                                                                                                          |
+| **à rattacher au compte collectif**                                   | Le compte général auquel ces comptes seront rattachés. Deux pictogrammes sont placés à droite de la zone : « Plus », qui vous permet de créer le compte s'il n'existe pas encore, et « Loupe », qui ouvre la recherche d'un compte existant.                                                                                                                                                                                                                                   |
+| **Intitulé**                                                          | L'intitulé du compte collectif.                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
 Les trois autres blocs posent les mêmes questions pour les clients, les salariés et les divers.
 
-Si, pour un type de compte, plusieurs racines sont possibles dans le fichier d'import, séparez-les par un point-virgule. L'écran vous le rappelle en bas de la rubrique.
+Si, pour un type de compte, plusieurs racines sont possibles dans le fichier d'import, séparez-les par un point-virgule. L'écran vous le rappelle en bas de la section.
 
-Les écritures concernées seront alors créées avec, pour compte général, le compte collectif que vous avez indiqué, et pour compte auxiliaire, le numéro de compte qui figurait dans le fichier. Les données **N° de compte auxiliaire** et **Intitulé du compte auxiliaire** disparaissent en conséquence de la rubrique « Données du modèle » : elles n'ont plus à être repérées dans le fichier.
+Les écritures concernées seront alors créées avec, pour compte général, le compte collectif que vous avez indiqué, et pour compte auxiliaire, le numéro de compte qui figurait dans le fichier. Les données **N° de compte auxiliaire** et **Intitulé du compte auxiliaire** disparaissent en conséquence de la section « Données du modèle » : elles n'ont plus à être repérées dans le fichier.
 
-## Rubrique « Changement des journaux »
+## Section « Journaux »
 
 <figure><img src="../../.gitbook/assets/6-cm190-15-rubrique-changement-des-journaux.png" alt="Modèles d&#x27;import, Rubrique « Rubrique « Changement des journaux » »"><figcaption><p>Rubrique « Rubrique « Changement des journaux » »</p></figcaption></figure>
 
-Cette rubrique ne vous est proposée que pour un import d'**écritures**. Elle vous permet de changer, au passage, les codes journaux du fichier importé. Le tableau qu'elle contient est titré « Remplacement du code journal » et comporte deux colonnes.
+Cette section, qui s'appelait « Changement des journaux » avant la refonte, ne vous est proposée que pour un import d'**écritures**. Elle vous permet de changer, au passage, les codes journaux du fichier importé. Le tableau qu'elle contient est titré « Remplacement du code journal » et comporte deux colonnes.
 
 | Champ              | Ce qu'il faut savoir                                                                                                                                                                                                                                             |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -136,7 +138,7 @@ Cette rubrique ne vous est proposée que pour un import d'**écritures**. Elle v
 
 Le bouton **\[Nouveau]**, sous le tableau, ajoute une ligne de remplacement.
 
-## Rubrique « Données du modèle »
+## Section « Données du modèle »
 
 <figure><img src="../../.gitbook/assets/6-cm190-16-rubrique-donnees-du-modele.png" alt="Modèles d&#x27;import, Rubrique « Rubrique « Données du modèle » »"><figcaption><p>Rubrique « Rubrique « Données du modèle » »</p></figcaption></figure>
 
@@ -146,7 +148,7 @@ La liste des données dépend du type de fichier : elle est longue pour le type 
 
 | Champ                     | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                            |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Champ Teogest**         | Le nom de la donnée. Cette colonne ne se saisit pas. Un **astérisque** à droite du nom signale une donnée obligatoire, c'est-à-dire indispensable à la constitution d'une écriture valide ; les autres sont facultatives.                                                                                       |
+| **Champ Ingeneo Compta**  | Le nom de la donnée. Cette colonne ne se saisit pas. Un **astérisque** à droite du nom signale une donnée obligatoire, c'est-à-dire indispensable à la constitution d'une écriture valide ; les autres sont facultatives.                                                                                       |
 | **Numéro de colonne**     | L'ordre de la donnée dans la ligne du fichier. Le logiciel la retrouvera grâce aux séparateurs. Cette colonne ne se saisit que si le type de séparation vaut **Séparateur de champs** ; elle est grisée dans l'autre mode.                                                                                      |
 | **Pos. du 1er caractère** | **Taille du champ :** la position du premier caractère de la donnée et sa longueur, en nombre de caractères. Ces deux colonnes ne se saisissent que si le type de séparation vaut **Caractères fixes** ; elles sont grisées dans l'autre mode.                                                                  |
 | **Longueur maximale**     | La taille maximale gérée par le logiciel pour cette donnée. Cette colonne ne se saisit pas : elle vous sert de référence. Si vous indiquez une taille supérieure, vous ne pourrez pas enregistrer le modèle ; si la donnée du fichier est plus longue que la taille que vous avez indiquée, elle sera tronquée. |

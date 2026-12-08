@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran tient le fichier des clients, commun à plusieurs modules d'Ingeneo Compta : identification, adresses, informations comptables, facturation, relances et coordonnées bancaires de chaque client.
 
-* Pour créer un client : bouton \[Créer un client], en bas à droite de l'écran, puis complétez les rubriques de la fiche.
+* Pour créer un client : bouton \[Créer un client], en bas à droite de l'écran, puis complétez les sections de la fiche.
 * Pour remplir la fiche à partir du numéro de Siren : saisissez le N° de Siren, puis bouton \[Lire Siren].
 * Pour retrouver un client archivé : bouton \[Filtres spéciaux], puis activez l'interrupteur « Inclure les clients archivés ».
 {% endhint %}
@@ -18,7 +18,7 @@ Le fichier « Clients » est commun à plusieurs modules d'Ingeneo Compta. Ainsi
 
 Un client ne peut être supprimé s'il a été affecté à une pièce commerciale.
 
-C'est la fiche la plus riche du module : elle est organisée en onze rubriques qui se présentent l'une sous l'autre, sans onglet, dans l'ordre suivant : « Identification », « Adresses », « Informations comptables », « Informations générales », « Facturation », « Gestion analytique », « Relances », « Coordonnées bancaires », « Documents », « Editions » et « Chorus Pro ». Vous retrouvez ces mêmes rubriques, dans le même ordre, en création comme en modification.
+C'est la fiche la plus riche du module : elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), une liste à gauche et une seule section affichée à la fois, sans onglet. La liste est répartie en deux groupes. Le groupe « Fiche » comprend « Identification », « Activité », « Suivi commercial », « Adresses », « Coordonnées bancaires », « Documents » et « Historique ». Le groupe « Comptabilité et facturation » comprend « Informations comptables », « Règlement », « Facturation », « Relances » et « Modèles d'impression ». Les sections « Gestion analytique » et « Chorus Pro » n'apparaissent que selon le paramétrage. Les sections sont les mêmes en création comme en modification.
 
 ## La liste des clients et ses filtres
 
@@ -26,35 +26,50 @@ La liste présente sept colonnes : **Code**, **Raison sociale**, **Siren**, **No
 
 Au-dessus de la liste, la barre « Rechercher un client… » permet de retrouver un client ; le bouton \[Filtres spéciaux] ouvre un menu qui porte l'interrupteur « Inclure les clients archivés », désactivé lorsque l'écran s'ouvre : les clients que vous avez archivés ne figurent donc PAS dans la liste que vous voyez en arrivant, et vous devez l'activer pour les faire réapparaître. Le bouton \[Filtres] ouvre le volet de filtres. Il n'y a plus de bouton \[Afficher] : la liste se recharge dès que vous modifiez un critère, et le lien « Tout effacer » apparaît à côté de \[Filtres] lorsqu'un critère est posé. L'écran porte la mention « Propre au dossier annuel » et un bandeau d'information qui rappelle l'objet du fichier.
 
-Un clic sur une ligne la sélectionne. Au survol, la ligne porte en fin de ligne un pictogramme « Autres actions » (trois points), qui ouvre un menu de deux entrées : « Modifier » ouvre la fiche du client en modification et « Supprimer » le supprime. Sous la liste, les liens « Sélectionner la page » et « Tout sélectionner » permettent d'étendre la sélection ; le bouton \[Vue], à droite au-dessus de la liste, ouvre le menu des vues et des colonnes affichées, qui permet d'afficher d'autres informations que les sept colonnes proposées par défaut ; le bouton \[Exporter] ouvre le menu d'aperçu, d'impression et d'export de la liste.
+Un clic sur une ligne la sélectionne. Au survol, la ligne porte en fin de ligne un pictogramme « Autres actions » (trois points), qui ouvre un menu de trois entrées : « Modifier » ouvre la fiche du client en modification, « Dupliquer » prépare un nouveau client à partir de celui-ci et « Supprimer » le supprime. Sous la liste, les liens « Sélectionner la page » et « Tout sélectionner » permettent d'étendre la sélection ; le bouton \[Vue], à droite au-dessus de la liste, ouvre le menu des vues et des colonnes affichées, qui permet d'afficher d'autres informations que les sept colonnes proposées par défaut ; le bouton \[Exporter] ouvre le menu d'aperçu, d'impression et d'export de la liste.
 
-## Rubrique « Identification »
+## Section « Identification »
 
 <figure><img src="../../.gitbook/assets/18-cm60-11-identification.png" alt="Clients, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/18-cm60-21-identification.png" alt="Clients, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
 
-| Champ                               | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                               |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Code client**                  | Il doit être unique. Les caractères autorisés sont les lettres majuscules et les chiffres. Vous ne le saisissez qu'à la création : lorsque vous ouvrez un client existant, ce champ n'est plus modifiable.                                                                                                                                         |
-| 2. **Raison sociale**               | —                                                                                                                                                                                                                                                                                                                                                  |
-| 3. **N° de TVA intracommunautaire** | —                                                                                                                                                                                                                                                                                                                                                  |
-| 4. **N° de Siren**                  | —                                                                                                                                                                                                                                                                                                                                                  |
-| 5. **Forme juridique**              | Facultative.                                                                                                                                                                                                                                                                                                                                       |
-| 6. **Capital**                      | —                                                                                                                                                                                                                                                                                                                                                  |
-| 7. **Code NAF**                     | Ce champ est double : le code proprement dit, que vous ne saisissez pas directement, et son libellé, avec une loupe qui vous permet de choisir le code dans la nomenclature.                                                                                                                                                                       |
-| 8. **Secteur d'activité**           | Liste déroulante des secteurs paramétrés pour la société, gérés dans le panneau Paramètres, rubrique « Données », groupe « Tiers et commercial », onglet « Secteurs d'activité ».                                                                                                                                                                  |
-| 9. **Famille**                      | Facultative. Liste déroulante des familles paramétrées pour la société, gérées dans le panneau Paramètres, rubrique « Données », groupe « Tiers et commercial », onglet « Familles de clients ».                                                                                                                                                   |
-| 10. **Groupe**                      | —                                                                                                                                                                                                                                                                                                                                                  |
-| 11. **Nombre de salariés**          | —                                                                                                                                                                                                                                                                                                                                                  |
-| 12. **Origine**                     | Facultative, choisie à l'aide d'une loupe.                                                                                                                                                                                                                                                                                                         |
-| 13. **Date de création**            | Renseignée automatiquement, non modifiable. C'est la date de création de la fiche client ; en création, elle est préremplie au jour courant.                                                                                                                                                                                                       |
-| 14. **Créé par**                    | Renseigné automatiquement, non modifiable. C'est le nom de l'utilisateur ayant créé la fiche client ; en création, il est prérempli avec votre nom.                                                                                                                                                                                                |
-| 15. **Descriptif**                  | Zone de texte.                                                                                                                                                                                                                                                                                                                                     |
-| 16. **Vendeur**                     | Liste déroulante des vendeurs paramétrés pour la société. S'il est renseigné, il sera proposé par défaut dans les pièces commerciales où il restera modifiable.                                                                                                                                                                                    |
-| **Bouton \[Lire Siren]**            | Placé à droite du numéro de Siren, il permet, grâce à une API, de remplir plusieurs champs de la fiche : le numéro de TVA intracommunautaire, la forme juridique, le capital, le code NAF, le nombre de salariés, l'activité (renseignée dans le champ **Descriptif**), l'adresse avec le libellé « Adresse principale » suivi du numéro de Siren. |
+| Champ                               | Ce qu'il faut savoir                                                                                                                                                                                       |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code client**                  | Il doit être unique. Les caractères autorisés sont les lettres majuscules et les chiffres. Vous ne le saisissez qu'à la création : lorsque vous ouvrez un client existant, ce champ n'est plus modifiable. |
+| 2. **Raison sociale**               | —                                                                                                                                                                                                          |
+| 3. **N° de TVA intracommunautaire** | —                                                                                                                                                                                                          |
+| 4. **N° de Siren**                  | —                                                                                                                                                                                                          |
+| 5. **Forme juridique**              | Facultative.                                                                                                                                                                                               |
+| 6. **Capital**                      | —                                                                                                                                                                                                          |
 
-## Rubrique « Adresses »
+## Bouton \[Lire Siren]
+
+Placé à droite du numéro de Siren, dans la section « Identification », il permet, grâce à une API, de remplir plusieurs champs de la fiche : le numéro de TVA intracommunautaire, la forme juridique, le capital, le code NAF, le nombre de salariés, l'activité (renseignée dans le champ **Descriptif**), l'adresse avec le libellé « Adresse principale » suivi du numéro de Siren.
+
+## Section « Activité »
+
+Cette section, dont le résumé est « NAF, secteur, famille, effectif », regroupe les informations sur l'activité du client.
+
+| Champ                     | Ce qu'il faut savoir                                                                                                                                                                             |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1. **Code NAF**           | Ce champ est double : le code proprement dit, que vous ne saisissez pas directement, et son libellé, avec une loupe qui vous permet de choisir le code dans la nomenclature.                     |
+| 2. **Secteur d'activité** | Liste déroulante des secteurs paramétrés pour la société, gérés dans le panneau Paramètres, rubrique « Données », groupe « Tiers et commercial », onglet « Secteurs d'activité ».                |
+| 3. **Famille**            | Facultative. Liste déroulante des familles paramétrées pour la société, gérées dans le panneau Paramètres, rubrique « Données », groupe « Tiers et commercial », onglet « Familles de clients ». |
+| 4. **Groupe**             | —                                                                                                                                                                                                |
+| 5. **Nombre de salariés** | —                                                                                                                                                                                                |
+
+## Section « Suivi commercial »
+
+Cette section a pour résumé « Origine, vendeur, descriptif ».
+
+| Champ             | Ce qu'il faut savoir                                                                                                                                            |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Origine**    | Facultative, choisie à l'aide d'une loupe.                                                                                                                      |
+| 2. **Descriptif** | Zone de texte.                                                                                                                                                  |
+| 3. **Vendeur**    | Liste déroulante des vendeurs paramétrés pour la société. S'il est renseigné, il sera proposé par défaut dans les pièces commerciales où il restera modifiable. |
+
+## Section « Adresses »
 
 <figure><img src="../../.gitbook/assets/18-cm60-12-adresses.png" alt="Clients, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
@@ -70,7 +85,7 @@ Lorsque vous indiquez qu'une adresse est l'adresse par défaut, c'est elle qui s
 
 Les adresses sont communes aux fichiers clients et comptes auxiliaires.
 
-Le bouton **\[Nouvelle adresse]** de la rubrique (son libellé est précédé d'un « + ») déplie sous la liste le formulaire d'une adresse vierge. Il ne s'agit pas d'une fenêtre : la saisie se fait dans la fiche elle-même.
+Le bouton **\[Nouvelle adresse]** de la section (son libellé est précédé d'un « + ») déplie sous la liste le formulaire d'une adresse vierge. Il ne s'agit pas d'une fenêtre : la saisie se fait dans la fiche elle-même.
 
 Le formulaire d'une adresse comporte les champs suivants :
 
@@ -79,7 +94,7 @@ Le formulaire d'une adresse comporte les champs suivants :
 | **Intitulé de l'adresse**                                    | C'est lui qui permet de distinguer les adresses entre elles.                                                                                                                                                                                                                                                                                                                                         |
 | **Type d'adresse**                                           | <p>Les adresses peuvent être de trois types :<br>• <strong>Facturation</strong> : elles seront proposées dans toutes les pièces commerciales sauf les bons de livraison,<br>• <strong>Livraison</strong> : elles seront proposées uniquement dans les bons de livraison,<br>• <strong>Facturation et livraison</strong> : elles seront proposées dans toutes les pièces commerciales.</p>            |
 | **Commentaire**                                              | Zone de texte.                                                                                                                                                                                                                                                                                                                                                                                       |
-| **N° de Siret**                                              | Il se saisit au niveau de l'adresse, et non dans la rubrique « Identification ».                                                                                                                                                                                                                                                                                                                     |
+| **N° de Siret**                                              | Il se saisit au niveau de l'adresse, et non dans la section « Identification ».                                                                                                                                                                                                                                                                                                                      |
 | **Civilité, Prénom, Nom, Fonction**                          | S. Ils identifient le contact rattaché à cette adresse ; c'est le nom du contact qui s'affiche dans la colonne **Contact** de la liste.                                                                                                                                                                                                                                                              |
 | **E-mail pro., E-mail perso., Téléphone, Télécopie, Mobile** | S. Coordonnées du contact.                                                                                                                                                                                                                                                                                                                                                                           |
 | **Adresse**                                                  | Facultative, sur trois lignes de saisie.                                                                                                                                                                                                                                                                                                                                                             |
@@ -90,7 +105,39 @@ Le formulaire d'une adresse comporte les champs suivants :
 
 Trois boutons ferment ce formulaire : le bouton **\[Rafraîchir la carte]**, qui remet à jour le plan affiché à partir de l'adresse saisie, le bouton **\[Enregistrer]**, qui ajoute l'adresse à la liste, et le bouton **\[Annuler]**, qui referme le formulaire sans rien conserver.
 
-## Rubrique « Informations comptables »
+## Section « Coordonnées bancaires »
+
+<figure><img src="../../.gitbook/assets/18-cm60-16-coordonnees-bancaires.png" alt="Clients, Rubrique « Coordonnées bancaires »"><figcaption><p>Rubrique « Coordonnées bancaires »</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/18-cm60-28-coordonnees-bancaires.png" alt="Clients, Rubrique « Coordonnées bancaires »"><figcaption><p>Rubrique « Coordonnées bancaires »</p></figcaption></figure>
+
+Un client peut disposer de plusieurs banques. La liste présente trois colonnes : **Intitulé**, **IBAN** et **Défaut**. Tant qu'aucune banque n'a été saisie, la mention « Liste vide » s'affiche à la place des lignes. Le bouton **\[Nouvelle coordonnée bancaire]** de la section (son libellé est précédé d'un « + ») déplie le formulaire de saisie sous la liste.
+
+Pour chaque banque, seul l'intitulé permettant la différenciation est obligatoire. Vous saisissez ensuite la domiciliation, le RIB en quatre parties (code banque, code guichet, numéro de compte et clé), l'IBAN et le BIC.
+
+La **Référence unique de mandat** est un numéro que vous devez attribuer à chaque client et qui doit figurer sur le mandat remis au client pour pouvoir effectuer des prélèvements SEPA.
+
+La **Date de signature du mandat** est celle figurant sur le mandat SEPA ; un calendrier vous aide à la saisir.
+
+Un modèle de mandat SEPA est disponible dans les modèles d'impression, dans la catégorie « Courriers clients ».
+
+Le champ **Banque par défaut**, positionné sur Non, vous permet de désigner la banque à retenir en priorité. Le formulaire se referme par le bouton **\[Enregistrer]** ou par le bouton **\[Annuler]**.
+
+## Section « Documents »
+
+<figure><img src="../../.gitbook/assets/18-cm60-17-documents.png" alt="Clients, Rubrique « Documents »"><figcaption><p>Rubrique « Documents »</p></figcaption></figure>
+
+Vous pouvez rattacher à la fiche du client autant de documents que nécessaire, par exemple un contrat ou un mandat signé. La liste présente quatre colonnes : **Description**, **Nom du fichier**, **Date** et **Créé par**. Tant qu'aucun document n'a été rattaché, la mention « Aucun document lié » s'affiche à la place des lignes.
+
+Un bouton unique, le bouton **\[Lier un document]**, permet d'ajouter un document, quel que soit l'endroit où il se trouve.
+
+## Section « Historique »
+
+Cette section, dont le résumé est « Création, archivage », présente en lecture seule la **Date de création** de la fiche client (en création, elle est préremplie au jour courant) et le nom de l'utilisateur qui l'a créée (**Créé par**, prérempli avec votre nom en création). Ces deux informations sont renseignées automatiquement et ne sont pas modifiables.
+
+## Section « Informations comptables »
+
+Cette section, dont le résumé est « Comptes auxiliaire et collectif », ouvre le second groupe de la liste, « Comptabilité et facturation ».
 
 | Champ                       | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -99,18 +146,18 @@ Trois boutons ferment ce formulaire : le bouton **\[Rafraîchir la carte]**, qui
 
 Le logiciel vous propose comme numéro de compte celui que vous avez indiqué dans le panneau Paramètres, rubrique « Gestion commerciale », onglet « Pièces commerciales ». Ce numéro par défaut reste modifiable.
 
-## Rubrique « Informations générales »
+## Section « Règlement »
 
 <figure><img src="../../.gitbook/assets/18-cm60-13-informations-generales.png" alt="Clients, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-Cette rubrique ne comporte que deux listes déroulantes.
+Cette section, dont le résumé est « Délai, mode de règlement », ne comporte que deux listes déroulantes.
 
 | Champ                     | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                            |
 | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1. **Délai de règlement** | Au niveau de la fiche client, le délai de règlement est obligatoire dans toutes les pièces commerciales et permet de calculer l'échéance à partir de la date d'une pièce. S'il est renseigné ici, il sera affecté par défaut lors de la création de toute pièce commerciale pour ce client mais restera modifiable.                             |
 | 2. **Mode de règlement**  | S'il est renseigné, il sera affecté par défaut lors de la création de toute pièce commerciale pour ce client mais restera modifiable. Outre les modes de paiement usuels, cette liste comprend les modes techniques utilisés par le logiciel pour les écarts de règlement et pour les règlements et remboursements importés de la comptabilité. |
 
-## Rubrique « Facturation »
+## Section « Facturation »
 
 <figure><img src="../../.gitbook/assets/18-cm60-14-facturation.png" alt="Clients, Rubrique « Facturation »"><figcaption><p>Rubrique « Facturation »</p></figcaption></figure>
 
@@ -123,7 +170,9 @@ Cette rubrique ne comporte que deux listes déroulantes.
 
 Sous le taux, un couple de boutons vous permet de choisir où la remise s'applique : **Ligne** pour l'appliquer sur toutes les lignes d'article de la pièce, **Pièce** pour l'appliquer une seule fois, en pied de pièce. Le choix porte sur **Pièce** par défaut, et ces deux boutons ne sont actifs, comme le taux, que si la remise systématique est à Oui.
 
-## Rubrique « Gestion analytique »
+## Section « Gestion analytique »
+
+Cette section n'apparaît que selon le paramétrage : elle n'était pas proposée sur la fiche relevée.
 
 **Gérer les comptes de contrepartie analytiquement** : positionné sur Non par défaut. Si vous le passez à Oui, la répartition que vous saisissez juste en dessous est appliquée automatiquement, à la validation des factures, aux comptes de produit gérés analytiquement. Cela n'active pas l'analytique sur le compte auxiliaire du client.
 
@@ -131,7 +180,7 @@ Le tableau de répartition qui apparaît alors comporte une ligne par axe analyt
 
 Cette répartition vous évite d'avoir à valider vos factures une par une pour indiquer une ventilation analytique déjà connue.
 
-## Rubrique « Relances »
+## Section « Relances »
 
 <figure><img src="../../.gitbook/assets/18-cm60-15-relances.png" alt="Clients, Rubrique « Relances »"><figcaption><p>Rubrique « Relances »</p></figcaption></figure>
 
@@ -141,59 +190,33 @@ Cette répartition vous évite d'avoir à valider vos factures une par une pour 
 | 2. **Autoriser les relances automatiques** | Positionné sur Non par défaut. Les relances automatiques sont envoyées toutes les nuits en fonction des scénarios de relance paramétrés. Si vous activez cette option, un champ **Scénario** apparaît et vous devrez obligatoirement indiquer le scénario de relance que vous souhaitez appliquer. Le fait de choisir un scénario automatique n'empêche pas l'activation des relances manuelles.                                                                                                                                                                                                                                                                                                                             |
 | **Date de la dernière relance**            | Non modifiable. Elle est renseignée automatiquement à chaque envoi de relance.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 
-## Rubrique « Coordonnées bancaires »
-
-<figure><img src="../../.gitbook/assets/18-cm60-16-coordonnees-bancaires.png" alt="Clients, Rubrique « Coordonnées bancaires »"><figcaption><p>Rubrique « Coordonnées bancaires »</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/18-cm60-28-coordonnees-bancaires.png" alt="Clients, Rubrique « Coordonnées bancaires »"><figcaption><p>Rubrique « Coordonnées bancaires »</p></figcaption></figure>
-
-Un client peut disposer de plusieurs banques. La liste présente trois colonnes : **Intitulé**, **IBAN** et **Défaut**. Tant qu'aucune banque n'a été saisie, la mention « Liste vide » s'affiche à la place des lignes. Le bouton **\[Nouvelle coordonnée bancaire]** de la rubrique (son libellé est précédé d'un « + ») déplie le formulaire de saisie sous la liste.
-
-Pour chaque banque, seul l'intitulé permettant la différenciation est obligatoire. Vous saisissez ensuite la domiciliation, le RIB en quatre parties (code banque, code guichet, numéro de compte et clé), l'IBAN et le BIC.
-
-La **Référence unique de mandat** est un numéro que vous devez attribuer à chaque client et qui doit figurer sur le mandat remis au client pour pouvoir effectuer des prélèvements SEPA.
-
-La **Date de signature du mandat** est celle figurant sur le mandat SEPA ; un calendrier vous aide à la saisir.
-
-Un modèle de mandat SEPA est disponible dans les modèles d'impression, dans la catégorie « Courriers clients ».
-
-Le champ **Banque par défaut**, positionné sur Non, vous permet de désigner la banque à retenir en priorité. Le formulaire se referme par le bouton **\[Enregistrer]** ou par le bouton **\[Annuler]**.
-
-## Rubrique « Documents »
-
-<figure><img src="../../.gitbook/assets/18-cm60-17-documents.png" alt="Clients, Rubrique « Documents »"><figcaption><p>Rubrique « Documents »</p></figcaption></figure>
-
-Vous pouvez rattacher à la fiche du client autant de documents que nécessaire, par exemple un contrat ou un mandat signé. La liste présente quatre colonnes : **Description**, **Nom du fichier**, **Date** et **Créé par**. Tant qu'aucun document n'a été rattaché, la mention « Aucun document lié » s'affiche à la place des lignes.
-
-Un bouton unique, le bouton **\[Lier un document]**, permet d'ajouter un document, quel que soit l'endroit où il se trouve.
-
-## Rubrique « Editions »
+## Section « Modèles d'impression »
 
 <figure><img src="../../.gitbook/assets/18-cm60-18-editions.png" alt="Clients, Rubrique « Editions »"><figcaption><p>Rubrique « Editions »</p></figcaption></figure>
 
-Sous l'intitulé « Modèles d'impression par défaut : », cinq listes déroulantes vous permettent de choisir, pour chaque type de pièce commerciale, le modèle qui sera affecté par défaut pour ce client : **Devis**, **Factures**, **Avoirs**, **Bons de commande** et **Bons de livraison**. Ce modèle restera modifiable dans chaque pièce commerciale créée pour le client.
+Cette section a pour résumé « Modèles par défaut des pièces ». Cinq listes déroulantes vous permettent de choisir, pour chaque type de pièce commerciale, le modèle qui sera affecté par défaut pour ce client : **Devis**, **Factures**, **Avoirs**, **Bons de commande** et **Bons de livraison**. Ce modèle restera modifiable dans chaque pièce commerciale créée pour le client.
 
 Chaque liste ne propose que les modèles paramétrés pour le type de pièce correspondant.
 
-## Rubrique « Chorus Pro »
+## Section « Chorus Pro »
 
-Cette rubrique ne comporte qu'une seule question : **Indiquez si les factures et avoirs de ce client peuvent être adressés via le portail Chorus Pro ?**, positionnée sur Non par défaut.
+Cette section ne comporte qu'une seule question : **Indiquez si les factures et avoirs de ce client peuvent être adressés via le portail Chorus Pro ?**, positionnée sur Non par défaut.
 
 Répondez Oui si ce client est un organisme public qui reçoit ses factures par le portail Chorus Pro. Aucun autre champ n'apparaît lorsque vous répondez Oui, mais c'est cette réponse qui commande l'affichage des boutons de suivi Chorus Pro dans les pièces commerciales du client.
 
-Cette rubrique n'est présente que si l'envoi vers Chorus Pro a été activé dans le panneau Paramètres, rubrique « Gestion commerciale », onglet « Chorus » : si vous ne la voyez pas en bas de la fiche, c'est que ce paramétrage n'a pas été fait.
+Cette section n'est présente que si l'envoi vers Chorus Pro a été activé dans le panneau Paramètres, rubrique « Gestion commerciale », onglet « Chorus » : si vous ne la voyez pas en bas de la fiche, c'est que ce paramétrage n'a pas été fait.
 
 ## Bouton \[Créer un client]
 
 <figure><img src="../../.gitbook/assets/18-cm60-23-bouton-creer-un-client.png" alt="Clients, Bouton [Créer un client]"><figcaption><p>Bouton [Créer un client]</p></figcaption></figure>
 
-Placé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un nouveau client. Les onze rubriques sont les mêmes qu'en modification ; seuls le code client et le numéro de compte auxiliaire, non modifiables sur une fiche existante, y sont saisissables. Le menu « Autres actions » de la fiche est également moins fourni qu'en modification : il ne propose que « Courriers » et « Tarifs dédiés », et ni l'édition du relevé de comptes ni l'archivage tant que le client n'existe pas.
+Placé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un nouveau client. Les sections sont les mêmes qu'en modification ; seuls le code client et le numéro de compte auxiliaire, non modifiables sur une fiche existante, y sont saisissables. Le menu « Autres actions » de la fiche est également moins fourni qu'en modification : il ne propose que « Courriers » et « Tarifs dédiés », et ni l'édition du relevé de comptes ni l'archivage tant que le client n'existe pas.
 
 ## Bouton \[Enregistrer]
 
 <figure><img src="../../.gitbook/assets/18-cm60-20-bouton-enregistrer-enregistrer.png" alt="Clients, Bouton [Enregistrer]"><figcaption><p>Bouton [Enregistrer]</p></figcaption></figure>
 
-Il valide la création ou la modification de la fiche client.
+Il valide la création ou la modification de la fiche client. La barre commune du bas de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé.
 
 ## Entrée « Courriers »
 
@@ -229,4 +252,4 @@ La fenêtre « Champs dynamiques » présente la liste de ceux déjà définis, 
 
 ## Bouton \[Supprimer]
 
-Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 client sélectionné », « Tout désélectionner ») remplace la barre du bas et porte le bouton \[Supprimer], qui supprime tous les clients sélectionnés. Rappel : un client affecté à une pièce commerciale ne peut pas être supprimé ; s'il ne doit plus être utilisé, archivez-le.
+Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 client sélectionné », avec une croix « × » qui annule la sélection, comme la touche Échap) apparaît au-dessus du pied de l'écran, dont les boutons restent affichés, et porte le bouton \[Supprimer], qui supprime tous les clients sélectionnés. Rappel : un client affecté à une pièce commerciale ne peut pas être supprimé ; s'il ne doit plus être utilisé, archivez-le.

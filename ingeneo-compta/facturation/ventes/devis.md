@@ -40,7 +40,7 @@ Un clic sur une ligne la sélectionne. Chaque ligne porte six commandes, au surv
 
 Trois commandes de la liste des factures sont absentes — « Valider », « Régler » et « Editer un relevé de comptes » : un devis ne se valide pas, ne se règle pas et n'entre pas dans un relevé de comptes.
 
-Dans la barre du bas, bouton **\[Créer un devis]** ouvre une fiche vierge, à côté de bouton **\[Impressions groupées]** et de bouton **\[Champs dynamiques]**. Dès qu'un devis est sélectionné, un bandeau de sélection prend la place de cette barre : il porte « Tout désélectionner », bouton **\[Envoyer tout par mail]**, bouton **\[Archiver]**, bouton **\[Impressions groupées]**, bouton **\[Transferts en factures]** et bouton **\[Supprimer]**.
+Dans la barre du bas, bouton **\[Créer un devis]** ouvre une fiche vierge, à côté de bouton **\[Impressions groupées]** et de bouton **\[Champs dynamiques]**. Dès qu'un devis est sélectionné, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer cette barre : elle porte bouton **\[Envoyer tout par mail]**, bouton **\[Archiver]**, bouton **\[Impressions groupées]**, bouton **\[Transferts en factures]** et bouton **\[Supprimer]**, puis une croix « × » qui annule la sélection (la touche Échap aussi).
 
 Les deux boutons propres au devis s'adressent aux devis sélectionnés : bouton **\[Archiver]** les archive, bouton **\[Transferts en factures]** les transforme en factures. Il n'y a en revanche ni validation, ni dévalidation groupée.
 

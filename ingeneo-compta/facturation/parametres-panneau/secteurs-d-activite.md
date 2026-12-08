@@ -10,7 +10,7 @@
 * Pour créer un secteur : bouton \[Créer un secteur d'activité], saisissez son libellé, puis bouton \[Enregistrer].
 {% endhint %}
 
-Les secteurs d'activité vous permettent de classer vos clients selon leur métier. Une fois créé, un secteur d'activité est proposé dans la liste déroulante **Secteur d'activité** de la rubrique « Identification » de chaque fiche client.
+Les secteurs d'activité vous permettent de classer vos clients selon leur métier. Une fois créé, un secteur d'activité est proposé dans la liste déroulante **Secteur d'activité** de la section « Activité » de chaque fiche client.
 
 <figure><img src="../../.gitbook/assets/25-cm334.jpg" alt="Écran Secteurs d&#x27;activité"><figcaption><p>Écran « Secteurs d'activité » de la nouvelle interface</p></figcaption></figure>
 
@@ -28,7 +28,7 @@ Au-dessus de la liste, la barre « Rechercher un secteur d'activité… » perme
 
 Lorsqu'aucun secteur d'activité n'a encore été créé, le logiciel affiche le message « Aucun élément à afficher. ».
 
-Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne : il ouvre un menu à deux entrées, « Modifier », qui ouvre la fiche, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les lignes de la page ou toutes les lignes. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place de la barre du bas : il indique « 1 secteur d'activité sélectionnée » et propose « Tout désélectionner » et le bouton \[Supprimer].
+Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne : il ouvre un menu à deux entrées, « Modifier », qui ouvre la fiche, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les lignes de la page ou toutes les lignes. Dès qu'une ligne est sélectionnée, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer la barre du bas : elle indique « 1 secteur d'activité sélectionnée », porte le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 ## Bouton \[Créer un secteur d'activité]
 
@@ -36,11 +36,11 @@ Situé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un no
 
 ## Bouton \[Supprimer]
 
-Il s'affiche dans le bandeau de sélection, en bas de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime toutes les lignes sélectionnées. Une ligne peut aussi être supprimée seule par l'entrée « Supprimer » du menu « Autres actions » de la ligne.
+Il s'affiche dans la barre de sélection, au-dessus du pied de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime toutes les lignes sélectionnées. Une ligne peut aussi être supprimée seule par l'entrée « Supprimer » du menu « Autres actions » de la ligne.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
-La fiche d'un secteur d'activité ne comporte que cette seule rubrique, avec deux champs :
+La fiche d'un secteur d'activité ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), avec deux champs :
 
 | Champ           | Ce qu'il faut savoir                                                                     |
 | --------------- | ---------------------------------------------------------------------------------------- |

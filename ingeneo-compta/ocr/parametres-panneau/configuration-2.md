@@ -7,16 +7,16 @@
 {% hint style="success" %}
 **En bref** — L'écran « Configuration » rassemble les paramètres du module pour la société gérée : natures de pièces, accusés de réception, renommage, libellés, archivage, scraping et comptabilisation automatique.
 
-* Pour limiter les propositions du logiciel : rubrique « Nature des documents traités », retenez les seules pièces que vous océrisez, puis bouton \[Enregistrer].
-* Pour comptabiliser sans intervention les pièces complètes : rubrique « Validation automatique », activez l'interrupteur, puis bouton \[Enregistrer].
+* Pour limiter les propositions du logiciel : section « Documents traités », retenez les seules pièces que vous océrisez, puis bouton \[Enregistrer].
+* Pour comptabiliser sans intervention les pièces complètes : section « Validation et approbation », activez l'interrupteur, puis bouton \[Enregistrer].
 * Pour supprimer automatiquement les pages blanches : indiquez un « Nombre de caractères minimum pour traiter une page », puis bouton \[Enregistrer].
 {% endhint %}
 
-Cet écran, appelé « Configuration », s'ouvre depuis le panneau Paramètres (rubrique « OCR », premier onglet). Il rassemble les paramètres du module pour la société gérée. L'écran est découpé en dix rubriques, et le bouton **\[Enregistrer]** situé en bas de l'écran les enregistre toutes en une seule fois. Plusieurs paramètres sont accompagnés d'un pictogramme « Information » : le survol de ce pictogramme rappelle l'effet du paramètre.
+Cet écran, appelé « Configuration », s'ouvre depuis le panneau Paramètres (rubrique « OCR », premier onglet). Il rassemble les paramètres du module pour la société gérée. L'écran est organisé en huit [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Documents traités », « Accusés de réception », « Pages blanches », « Renommage des documents », « Libellé des écritures », « Archivage », « Pièces fournisseurs » et « Validation et approbation ». Une seule section est affichée à la fois, et le bouton **\[Enregistrer]** situé en bas de l'écran les enregistre toutes en une seule fois. Plusieurs paramètres sont accompagnés d'un pictogramme « Information » : le survol de ce pictogramme rappelle l'effet du paramètre.
 
 <figure><img src="../../.gitbook/assets/33-cm383.jpg" alt="Écran Configuration"><figcaption><p>Écran « Configuration » de la nouvelle interface</p></figcaption></figure>
 
-## Nature des documents traités
+## Documents traités
 
 <figure><img src="../../.gitbook/assets/33-cm383-11-nature-des-documents-traites.png" alt="Configuration, Rubrique « Nature des documents traités »"><figcaption><p>Rubrique « Nature des documents traités »</p></figcaption></figure>
 
@@ -44,7 +44,7 @@ Selon votre réponse, le logiciel vous pose ensuite une question différente.
 
 Les deux zones ne sont donc **jamais affichées en même temps** : la première exclut des destinataires d'un envoi général, la seconde autorise des destinataires malgré l'absence d'envoi général.
 
-## Détection de pages blanches
+## Pages blanches
 
 <figure><img src="../../.gitbook/assets/33-cm383-13-detection-de-pages-blanches.png" alt="Configuration, Rubrique « Détection de pages blanches »"><figcaption><p>Rubrique « Détection de pages blanches »</p></figcaption></figure>
 
@@ -56,7 +56,7 @@ Indiquez **0** si vous ne souhaitez aucune suppression automatique.
 
 Si un document se retrouve sans aucune page, il est détruit.
 
-## Renommage automatique des documents
+## Renommage des documents
 
 <figure><img src="../../.gitbook/assets/33-cm383-14-renommage-automatique-des-documents.png" alt="Configuration, Rubrique « Renommage automatique des documents »"><figcaption><p>Rubrique « Renommage automatique des documents »</p></figcaption></figure>
 
@@ -89,7 +89,7 @@ Si vous ne l'activez pas, le libellé des écritures reste celui que vous avez s
 
 Le caractère de séparation et l'aperçu fonctionnent comme pour le renommage des documents.
 
-## Archivage des pièces
+## Archivage
 
 <figure><img src="../../.gitbook/assets/33-cm383-16-archivage-des-pieces.png" alt="Configuration, Rubrique « Archivage des pièces »"><figcaption><p>Rubrique « Archivage des pièces »</p></figcaption></figure>
 
@@ -97,7 +97,7 @@ Le caractère de séparation et l'aperçu fonctionnent comme pour le renommage d
 
 \*\*Souhaitez-vous une arborescence avec années puis les types de pièces ? \*\*\* vous indiquez ainsi le type d'arborescence à créer : soit un répertoire par année civile avec un sous-répertoire par type de pièce, soit un répertoire par type de pièce avec des sous-répertoires par année civile.
 
-## Scraping des pièces fournisseurs
+## Pièces fournisseurs
 
 <figure><img src="../../.gitbook/assets/33-cm383-17-scraping-des-pieces-fournisseurs.png" alt="Configuration, Rubrique « Scraping des pièces fournisseurs »"><figcaption><p>Rubrique « Scraping des pièces fournisseurs »</p></figcaption></figure>
 
@@ -106,13 +106,11 @@ Le caractère de séparation et l'aperçu fonctionnent comme pour le renommage d
 | <p>1. <strong>Méthode d'import des nouveaux documents</strong><br><em>Obligatoire</em></p>     | <p>Si vous avez paramétré des comptes fournisseurs dont vous souhaitez récupérer les factures — voir l'entrée « Connexion fournisseur » du menu « ⋮ » (trois points) de la barre du bas de la liste « Saisies » —, ce paramètre définit la manière dont ces pièces sont récupérées.<br>Si vous choisissez « Automatiquement », les nouveaux documents seront ajoutés quotidiennement sans opération de votre part. Si vous choisissez « Manuellement », vous devrez déclencher l'import vous-même à l'aide de l'entrée « Importer » du même menu « ⋮ ».</p> |
 | <p>2. <strong>Date de début de récupération des documents</strong><br><em>Obligatoire</em></p> | Les entreprises laissent leurs factures à disposition pour des durées variables. Pour ne pas récupérer un historique trop ancien, indiquez la date à partir de laquelle vous souhaitez récupérer vos factures.                                                                                                                                                                                                                                                                                                                                              |
 
-## Ecriture en validation
+## Validation et approbation
 
 <figure><img src="../../.gitbook/assets/33-cm383-18-ecriture-en-validation.png" alt="Configuration, Rubrique « Ecriture en validation »"><figcaption><p>Rubrique « Ecriture en validation »</p></figcaption></figure>
 
 \*\*Souhaitez-vous visualiser les écritures lors de la comptabilisation des documents ? \*\*\* si vous activez l'interrupteur, à chaque comptabilisation d'une pièce le logiciel affiche l'écriture qu'il a générée, et vous pouvez la modifier comme si vous l'ouvriez depuis le module « Comptabilité ».
-
-## Validation automatique
 
 <figure><img src="../../.gitbook/assets/33-cm383-19-validation-automatique.png" alt="Configuration, Rubrique « Validation automatique »"><figcaption><p>Rubrique « Validation automatique »</p></figcaption></figure>
 
@@ -126,7 +124,7 @@ Vous pouvez alors, dans l'option « Connexion comptabilité », indiquer des **j
 
 bouton **\[Enregistrer]**
 
-C'est la seule commande de l'écran : elle enregistre l'ensemble des rubriques en une fois. Tant que vous ne l'avez pas actionnée, aucune de vos modifications n'est conservée.
+C'est la seule commande de l'écran : elle enregistre l'ensemble des sections en une fois. Tant que vous ne l'avez pas actionnée, aucune de vos modifications n'est conservée.
 
 ## Autres vues de l'écran
 

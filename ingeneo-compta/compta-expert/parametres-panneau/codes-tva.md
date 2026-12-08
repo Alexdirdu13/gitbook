@@ -54,9 +54,9 @@ Cinq boutons sont proposés au bas de la fenêtre :
 
 bouton **\[Nouveau]**
 
-Le logiciel ouvre une fiche vierge pour créer un code TVA. Les trois rubriques décrites ci-dessous y sont présentes, avec les mêmes champs qu'en modification : le taux est proposé à 0, le code est saisissable, et la question du taux par défaut est positionnée sur « Non ».
+Le logiciel ouvre une fiche vierge pour créer un code TVA. Elle remplace la liste dans le panneau et se compose de trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (code, taux, libellé), « TVA déductible » (comptes et contreparties d'autoliquidation) et « TVA collectée » (comptes sur débits et sur encaissements). Elles sont décrites ci-dessous, avec les mêmes champs qu'en modification : le taux est proposé à 0, le code est saisissable, et la question du taux par défaut est positionnée sur « Non ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/6-cm105-11-rubrique-informations-generales.png" alt="Codes TVA, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -67,7 +67,7 @@ Le logiciel ouvre une fiche vierge pour créer un code TVA. Les trois rubriques 
 | <p>3. <strong>Libellé</strong><br><em>Obligatoire</em></p> | —                                                                                                                                                                   |
 | 4. **Est-ce le taux de TVA par défaut ?**                  | Répondez « Oui » pour que ce code soit proposé chaque fois qu'un code TVA est demandé. Un seul code TVA peut être le taux par défaut.                               |
 
-## Rubrique « TVA déductible »
+## Section « TVA déductible »
 
 <figure><img src="../../.gitbook/assets/6-cm105-12-rubrique-tva-deductible.png" alt="Codes TVA, Rubrique « Rubrique « TVA déductible » »"><figcaption><p>Rubrique « Rubrique « TVA déductible » »</p></figcaption></figure>
 
@@ -83,11 +83,11 @@ Les six lignes de **B2 - Acquisitions intra** à **A5 - Sortie de régime fiscal
 
 Aucun de ces comptes n'est obligatoire : renseignez ceux qui correspondent aux opérations du dossier.
 
-## Rubrique « TVA collectée »
+## Section « TVA collectée »
 
 <figure><img src="../../.gitbook/assets/6-cm105-14-rubrique-tva-collectee.png" alt="Codes TVA, Rubrique « Rubrique « TVA collectée » »"><figcaption><p>Rubrique « Rubrique « TVA collectée » »</p></figcaption></figure>
 
-Indiquez ici tous les numéros de comptes qui devront être utilisés lors de la génération d'écritures liées à ce code TVA pour la TVA collectée. Cette rubrique compte deux lignes, **Sur débits** et **Sur encaissements**, qui se saisissent comme celles de la TVA déductible et ne sont pas obligatoires.
+Indiquez ici tous les numéros de comptes qui devront être utilisés lors de la génération d'écritures liées à ce code TVA pour la TVA collectée. Cette section compte deux lignes, **Sur débits** et **Sur encaissements**, qui se saisissent comme celles de la TVA déductible et ne sont pas obligatoires.
 
 bouton **\[Enregistrer]**
 

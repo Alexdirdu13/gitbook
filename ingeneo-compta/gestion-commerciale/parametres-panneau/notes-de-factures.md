@@ -50,7 +50,7 @@ Le bouton ouvre la fenêtre « Chargement des notes de factures », qui rappelle
 
 ## Bouton \[Supprimer]
 
-Il apparaît dans le bandeau de sélection, au bas de l'écran, dès qu'une note est sélectionnée par un clic sur sa ligne (le bandeau indique le nombre de notes sélectionnées, propose « Tout désélectionner » et remplace alors le bouton de chargement). Il supprime en une seule fois toutes les notes de factures sélectionnées.
+Il apparaît dans le bandeau de sélection, au-dessus du pied de l'écran, dès qu'une note est sélectionnée par un clic sur sa ligne (le bandeau indique le nombre de notes sélectionnées et propose une croix « × » qui annule la sélection, comme la touche Échap ; le bouton de chargement reste affiché). Il supprime en une seule fois toutes les notes de factures sélectionnées.
 
 ## La fiche d'une note de facture
 

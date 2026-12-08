@@ -65,9 +65,11 @@ Placé en bas à droite de l'écran, il ouvre une fiche vide, pour créer un pro
 
 Dès qu'une ligne est sélectionnée, un bandeau apparaît en bas de l'écran avec un bouton \[Supprimer] : il supprime en une fois, après confirmation, tous les prospects sélectionnés. Le logiciel les traite les uns après les autres et s'arrête au premier qu'il ne peut pas supprimer, en vous affichant le même refus qu'à la suppression ligne à ligne ; les prospects suivants de votre sélection ne sont alors pas traités.
 
-## La fiche d'un prospect — rubrique « Identification »
+## La fiche d'un prospect — sections « Identification », « Activité » et « Suivi commercial »
 
 <figure><img src="../../.gitbook/assets/14-cm244-11-identification.png" alt="Prospects, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
+
+La fiche d'un prospect est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche dans cet ordre : « Identification », « Activité », « Suivi commercial », « Adresses » et « Historique ». Dans le tableau ci-dessous, « Code prospect », « Raison sociale », « N° de TVA intracommunautaire », « N° de Siren », « Forme juridique » et « Capital » sont dans la section « Identification » ; « Code NAF », « Secteur d'activité », « Famille », « Groupe » et « Nombre de salariés » dans « Activité » ; « Origine », « Descriptif » et « Commercial » dans « Suivi commercial » ; « Date de création » et « Créé par » dans « Historique ».
 
 La création et la modification vous présentent le même formulaire. En modification, tous les champs restent modifiables, sauf **Date de création :** et **Créé par :**, qui gardent la trace de la création, et sauf la première zone du **Code NAF :**, qui n'est jamais saisie directement.
 
@@ -90,7 +92,7 @@ La création et la modification vous présentent le même formulaire. En modific
 | **Descriptif**                                                 | 1024 caractères au maximum. C'est une zone de plusieurs lignes.                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Commercial**                                                 | Liste déroulante des intervenants. Elle désigne le collaborateur qui suit ce prospect.                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 
-## La fiche d'un prospect — rubrique « Adresses »
+## La fiche d'un prospect — section « Adresses »
 
 <figure><img src="../../.gitbook/assets/14-cm244-12-adresses.png" alt="Prospects, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
@@ -100,7 +102,7 @@ La création et la modification vous présentent le même formulaire. En modific
 
 <figure><img src="../../.gitbook/assets/14-cm244-17-adresses.png" alt="Prospects, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
-Cette rubrique tient à la fois les adresses et les contacts du prospect : une ligne y porte un lieu et la personne qui s'y trouve. Elle se présente sous forme d'une petite liste à trois colonnes — **Intitulé**, **Contact** et **Adresse par défaut** — et affiche « Liste vide » tant que vous n'avez rien saisi.
+Cette section tient à la fois les adresses et les contacts du prospect : une ligne y porte un lieu et la personne qui s'y trouve. Elle se présente sous forme d'une petite liste à trois colonnes — **Intitulé**, **Contact** et **Adresse par défaut** — et affiche « Liste vide » tant que vous n'avez rien saisi.
 
 Le bouton **\[Nouvelle adresse]**, placé sous cette liste (son libellé est précédé d'un « + »), ouvre un bloc de saisie sous la liste, et non une fenêtre. Vous y trouvez :
 
@@ -123,7 +125,7 @@ Le bloc porte ses propres boutons d'enregistrement et d'annulation, qui ne conce
 
 ## Bouton \[Lire Siren]
 
-Placé à droite du numéro de Siren, il interroge le répertoire des entreprises et remplit la fiche à votre place : la raison sociale, le code NAF, le numéro de TVA intracommunautaire, le capital, la forme juridique et le nombre de salariés, ainsi que l'adresse du siège, qui vient s'ajouter à la rubrique « Adresses ». L'activité déclarée est ajoutée à la suite du descriptif.
+Placé à droite du numéro de Siren, il interroge le répertoire des entreprises et remplit la fiche à votre place : la raison sociale, le code NAF, le numéro de TVA intracommunautaire, le capital, la forme juridique et le nombre de salariés, ainsi que l'adresse du siège, qui vient s'ajouter à la section « Adresses ». L'activité déclarée est ajoutée à la suite du descriptif.
 
 Renseignez le numéro de Siren avant de cliquer : sans cela, le logiciel vous répond « Veuillez tout d'abord renseigner un Siren. ».
 

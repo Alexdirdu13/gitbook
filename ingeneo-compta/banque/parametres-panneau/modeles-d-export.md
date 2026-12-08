@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran définit le format des fichiers servant à exporter vos écritures vers un autre logiciel de comptabilité ; il ne sert que si vous n'utilisez pas la comptabilité du logiciel.
 
-* Pour créer un modèle : bouton \[Nouveau], renseignez les trois rubriques de la fiche, puis bouton \[Enregistrer].
+* Pour créer un modèle : bouton \[Créer un modèle], complétez les sections de la fiche, puis bouton \[Enregistrer].
 * Pour récupérer les modèles livrés par l'éditeur : bouton \[Charger les nouveaux modèles].
 {% endhint %}
 
@@ -25,9 +25,9 @@ Sur une ligne dont la colonne **Modifiable** indique « Oui », vous disposez d'
 
 Sur une ligne dont la colonne **Modifiable** indique « Non » — un modèle livré par l'éditeur —, les pictogrammes « Crayon » et « Ajout » ne vous sont pas proposés : vous ne pouvez donc ni modifier ni dupliquer ce modèle, ni même consulter son paramétrage. La case à cocher et le pictogramme « Croix » restent, eux, affichés.
 
-bouton **\[Nouveau]**
+bouton **\[Créer un modèle]**
 
-Ouvre la fiche de création d'un modèle d'export.
+Ouvre un menu proposant le type de modèle à créer, puis la fiche de création d'un modèle d'export.
 
 bouton **\[Charger les nouveaux modèles]**
 
@@ -41,9 +41,11 @@ bouton **\[Supprimer]**
 
 Supprime les modèles que vous avez cochés dans la liste.
 
-La fiche d'un modèle, en création comme en modification, présente trois rubriques dans cet ordre : « Informations générales », « Gestion des comptes auxiliaires et collectifs » et « Données du modèle ». La fiche est longue : vous la parcourez avec la barre de défilement.
+La fiche d'un modèle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Informations générales », « Format du fichier », « Montants », « Comptes de tiers » et « Données du modèle ». Les sections « Numéros de compte » et « Journaux » n'apparaissent que selon le type de modèle.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales », « Format du fichier » et « Montants »
+
+Dans le tableau ci-dessous, « Type de fichier », « Libellé » et « Description » sont dans la section « Informations générales » ; « Type de séparation », « Séparateur », « Caractère d'encadrement » et « Afficher un en-tête » dans « Format du fichier » ; « Séparateur des décimales » et « Nombre de décimales » dans « Montants ».
 
 | Champ                                                              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                               |
 | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -64,13 +66,13 @@ La fiche d'un modèle, en création comme en modification, présente trois rubri
 
 Les trois derniers paramètres sont positionnés à « Non » à la création d'un modèle.
 
-## Rubrique « Gestion des comptes auxiliaires et collectifs »
+## Section « Comptes de tiers »
 
-Le logiciel gère les comptes auxiliaires dans un fichier distinct des comptes généraux : dans une écriture concernant un tiers, il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire. La rubrique rappelle ce principe à l'écran, puis vous pose une seule question.
+Le logiciel gère les comptes auxiliaires dans un fichier distinct des comptes généraux : dans une écriture concernant un tiers, il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire. La section rappelle ce principe à l'écran, puis vous pose une seule question.
 
-**Les écritures exportées sont-elles gérées de la même manière ?** : répondez « Oui » si le fichier attendu distingue lui aussi les deux comptes. Répondez « Non » dans le cas contraire. La réponse est positionnée à « Oui » à la création d'un modèle.
+**Les comptes exportés sont-ils gérés de la même manière ?** : répondez « Oui » si le fichier attendu distingue lui aussi les deux comptes. Répondez « Non » dans le cas contraire. La réponse est positionnée à « Oui » à la création d'un modèle.
 
-## Rubrique « Données du modèle »
+## Section « Données du modèle »
 
 C'est ici que vous finalisez le modèle, en indiquant la place de chaque donnée dans le fichier. Le tableau présente une ligne par champ exportable — vingt-six au total, du **Code journal** à la **Référence des pièces jointes** — et quatre colonnes de paramétrage.
 

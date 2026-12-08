@@ -44,9 +44,9 @@ bouton **\[Supprimer]**
 
 Ce bouton supprime les journaux sélectionnés dans la liste, aux conditions rappelées plus haut. Le pictogramme « Supprimer » d'une ligne supprime le seul journal de cette ligne.
 
-La fiche d'un journal s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Le bouton **\[Enregistrer]** valide votre saisie et le bouton **\[Retour]** revient à la liste sans enregistrer.
+La fiche d'un journal s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Elle remplace la liste dans le panneau et se compose de [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (code, libellé, contrepartie, type) et « Propriétés » (échéances, quantités, affichage). Le bouton **\[Enregistrer]** valide votre saisie ; la flèche « ‹ » en haut à gauche du panneau revient à la liste.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/13-cm609-12-informations-generales.png" alt="Journaux, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -65,7 +65,7 @@ Attention : la liste ne propose pas le type « Situation », que la colonne **Ty
 
 Le logiciel refuse par ailleurs de changer le type d'un journal qui porte déjà un paramétrage lié à son type : paramétrage de caisse, paramétrage de banque, ou paramétrage sur un dossier de révision pour un journal de situation.
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/13-cm609-13-proprietes.png" alt="Journaux, Rubrique « Propriétés »"><figcaption><p>Rubrique « Propriétés »</p></figcaption></figure>
 

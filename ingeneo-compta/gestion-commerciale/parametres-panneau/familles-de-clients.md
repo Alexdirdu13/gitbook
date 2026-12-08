@@ -24,7 +24,7 @@ La liste présente deux colonnes : **Libellé** et **Description**. Elle est tri
 
 Au-dessus de la liste, la barre « Rechercher une famille… » permet de retrouver une famille par saisie, et le bouton \[Filtres] de poser des critères sur les colonnes ; à l'extrémité droite, le bouton \[Vue] permet de gérer vos vues et de choisir les colonnes affichées, et le bouton \[Exporter] ouvre le menu d'édition de la liste. Tant qu'aucun critère n'est posé, la totalité des familles créées pour la société est affichée.
 
-Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne : il ouvre un menu à deux entrées, « Modifier », qui ouvre la fiche, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les familles de la page ou tous les familles. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place de la barre du bas : il indique « 1 famille sélectionnée » et propose « Tout désélectionner » et le bouton \[Supprimer].
+Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne : il ouvre un menu à deux entrées, « Modifier », qui ouvre la fiche, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les familles de la page ou tous les familles. Dès qu'une ligne est sélectionnée, un bandeau apparaît au-dessus du pied de l'écran, dont les boutons restent affichés : il indique « 1 famille sélectionnée » et propose le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 ## Bouton \[Créer une famille]
 
@@ -34,11 +34,11 @@ Situé en bas à droite de l'écran, il ouvre une fiche vierge pour créer une n
 
 Il s'affiche dans le bandeau de sélection, en bas de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime toutes les lignes sélectionnées. Une ligne peut aussi être supprimée seule par l'entrée « Supprimer » du menu « Autres actions » de la ligne.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm332-11-informations-generales.png" alt="Familles de clients, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-La fiche d'une famille ne comporte que cette seule rubrique, avec deux champs :
+La fiche d'une famille ne comporte que cette seule [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), dont le résumé est « Libellé, description », avec deux champs :
 
 | Champ              | Ce qu'il faut savoir                                                                                                                                                                         |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

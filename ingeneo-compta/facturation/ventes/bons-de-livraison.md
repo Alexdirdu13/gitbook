@@ -45,7 +45,7 @@ Comme sur la facture et l'avoir, « Valider » reste affichée sur un bon de liv
 
 En bas à droite de l'écran, la barre du bas porte bouton **\[Champs dynamiques]** et bouton **\[Créer un bon de livraison]**.
 
-Dès qu'au moins un bon de livraison est sélectionné, un bandeau remplace cette barre. Il indique « 1 bon de livraison sélectionné », suivi du lien « Tout désélectionner », et propose bouton **\[Supprimer]**, bouton **\[Envoyer tout par mail]**, bouton **\[Générer les factures]** et bouton **\[Validations groupées]**.
+Dès qu'au moins un bon de livraison est sélectionné, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer cette barre. Elle indique « 1 bon de livraison sélectionné », propose bouton **\[Supprimer]**, bouton **\[Envoyer tout par mail]**, bouton **\[Générer les factures]** et bouton **\[Validations groupées]**, puis une croix « × » qui annule la sélection (la touche Échap aussi).
 
 Cette liste est la seule des cinq pièces commerciales à ne pas proposer d'impressions groupées : vous imprimez vos bons de livraison un par un, depuis leur fiche, ou vous imprimez la liste par bouton **\[Exporter]**, entrée « Imprimer Ctrl+P », ce qui n'est pas la même chose.
 

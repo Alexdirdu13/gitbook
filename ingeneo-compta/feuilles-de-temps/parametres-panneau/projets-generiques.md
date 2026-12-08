@@ -16,7 +16,7 @@ Un projet générique est un modèle de projet destiné à être repris chez vos
 
 <figure><img src="../../.gitbook/assets/12-cm1045.jpg" alt="Écran Projets génériques"><figcaption><p>Écran « Projets génériques » de la nouvelle interface</p></figcaption></figure>
 
-Vous pouvez ensuite le reporter sur vos clients de deux manières : à la demande, par le bouton **\[Générer les projets]** de la liste, ou automatiquement à chaque création d'un nouveau client, en activant, sur sa fiche, l'interrupteur de la question posée.
+Vous pouvez ensuite le reporter sur vos clients de deux manières : à la demande, par le bouton **\[Générer les projets]** de la liste, ou automatiquement à chaque création d'un nouveau client, en activant, dans la section « Nouveaux clients » de sa fiche, l'interrupteur « Créer pour chaque nouveau client ».
 
 Cet écran s'ouvre depuis le panneau Paramètres : onglet « Données », catégorie « Organisation et temps », puis « Projets génériques ». Un bandeau rappelle qu'il est propre au dossier annuel.
 
@@ -32,11 +32,11 @@ Au-dessus de la liste, un champ « Rechercher un projet générique… » et les
 
 En bas à droite du panneau, le bouton **\[Créer un projet générique]** ouvre une fiche vierge ; il reste proposé même lorsque la liste est vide. Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne. Dans le bandeau de sélection qui s'affiche quand une ou plusieurs lignes sont sélectionnées, le bouton **\[Générer les projets]** reporte les projets génériques que vous avez sélectionnés sur vos clients non archivés, et le bouton **\[Supprimer]** porte sur les projets génériques que vous avez sélectionnés.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/12-cm1045-11-informations-generales.png" alt="Projets génériques, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-La fiche d'un projet générique ne comporte que cette seule rubrique.
+La fiche d'un projet générique est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, nature, descriptif) et « Nouveaux clients » (création automatique du projet). Les trois champs du tableau ci-dessous relèvent de la première.
 
 | Champ                   | Ce qu'il faut savoir                                                                                           |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------- |
@@ -44,7 +44,9 @@ La fiche d'un projet générique ne comporte que cette seule rubrique.
 | 2. **Nature de projet** | La liste reprend les natures de projet enregistrées et vaut « Sélectionner » tant que vous n'avez rien retenu. |
 | 3. **Descriptif**       | Zone de texte libre, limitée à 1 024 caractères.                                                               |
 
-**Souhaitez-vous créer automatiquement ce projet générique lors de la création d'un nouveau client dans l'application ? :** interrupteur, désactivé par défaut. Activez-le pour que ce projet générique soit repris de lui-même sur chaque nouveau client que vous créerez.
+## Section « Nouveaux clients »
+
+**Créer pour chaque nouveau client** : interrupteur, désactivé par défaut. Le texte d'aide précise : « Le projet générique est créé automatiquement à la création d'un nouveau client dans l'application. » Activez-le pour que ce projet générique soit repris de lui-même sur chaque nouveau client que vous créerez.
 
 bouton **\[Enregistrer]**
 

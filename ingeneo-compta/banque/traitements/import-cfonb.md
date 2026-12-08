@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cette option charge dans le module un relevé bancaire au format CFONB 120, fourni par votre banque ; les opérations alimentent l'écran « Relevés bancaires ».
 
-* Pour importer un relevé : bouton \[Importer], déposez le fichier, puis bouton \[Lier le document].
+* Pour importer un relevé : bouton \[Importer], déposez le ou les fichiers, puis bouton \[Lier le document].
 * Pour effacer le compte rendu du dernier import : bouton \[Purger le rapport].
 {% endhint %}
 
@@ -29,11 +29,11 @@ Il ouvre le volet « Lier un document », décrit ci-dessous.
 
 Ce volet s'ouvre sur le côté droit de l'écran. Vous n'y choisissez ni banque, ni compte, ni modèle d'import : le logiciel les détermine à partir du contenu du fichier.
 
-**Source du document** : deux onglets, « Depuis mon poste » (affiché à l'ouverture) et « Depuis la GED ». Sous « Depuis mon poste », une zone invite à « Déposer un document ici ou parcourir vos fichiers » : le fichier se dépose dans cette zone ou se choisit dans le sélecteur de fichiers de votre poste. L'onglet « Depuis la GED » ouvre un second volet « Sélection d'un document » : non vérifié, onglet non ouvert le 27/10/2026.
+**Source du document** : deux onglets, « Depuis mon poste » (affiché à l'ouverture) et « Depuis la GED ». Sous « Depuis mon poste », une zone invite à « Déposez vos documents ici ou parcourez vos fichiers » : les fichiers se déposent dans cette zone ou se choisissent dans le sélecteur de fichiers de votre poste.
 
-Vous ne pouvez sélectionner **qu'un seul fichier à la fois**.
+Vous pouvez sélectionner **plusieurs fichiers à la fois** : la zone accepte plusieurs documents.
 
-Le volet **ne filtre pas sur l'extension** : il annonce « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum » et ne nomme aucun format CFONB. C'est voulu — les banques livrent leurs relevés sous des extensions très diverses, et le logiciel n'en refuse que quelques-unes. En contrepartie, rien ne vous empêche de choisir un fichier que le logiciel ne saura pas lire : voyez le paragraphe c) pour savoir ce qu'il attend.
+Le volet annonce les formats acceptés : « Formats acceptés : .cfonb, .txt, .dat, .zip — nom de 100 caractères maximum ». Voyez le paragraphe c) pour savoir ce que le logiciel attend dans le fichier.
 
 bouton **\[Lier le document]**
 
@@ -47,8 +47,8 @@ Le logiciel attend un relevé bancaire au format **CFONB 120**, la norme frança
 
 Trois précisions utiles :
 
-* **L'extension n'a pas d'importance.** Selon la banque, le fichier vous parviendra avec l'extension .txt, .dat, .cfonb ou une autre : le logiciel ne les distingue pas et lit le contenu.
-* **Plusieurs relevés d'un coup.** Si vous avez plusieurs fichiers à charger, regroupez-les dans un fichier compressé au format .zip et choisissez ce fichier compressé : le logiciel traite chacun des relevés qu'il contient.
+* **Les extensions acceptées sont .cfonb, .txt, .dat et .zip**, comme l'annonce le volet. Selon la banque, le fichier vous parviendra avec l'une d'elles : le logiciel lit le contenu.
+* **Plusieurs relevés d'un coup.** Si vous avez plusieurs fichiers à charger, choisissez-les ensemble dans le volet, ou regroupez-les dans un fichier compressé au format .zip : le logiciel traite chacun des relevés qu'il contient.
 * **Un fichier CFONB ne se retouche pas.** Chacune de ses lignes fait exactement 120 caractères. Ouvrir le fichier dans un éditeur de texte pour y corriger quelque chose en modifie presque toujours la longueur, et le logiciel le refuse alors.
 
 **d) Le rapport du dernier import**
@@ -63,7 +63,7 @@ Il n'apparaît, à côté du bouton **\[Importer]**, qu'une fois un import réal
 
 **e) Ne confondez pas cette option avec « Import OFX »**
 
-Le menu « Traitements » propose une seconde option d'import de relevés, « Import OFX », qui attend un autre format de fichier. **Les deux écrans sont identiques à l'œil** : même phrase d'introduction, même bouton, même volet « Lier un document », et la phrase de l'écran ne nomme pas le format attendu. Le fil d'Ariane (« Banque > Traitements > Import CFONB ») et le titre de l'onglet du navigateur nomment en revanche l'option, et le volet de l'« Import OFX » annonce ses formats (.ofx, .qfx) alors que celui-ci n'en annonce aucun.
+Le menu « Traitements » propose une seconde option d'import de relevés, « Import OFX », qui attend un autre format de fichier. **Les deux écrans sont identiques à l'œil** : même phrase d'introduction, même bouton, même volet « Lier un document », et la phrase de l'écran ne nomme pas le format attendu. Le fil d'Ariane (« Banque > Traitements > Import CFONB ») et le titre de l'onglet du navigateur nomment en revanche l'option, et le volet de l'« Import OFX » annonce ses formats (.ofx, .qfx) alors que celui-ci annonce les siens (.cfonb, .txt, .dat, .zip).
 
 Rien dans la phrase de l'écran ne vous dit lequel des deux vous avez sous les yeux : **seule l'option de menu par laquelle vous êtes passé, rappelée par le fil d'Ariane, les distingue**. Vérifiez-la avant de lancer l'import, et choisissez celle qui correspond au format du fichier fourni par votre banque.
 

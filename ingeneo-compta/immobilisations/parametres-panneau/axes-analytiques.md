@@ -44,9 +44,9 @@ Vous ne pouvez pas avoir plus de cinq axes. Si vous en avez déjà cinq et deman
 
 Il ouvre une fiche vide.
 
-## La fiche d'un axe — rubrique « Informations générales »
+## La fiche d'un axe — section « Informations générales »
 
-La fiche ne comporte qu'une rubrique et trois champs.
+La fiche remplace la liste dans le panneau. Elle ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), « Informations générales » (résumé « Code, libellé, description »), et trois champs.
 
 | Champ                                                   | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                 |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

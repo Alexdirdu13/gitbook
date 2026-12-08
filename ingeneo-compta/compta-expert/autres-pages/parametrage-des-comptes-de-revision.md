@@ -53,12 +53,15 @@ Les rubriques sont regroupées par nature de travail de révision, et se présen
 * **Cotisations du gérant**
 * **SCM – Répartition des charges**
 * **Repas non déductibles**
+* **Détection des cut-off**
 
 Puis, sous le titre « SPÉCIFIQUE BNC » :
 
 * **Réintégration des charges mixtes**
 * **Frais de blanchissage**
 * **Forfait frais réel médecin 2%**
+
+La rubrique « Détection des cut-off » règle ce que signale le panneau « Cut-off à examiner » de la Révision. Elle comporte trois paramètres : « Comptes où une période d'effet est attendue » (des racines de comptes, séparées par des « ; »), « Seuil de montant » et l'interrupteur « Arrondir les cut-off à l'unité supérieure ». Sous ces lignes, un encart liste les comptes de ces racines qui ne demandent pas la période d'effet à la saisie — « leurs factures sont enregistrées sans dates, et le panneau « Cut-off à examiner » les signale » — et propose le bouton **\[Demander la période d'effet sur ces comptes]**.
 
 Le libellé de chaque ligne dit à lui seul le compte attendu : « Clients douteux », « Factures non parvenues », « Charges constatées d'avance », « Variation des stocks de marchandises », « Congés payés », etc. Le nombre de lignes est important, mais chacune se renseigne exactement comme les autres.
 

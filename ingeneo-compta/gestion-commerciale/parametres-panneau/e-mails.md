@@ -27,7 +27,7 @@ La liste présente quatre colonnes : **Libellé**, **Type**, **Objet du mail** e
 
 Au-dessus de la liste, la barre « Rechercher un modèle d'e-mail… » et le bouton \[Filtres] permettent de retrouver un modèle. Les trois boutons « Tous », « Éditeur » et « Cabinet » qui les suivent limitent l'affichage selon l'origine des modèles ; « Tous » est actif à l'ouverture. À l'extrémité droite, le bouton \[Vue] permet de gérer vos vues et de choisir les colonnes affichées, et le bouton \[Exporter] ouvre le menu d'édition de la liste. Tant qu'aucun critère n'est posé, tous les modèles du dossier figurent dans la liste, quel que soit leur type.
 
-Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne et ouvre un menu dont les entrées sont « Modifier », « Dupliquer » et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les modèles de la page ou tous les modèles. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place de la barre du bas : il propose « Tout désélectionner » et le bouton \[Supprimer].
+Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne et ouvre un menu dont les entrées sont « Modifier », « Dupliquer » et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les modèles de la page ou tous les modèles. Dès qu'une ligne est sélectionnée, un bandeau apparaît au-dessus du pied de l'écran, dont les boutons restent affichés : il propose le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 L'entrée « Modifier » n'est pas proposée pour tous les modèles : certains modèles ne peuvent pas être ouverts, et vous ne pouvez alors que les dupliquer ou les supprimer.
 
@@ -47,7 +47,9 @@ Situé à droite de la barre qui surmonte la liste, il exporte la liste de vos m
 
 Il s'affiche dans le bandeau de sélection, en bas de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime tous les modèles sélectionnés.
 
-## Rubrique « Informations générales »
+La fiche d'un modèle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (« Libellé, type, utilisation »), « Objet et message » (« Objet, corps de l'e-mail ») et « Documents » (« Pièces jointes »).
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm1302-11-informations-generales.png" alt="E-mails, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -59,14 +61,21 @@ Il s'affiche dans le bandeau de sélection, en bas de l'écran, dès qu'une lign
 | 2. **Type**                                                                               | Liste déroulante qui détermine où le modèle est proposé. Les choix sont, dans l'ordre où ils s'affichent : Changement de mot de passe, Courrier client, Création utilisateur, Demandes infos client, Envoi de pièces, Envoi déclarations, Envoi dossier CAC et Relance. Le type ne change pas les champs de la fiche : quel que soit votre choix, vous saisissez un objet et un corps de message. |
 | <p>3. <strong>Texte modifiable lors de l'utilisation</strong><br><em>Obligatoire</em></p> | Interrupteur, obligatoire.                                                                                                                                                                                                                                                                                                                                                                        |
 | 4. **E-mail par défaut**                                                                  | Interrupteur.                                                                                                                                                                                                                                                                                                                                                                                     |
-| <p>5. <strong>Objet de l'e-mail</strong><br><em>Obligatoire</em></p>                      | 50 caractères au maximum. C'est l'objet du message reçu par votre destinataire. Un pictogramme « Insérer un champ dynamique », placé sous le champ.                                                                                                                                                                                                                                               |
-| <p>6. <strong>Corps de l'e-mail</strong><br><em>Obligatoire</em></p>                      | C'est le texte du message, saisi dans un éditeur de texte enrichi : vous disposez d'une barre d'outils complète de mise en forme, dont l'icône « Code source HTML », qui affiche le code du message pour les utilisateurs qui souhaitent le composer eux-mêmes.                                                                                                                                   |
 
-## Rubrique « Documents »
+## Section « Objet et message »
+
+Cette section, dont le résumé est « Objet, corps de l'e-mail », porte le texte du message.
+
+| Champ                                                                | Ce qu'il faut savoir                                                                                                                                                                                                                                            |
+| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <p>1. <strong>Objet de l'e-mail</strong><br><em>Obligatoire</em></p> | 50 caractères au maximum. C'est l'objet du message reçu par votre destinataire. Un pictogramme « Insérer un champ dynamique », placé sous le champ.                                                                                                             |
+| <p>2. <strong>Corps de l'e-mail</strong><br><em>Obligatoire</em></p> | C'est le texte du message, saisi dans un éditeur de texte enrichi : vous disposez d'une barre d'outils complète de mise en forme, dont l'icône « Code source HTML », qui affiche le code du message pour les utilisateurs qui souhaitent le composer eux-mêmes. |
+
+## Section « Documents »
 
 <figure><img src="../../.gitbook/assets/18-cm1302-13-documents.png" alt="E-mails, Rubrique « Documents »"><figcaption><p>Rubrique « Documents »</p></figcaption></figure>
 
-Cette rubrique, placée à droite de la rubrique « Informations générales », vous permet de joindre systématiquement un ou plusieurs documents aux e-mails envoyés avec ce modèle. Ils s'ajoutent aux pièces que le logiciel joint déjà de lui-même.
+Cette section vous permet de joindre systématiquement un ou plusieurs documents aux e-mails envoyés avec ce modèle. Ils s'ajoutent aux pièces que le logiciel joint déjà de lui-même.
 
 Elle affiche « Aucun document lié » tant que vous n'avez rien joint. Le bouton \[Lier un document], à droite de ce message, permet d'ajouter un document.
 

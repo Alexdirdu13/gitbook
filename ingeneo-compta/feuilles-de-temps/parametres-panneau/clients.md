@@ -20,7 +20,9 @@ Dans les Feuilles de temps, le fichier « Clients » est ce à quoi se rattachen
 
 Un client ne peut être supprimé s'il est lié à des projets, à des actions, à des opportunités, à des pièces commerciales ou à des règlements ; le logiciel refuse alors la suppression et vous l'indique.
 
-La fiche client ne présente pas les mêmes rubriques selon le module depuis lequel vous l'ouvrez. Le présent chapitre décrit la fiche telle qu'elle se présente **depuis les Feuilles de temps**.
+La fiche client ne présente pas les mêmes sections selon le module depuis lequel vous l'ouvrez. Le présent chapitre décrit la fiche telle qu'elle se présente **depuis les Feuilles de temps**.
+
+La fiche s'organise en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), réparties en deux groupes. Le groupe « Fiche » réunit « Identification », « Activité », « Suivi commercial », « Adresses », « Coordonnées bancaires », « Documents » et « Historique ». Le groupe « Comptabilité et facturation » réunit notamment « Règlement », « Facturation », « Relances » et « Modèles d'impression ». Le même bouton \[Enregistrer] enregistre l'ensemble des sections.
 
 ## La liste des clients
 
@@ -36,7 +38,7 @@ Dans la barre située au-dessus de la liste, le bouton **\[Vue]** ouvre le menu 
 
 En bas à droite de l'écran, le bouton **\[Créer un client]** ouvre une fiche vierge ; un menu à trois points, à côté, propose « Champs dynamiques » et « Valeurs par défaut ». Les actions qui portent sur les clients sélectionnés — bouton **\[Archiver]** et, à partir de deux clients sélectionnés, bouton **\[Modification groupée]** — ne sont plus au bas de la liste : elles sont proposées dans le bandeau de sélection, qui apparaît dès qu'une ligne est sélectionnée.
 
-## Rubrique « Identification »
+## Section « Identification »
 
 <figure><img src="../../.gitbook/assets/12-cm60-11-identification.png" alt="Clients, Rubrique « Identification »"><figcaption><p>Rubrique « Identification »</p></figcaption></figure>
 
@@ -46,23 +48,38 @@ En bas à droite de l'écran, le bouton **\[Créer un client]** ouvre une fiche 
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | 1. **Code client**                  | Vous ne le saisissez qu'à la création : lorsque vous ouvrez la fiche d'un client existant, ce champ n'est plus modifiable. |
 | 2. **Raison sociale**               | —                                                                                                                          |
-| 3. **N° de TVA intracommunautaire** | —                                                                                                                          |
-| 4. **N° de Siren**                  | —                                                                                                                          |
+| 3. **N° de Siren**                  | —                                                                                                                          |
+| 4. **N° de TVA intracommunautaire** | —                                                                                                                          |
 | 5. **Forme juridique**              | —                                                                                                                          |
 | 6. **Capital**                      | —                                                                                                                          |
-| 7. **Code NAF**                     | Ce champ est double : le code, qui n'est pas saisissable directement, et le libellé, accompagné d'une loupe de recherche.  |
-| 8. **Secteur d'activité**           | La liste est alimentée par « Paramètres > Données > Tiers et commercial > Secteurs d'activité ».                           |
-| 9. **Famille**                      | La liste est alimentée par « Paramètres > Données > Tiers et commercial > Familles de clients ».                           |
-| 10. **Groupe**                      | Zone de saisie libre.                                                                                                      |
-| 11. **Nombre de salariés**          | —                                                                                                                          |
-| 12. **Origine**                     | Zone de saisie accompagnée d'une loupe de recherche.                                                                       |
-| 13. **Date de création**            | Renseignée automatiquement et non modifiable.                                                                              |
-| 14. **Créé par**                    | Renseigné automatiquement avec le nom de l'utilisateur qui crée la fiche, et non modifiable.                               |
-| 15. **Descriptif**                  | Zone de texte.                                                                                                             |
-| 16. **Vendeur**                     | —                                                                                                                          |
 | **Bouton \[Lire Siren]**            | Accolé au numéro de Siren, il complète la fiche client à partir des informations publiques rattachées à ce numéro.         |
 
-## Rubrique « Adresses »
+## Section « Activité »
+
+| Champ                     | Ce qu'il faut savoir                                                                                                      |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code NAF**           | Ce champ est double : le code, qui n'est pas saisissable directement, et le libellé, accompagné d'une loupe de recherche. |
+| 2. **Secteur d'activité** | La liste est alimentée par « Paramètres > Données > Tiers et commercial > Secteurs d'activité ».                          |
+| 3. **Famille**            | La liste est alimentée par « Paramètres > Données > Tiers et commercial > Familles de clients ».                          |
+| 4. **Groupe**             | Zone de saisie libre.                                                                                                     |
+| 5. **Nombre de salariés** | —                                                                                                                         |
+
+## Section « Suivi commercial »
+
+| Champ             | Ce qu'il faut savoir                                 |
+| ----------------- | ---------------------------------------------------- |
+| 1. **Origine**    | Zone de saisie accompagnée d'une loupe de recherche. |
+| 2. **Vendeur**    | —                                                    |
+| 3. **Descriptif** | Zone de texte.                                       |
+
+## Section « Historique »
+
+| Champ                   | Ce qu'il faut savoir                                                                         |
+| ----------------------- | -------------------------------------------------------------------------------------------- |
+| 1. **Date de création** | Renseignée automatiquement et non modifiable.                                                |
+| 2. **Créé par**         | Renseigné automatiquement avec le nom de l'utilisateur qui crée la fiche, et non modifiable. |
+
+## Section « Adresses »
 
 <figure><img src="../../.gitbook/assets/12-cm60-13-adresses.png" alt="Clients, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
@@ -74,7 +91,7 @@ Le bouton \[Nouvelle adresse] déplie la saisie d'une adresse **sous la liste** 
 
 La saisie se termine par le bouton **\[Enregistrer]** ou par le bouton **\[Annuler]** ; le bouton **\[Rafraîchir la carte]** met à jour la carte affichée à partir de l'adresse saisie.
 
-## Rubrique « Informations générales »
+## Section « Règlement »
 
 <figure><img src="../../.gitbook/assets/12-cm60-14-informations-generales.png" alt="Clients, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -83,15 +100,15 @@ La saisie se termine par le bouton **\[Enregistrer]** ou par le bouton **\[Annul
 | 1. **Délai de règlement** | —                    |
 | 2. **Mode de règlement**  | —                    |
 
-## Rubrique « Facturation »
+## Section « Facturation »
 
 <figure><img src="../../.gitbook/assets/12-cm60-15-facturation.png" alt="Clients, Rubrique « Facturation »"><figcaption><p>Rubrique « Facturation »</p></figcaption></figure>
 
-Depuis les Feuilles de temps, cette rubrique ne comporte qu'un seul champ.
+Depuis les Feuilles de temps, cette section ne comporte qu'un seul champ.
 
 **Régime de TVA** : obligatoire. Il permet de gérer tous les cas de facturation en local ou à l'export, que l'entreprise soit domiciliée en France métropolitaine ou en France d'outre-mer.
 
-## Rubrique « Relances »
+## Section « Relances »
 
 <figure><img src="../../.gitbook/assets/12-cm60-16-relances.png" alt="Clients, Rubrique « Relances »"><figcaption><p>Rubrique « Relances »</p></figcaption></figure>
 
@@ -101,7 +118,7 @@ Depuis les Feuilles de temps, cette rubrique ne comporte qu'un seul champ.
 | 2. **Autoriser les relances automatiques** | Positionné sur Non.                                                                                                        |
 | **Date de la dernière relance**            | Non saisissable. Ce champ n'est présent que lorsque vous ouvrez la fiche d'un client existant : il est absent en création. |
 
-## Rubrique « Coordonnées bancaires »
+## Section « Coordonnées bancaires »
 
 <figure><img src="../../.gitbook/assets/12-cm60-17-coordonnees-bancaires.png" alt="Clients, Rubrique « Coordonnées bancaires »"><figcaption><p>Rubrique « Coordonnées bancaires »</p></figcaption></figure>
 
@@ -109,15 +126,17 @@ La rubrique présente une liste à trois colonnes — **Intitulé**, **IBAN** et
 
 Un client peut disposer de plusieurs banques. Pour chaque banque, seul l'intitulé permettant la différenciation est obligatoire.
 
-## Rubrique « Editions »
+## Section « Modèles d'impression »
 
 <figure><img src="../../.gitbook/assets/12-cm60-19-editions.png" alt="Clients, Rubrique « Editions »"><figcaption><p>Rubrique « Editions »</p></figcaption></figure>
 
-Sous l'intitulé « Modèles d'impression par défaut », vous pouvez paramétrer, pour les **Devis**, les **Factures** et les **Avoirs**, le modèle qui sera affecté par défaut pour le client.
+Cette section s'appelait auparavant « Editions ». Vous pouvez y paramétrer, pour les **Devis**, les **Factures** et les **Avoirs**, le modèle qui sera affecté par défaut pour le client.
 
-## Les boutons de la fiche
+## Section « Documents » et boutons de la fiche
 
 <figure><img src="../../.gitbook/assets/12-cm60-18-documents.png" alt="Clients, Rubrique « Documents »"><figcaption><p>Rubrique « Documents »</p></figcaption></figure>
+
+La section « Documents » permet de lier des documents au client ; tant qu'aucun n'est lié, elle affiche « Aucun document lié » et le bouton « Lier un document ».
 
 | Champ                        | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

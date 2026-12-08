@@ -30,15 +30,15 @@ Placé en bas à droite de l'écran, il ouvre la fiche d'une nouvelle origine, d
 
 ## Bouton \[Supprimer]
 
-Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 origine sélectionnée · toutes les pages », « Tout désélectionner ») remplace la barre du bas et porte le bouton \[Supprimer], qui supprime en une seule fois toutes les origines sélectionnées dans la liste. Ce bouton n'est pas proposé si votre profil n'a pas le droit de suppression, tout comme le Bouton \[Créer une origine] n'apparaît qu'avec le droit de création.
+Dès qu'une ligne est sélectionnée, un bandeau de sélection (« 1 origine sélectionnée · toutes les pages », avec une croix « × » qui annule la sélection, comme la touche Échap) apparaît au-dessus du pied de l'écran, dont les boutons restent affichés, et porte le bouton \[Supprimer], qui supprime en une seule fois toutes les origines sélectionnées dans la liste. Ce bouton n'est pas proposé si votre profil n'a pas le droit de suppression, tout comme le Bouton \[Créer une origine] n'apparaît qu'avec le droit de création.
 
 Une origine déjà affectée à un prospect au moins n'est pas supprimable : le logiciel refuse alors l'opération avec le message « Une des origines prospects ne peut être supprimée car elle est affectée à un prospect au moins. ». Cette règle vaut pour la suppression groupée comme pour la suppression d'une seule ligne depuis l'entrée « Supprimer » de sa ligne.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm243-11-informations-generales.png" alt="Origines de prospects, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-C'est la seule rubrique de la fiche, et elle ne comporte que deux champs. Il n'y a ni onglet, ni champ calculé, ni champ en lecture seule.
+C'est la seule [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) de la fiche (résumé : « Libellé, description »), et elle ne comporte que deux champs. Il n'y a ni onglet, ni champ calculé, ni champ en lecture seule.
 
 | Champ              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                    |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

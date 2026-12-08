@@ -13,7 +13,7 @@
 
 Cette option affiche les bons de commande et permet de les créer et de les valider. Un bon de commande enregistre ce que votre client vous a commandé, puis sert à engendrer les bons de livraison et les factures correspondants.
 
-<figure><img src="../../.gitbook/assets/25-cm870.jpg" alt="Écran Bons de commande"><figcaption><p>Écran « Bons de commande » de la nouvelle interface</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/25-cm870 (1).jpg" alt="Écran Bons de commande"><figcaption><p>Écran « Bons de commande » de la nouvelle interface</p></figcaption></figure>
 
 Le bon de commande fonctionne sur le même principe que la facture : cette page ne traite que ce qui lui est propre. Pour tout ce qui leur est commun — la barre d'outils au-dessus du tableau, la recherche d'un client, la saisie des lignes d'articles, le calcul de la remise globale, les modèles d'impression —, reportez-vous au menu « Ventes », option « Factures ».
 
@@ -35,11 +35,11 @@ Un clic sur une ligne la sélectionne ; il n'y a pas de case à cocher. Au survo
 
 En bas à droite de l'écran, la barre du bas porte bouton **\[Champs dynamiques]**, bouton **\[Créer un bon de commande]**, bouton **\[Impressions groupées]** et bouton **\[Validations groupées]**.
 
-Dès qu'au moins un bon de commande est sélectionné, un bandeau remplace cette barre. Il indique « 1 bon de commande sélectionnée », suivi du lien « Tout désélectionner », et propose bouton **\[Supprimer]**, bouton **\[Envoyer tout par mail]**, bouton **\[Impressions groupées]**, bouton **\[Validations groupées]**, bouton **\[Générer les factures]** et bouton **\[Générer les bons de livraison]**.
+Dès qu'au moins un bon de commande est sélectionné, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer cette barre. Elle indique « 1 bon de commande sélectionnée », propose bouton **\[Supprimer]**, bouton **\[Envoyer tout par mail]**, bouton **\[Impressions groupées]**, bouton **\[Validations groupées]**, bouton **\[Générer les factures]** et bouton **\[Générer les bons de livraison]**, puis une croix « × » qui annule la sélection (la touche Échap aussi).
 
 Les deux boutons de génération sont propres aux pièces qui précèdent la facture : la liste des bons de commande est la seule à proposer les deux, celle des bons de livraison ne proposant que la génération des factures.
 
-Il n'y a pas de dévalidation groupée pour les bons de commande, alors que la liste des factures en propose une.
+Il n'y a pas de dévalidation groupée pour les bons de commande.
 
 Selon les droits qui vous ont été attribués, certaines de ces commandes peuvent ne pas vous être proposées.
 

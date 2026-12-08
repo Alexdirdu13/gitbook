@@ -12,7 +12,7 @@
 * Pour numéroter automatiquement les matricules : activez « Numéroter automatiquement les matricules », indiquez le « Prochain numéro », puis bouton \[Enregistrer].
 {% endhint %}
 
-Cette option rassemble les paramètres du module pour la société gérée, et c'est ici que vous créez les périodes de saisie sur lesquelles tout le module travaille. Elle présente quatre rubriques, et un seul bouton **\[Enregistrer]** qui vaut pour l'ensemble de l'écran. Elle s'ouvre par Paramètres > Transfert paie > Configuration.
+Cette option rassemble les paramètres du module pour la société gérée, et c'est ici que vous créez les périodes de saisie sur lesquelles tout le module travaille. Elle est organisée en quatre [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche (« Arrêté des variables », « Numéro de sécurité sociale », « Périodes de saisie » et « Matricules des salariés »), et un seul bouton **\[Enregistrer]** qui vaut pour l'ensemble de l'écran. Elle s'ouvre par Paramètres > Transfert paie > Configuration.
 
 <figure><img src="../../.gitbook/assets/24-cm198.jpg" alt="Écran Configuration"><figcaption><p>Écran « Configuration » de la nouvelle interface</p></figcaption></figure>
 
@@ -22,11 +22,11 @@ Il n'y a pas de bouton de retour : pour quitter l'écran sans enregistrer, passe
 
 C'est la notion centrale du module : toute saisie, toute validation et toute édition portent sur une période de saisie, et rien ne peut être saisi tant qu'aucune période n'existe.
 
-Une période de saisie est un **mois** et une **année**, bornés par deux dates que le logiciel calcule lui-même à partir du **jour d'arrêté des variables de paie** de la première rubrique : elle commence le lendemain du jour d'arrêté du mois précédent et se termine le jour d'arrêté du mois considéré. Avec un jour d'arrêté au 31, elle correspond donc au mois entier, du premier au dernier jour ; c'est ce que présentent les autres écrans du module sous la forme « du 01/09/2026 au 30/09/2026 ».
+Une période de saisie est un **mois** et une **année**, bornés par deux dates que le logiciel calcule lui-même à partir du **jour d'arrêté des variables de paie** de la première section : elle commence le lendemain du jour d'arrêté du mois précédent et se termine le jour d'arrêté du mois considéré. Avec un jour d'arrêté au 31, elle correspond donc au mois entier, du premier au dernier jour ; c'est ce que présentent les autres écrans du module sous la forme « du 01/09/2026 au 30/09/2026 ».
 
 Les périodes ne se créent qu'ici, par le bouton **\[Générer des périodes]** décrit plus bas. Elles ne se modifient ni ne se suppriment depuis cet écran.
 
-## Rubrique « Jour d'arrêté des variables de paie »
+## Section « Arrêté des variables »
 
 | Champ                                                                                  | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                            |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -35,11 +35,11 @@ Les périodes ne se créent qu'ici, par le bouton **\[Générer des périodes]**
 
 Ce paramètre se fige dès qu'une saisie a été validée : l'interrupteur passe alors en lecture seule et son infobulle d'information disparaît. Réglez-le donc avant de commencer vos saisies.
 
-## Rubrique « Numéro de sécurité sociale »
+## Section « Numéro de sécurité sociale »
 
 **Activer le contrôle sur le numéro de sécurité sociale français** : interrupteur, activé par défaut. Il commande le contrôle du numéro de sécurité sociale porté sur la fiche d'un salarié. Désactivez-le si vous gérez des salariés dont le numéro n'est pas un numéro français.
 
-## Rubrique « Périodes de saisie »
+## Section « Périodes de saisie »
 
 <figure><img src="../../.gitbook/assets/24-cm198-03-bouton-generer-des-periodes.jpg" alt="Configuration, Bouton [Générer des périodes]"><figcaption><p>Bouton [Générer des périodes]</p></figcaption></figure>
 
@@ -73,9 +73,9 @@ bouton **\[Générer les périodes]**, en bas du tiroir : il lance la création.
 
 **Croix de fermeture**, dans l'en-tête du tiroir : elle le ferme sans rien créer. Le tiroir n'a pas de bouton \[Annuler].
 
-## Rubrique « Matricules des salariés »
+## Section « Matricules des salariés »
 
-Cette rubrique commande la façon dont les matricules sont attribués sur la fiche d'un salarié.
+Cette section commande la façon dont les matricules sont attribués sur la fiche d'un salarié.
 
 | Champ                                               | Ce qu'il faut savoir                                                                                                                                                                         |
 | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -86,4 +86,4 @@ Cette rubrique commande la façon dont les matricules sont attribués sur la fic
 
 bouton **\[Enregistrer]**
 
-Situé en bas à droite du panneau, il enregistre les quatre rubriques en une seule fois. La génération de périodes, elle, ne passe pas par ce bouton : elle est appliquée depuis son propre tiroir.
+Situé en bas à droite du panneau, il enregistre les quatre sections en une seule fois. La génération de périodes, elle, ne passe pas par ce bouton : elle est appliquée depuis son propre tiroir.

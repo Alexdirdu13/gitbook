@@ -98,7 +98,7 @@ Au survol d'une ligne apparaissent ses commandes, à droite de la ligne. Toutes 
 
 <figure><img src="../../.gitbook/assets/34-cm387-17-menu-autres-actions-entree-rechercher-les-regles.png" alt="Relevés bancaires, Rubrique « Menu « Autres actions », entrée « Rechercher les règles » »"><figcaption><p>Rubrique « Menu « Autres actions », entrée « Rechercher les règles » »</p></figcaption></figure>
 
-Tant qu'aucune ligne n'est sélectionnée, le bas de l'écran ne porte que les boutons \[Créer une règle] et \[Rapprochement facturation], et le menu à trois points « Autres actions », qui regroupe notamment « Rechercher les règles » (voir ci-dessous). Dès que vous sélectionnez une ligne, un bandeau de sélection remplace ces boutons : il indique « 1 ligne de relevé sélectionnée », propose « Tout désélectionner » et porte les boutons \[Supprimer], \[Extraire vers OCR], \[Modification groupée], \[Génération des écritures] et \[Rapprochement facturation]. Les boutons qui agissent sur une sélection ne sont donc visibles qu'une fois une ligne sélectionnée.
+Le bas de l'écran porte les boutons \[Créer une règle] et \[Rapprochement facturation], et le menu à trois points « Autres actions », qui regroupe notamment « Rechercher les règles » (voir ci-dessous). Dès que vous sélectionnez une ligne, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer ces boutons : elle indique « 1 ligne de relevé sélectionnée », porte les boutons \[Supprimer], \[Extraire vers OCR], \[Modification groupée], \[Génération des écritures] et \[Rapprochement facturation], puis une croix « × » qui annule la sélection (la touche Échap aussi). Les boutons qui agissent sur une sélection ne sont donc visibles qu'une fois une ligne sélectionnée.
 
 Chaque bouton est soumis à un droit : selon votre profil, vous n'en voyez qu'une partie.
 
@@ -150,7 +150,7 @@ Il arrive que certaines banques produisent des lignes d'un montant nul. Ces lign
 
 bouton **\[Modification groupée]**
 
-Ce bouton, qui se trouve dans le bandeau de sélection, reporte une même correction sur toutes les lignes que vous avez sélectionnées.
+Ce bouton, qui se trouve dans la barre de sélection, reporte une même correction sur toutes les lignes que vous avez sélectionnées.
 
 Le tiroir « Modification groupée des lignes » rappelle en tête le nombre de lignes sélectionnées et leur total, et vous prévient que « Les champs renseignés remplacent les valeurs existantes ; les champs laissés vides ne changent rien. ». Dans la rubrique « Reconnaissance des lignes », un encadré rouge indique, par exemple, « 1 ligne avec une règle. Règles, affectations et événements seront retirés de ces lignes à la validation si un compte de contrepartie est saisi. ». Les boutons « Afficher les lignes » et « Chercher une suggestion » figurent sous la carte de rappel.
 

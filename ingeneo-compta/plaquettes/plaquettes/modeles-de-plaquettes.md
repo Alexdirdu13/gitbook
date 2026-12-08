@@ -22,7 +22,7 @@ Le tiroir « Plaquettes et modèles » s'ouvre sur l'onglet « Plaquettes » ; c
 
 Les modèles livrés avec le logiciel portent par exemple les noms « Plaquette 2024 - Comptes annuels », « Plaquette 2024 - Comptes annuels - SCI » ou « Plaquette 2024 - Modèle Banque - Régime normal ».
 
-Le menu « Autres actions » d'un modèle fourni par l'éditeur ne propose que **Dupliquer** : ni « Modifier » ni « Supprimer ». Un clic sur une ligne ouvre la fiche du modèle (rubrique b).
+Le menu « Autres actions » d'un modèle fourni par l'éditeur propose **Dupliquer** et **Exporter** : ni « Modifier » ni « Supprimer ». Un clic sur une ligne ouvre la fiche du modèle (rubrique b).
 
 Le bouton **\[Vue]** (raccourci affiché : Ctrl+Maj+V) ouvre un menu. « COLONNES AFFICHÉES » propose, avec un champ « Rechercher une colonne » et un compteur (« 1 colonne affichée sur 8 »), les colonnes suivantes : Nom, Modèle éditeur, Dernière modification, Page de garde, Page de sommaire, Page de tête de chapitre, En-tête et Pied de page. Il n'existe pas de colonne pour la page de tête de sous-chapitre. Le lien « Rétablir les colonnes d'origine » revient à l'affichage initial ; bouton **\[Appliquer]** applique votre choix. Un bouton « Tout effacer » existe pour les pastilles de filtre, masqué tant qu'aucun filtre n'est posé.
 

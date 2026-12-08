@@ -59,7 +59,7 @@ Situé dans la barre du bas, à droite, hors du tableau, il ouvre une fiche vier
 
 ## Bouton \[Archiver]
 
-Il apparaît dans le bandeau de sélection, avec le bouton \[Supprimer], dès qu'au moins une ligne est sélectionnée : il archive en une fois tous les articles sélectionnés.
+Il apparaît dans la barre de sélection, avec le bouton \[Supprimer], dès qu'au moins une ligne est sélectionnée : il archive en une fois tous les articles sélectionnés.
 
 L'archivage vous permet de mettre de côté les articles que vous ne vendez plus, sans les supprimer : un article archivé n'est plus proposé dans les lignes de pièces commerciales, ni par l'autocomplétion du code, ni par la fenêtre de recherche. Il reste consultable dans cette liste en retenant le segment « Tous », au-dessus de la barre d'outils.
 
@@ -73,25 +73,40 @@ Tous les champs dynamiques créés dans le fichier des articles sont accessibles
 
 ## Bouton \[Supprimer]
 
-Il apparaît dans le bandeau de sélection, qui s'affiche au bas de l'écran dès qu'une ligne est sélectionnée (« 1 article sélectionnée », avec le lien « Tout désélectionner ») et remplace alors la barre où figure \[Créer un article]. Il supprime en une fois, après confirmation, tous les articles sélectionnés.
+Il apparaît dans la barre de sélection, qui s'affiche au-dessus du pied de l'écran dès qu'une ligne est sélectionnée (« 1 article sélectionnée », avec une croix « × » qui annule la sélection, comme la touche Échap) ; \[Créer un article] reste affiché dans le pied. Il supprime en une fois, après confirmation, tous les articles sélectionnés.
 
 Préférez l'archivage à la suppression pour un article que vous avez déjà employé dans vos pièces commerciales.
 
-## Rubrique « Informations générales »
+La fiche d'un article est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : une liste à gauche, une seule section affichée à la fois. Elle est répartie en deux groupes. Le groupe « Fiche » comprend « Informations générales », « Image » et « Historique ». Le groupe « Vente et achat » comprend « Prix », « Comptes de vente », « Comptes d'achat » et « Articles complémentaires ». Les sections « Options de facturation » et « En-cours et stocks » n'apparaissent que selon le paramétrage.
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm293-11-informations-generales.png" alt="Articles — fichier des articles, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-| Champ                        | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                            |
-| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Code article**          | Il doit être unique et peut compter jusqu'à 40 caractères. Il n'est plus modifiable une fois l'article créé.                                                                                                                                                                                                                                                                                    |
-| 2. **Libellé**               | Il peut contenir jusqu'à 1.024 caractères. C'est ce libellé qui est repris dans les pièces commerciales.                                                                                                                                                                                                                                                                                        |
-| 3. **Description**           | Facultative. Elle n'est pas reprise dans les pièces commerciales.                                                                                                                                                                                                                                                                                                                               |
-| 4. **Unité**                 | Facultative. C'est l'unité indicative de mesure des quantités de l'article ; le sélecteur propose les unités du fichier « Unités ».                                                                                                                                                                                                                                                             |
-| 5. **Famille**               | Facultative ou obligatoire selon votre paramétrage. Ce champ n'est présent que si vous avez activé la gestion des familles dans « Paramètres > Gestion commerciale > Articles ». Saisissez le libellé de la famille ou cliquez sur le pictogramme « Loupe » pour la rechercher.                                                                                                                 |
-| 6. **Article géré en stock** | <p>Interrupteur désactivé par défaut. Activé, l'article est suivi en stock : ses mouvements alimentent la rubrique « En-cours et stocks » décrite plus bas.<br><strong>Date de création</strong> et <strong>Créé par :</strong> renseignés par le logiciel, ils ne sont pas saisissables. Ils n'apparaissent qu'en modification : la fiche d'un article que vous créez ne les comporte pas.</p> |
-| **Fichier image**            | Vous pouvez associer une image à l'article : cliquez sur le bouton \[Lier un document] pour la sélectionner. Tant qu'aucune image n'est chargée, le logiciel affiche « Aucune image chargée pour cet article. » et, à côté du bouton, « Aucune image ».                                                                                                                                         |
+| Champ                        | Ce qu'il faut savoir                                                                                                                                                                                                                                                            |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Code article**          | Il doit être unique et peut compter jusqu'à 40 caractères. Il n'est plus modifiable une fois l'article créé.                                                                                                                                                                    |
+| 2. **Libellé**               | Il peut contenir jusqu'à 1.024 caractères. C'est ce libellé qui est repris dans les pièces commerciales.                                                                                                                                                                        |
+| 3. **Description**           | Facultative. Elle n'est pas reprise dans les pièces commerciales.                                                                                                                                                                                                               |
+| 4. **Unité**                 | Facultative. C'est l'unité indicative de mesure des quantités de l'article ; le sélecteur propose les unités du fichier « Unités ».                                                                                                                                             |
+| 5. **Famille**               | Facultative ou obligatoire selon votre paramétrage. Ce champ n'est présent que si vous avez activé la gestion des familles dans « Paramètres > Gestion commerciale > Articles ». Saisissez le libellé de la famille ou cliquez sur le pictogramme « Loupe » pour la rechercher. |
+| 6. **Article géré en stock** | Interrupteur désactivé par défaut. Activé, l'article est suivi en stock : ses mouvements alimentent la section « En-cours et stocks » décrite plus bas.                                                                                                                         |
 
-## Rubrique « Prix »
+## Section « Image »
+
+Cette section, dont le résumé est « Photo de l'article », accueille l'image de l'article. Les formats acceptés sont JPG et PNG, et l'image est recadrée avant d'être enregistrée avec l'article.
+
+| Champ             | Ce qu'il faut savoir                                                                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Fichier image** | Vous pouvez associer une image à l'article : cliquez sur le bouton \[Lier un document] pour la sélectionner. Tant qu'aucune image n'est chargée, le logiciel affiche « Aucune image chargée pour cet article. » et, à côté du bouton, « Aucune image ». |
+
+## Section « Historique »
+
+Cette section, dont le résumé est « Création, archivage », présente en lecture seule la **Date de création** de la fiche et le nom de l'utilisateur qui l'a créée (**Créé par**). Ces informations sont renseignées par le logiciel et ne sont pas saisissables.
+
+## Section « Prix »
+
+Cette section a pour résumé « Achat, vente, catalogues ».
 
 <figure><img src="../../.gitbook/assets/18-cm293-12-prix.png" alt="Articles — fichier des articles, Rubrique « Prix »"><figcaption><p>Rubrique « Prix »</p></figcaption></figure>
 
@@ -111,7 +126,9 @@ Préférez l'archivage à la suppression pour un article que vous avez déjà em
 | 10. **Prix de vente TTC**                                  | <p>Il est calculé par le logiciel et n'est pas saisissable.<br>Le bouton « Supprimer du catalogue » retire l'article du catalogue de l'onglet en cours.</p>                                                                                                                                                                                                                                                                                                                                                                                                      |
 | 11. **Montant de l'éco-contribution**                      | Il est repris dans les lignes de pièces commerciales portant cet article.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-## Rubrique « Option de facturation »
+## Section « Option de facturation »
+
+Cette section n'apparaît que selon le paramétrage.
 
 <figure><img src="../../.gitbook/assets/18-cm293-13-option-de-facturation.png" alt="Articles — fichier des articles, Rubrique « Option de facturation »"><figcaption><p>Rubrique « Option de facturation »</p></figcaption></figure>
 
@@ -122,7 +139,9 @@ Préférez l'archivage à la suppression pour un article que vous avez déjà em
 | 3. **% maximal de remise**                                                     | Le taux de remise le plus élevé que l'on puisse saisir sur une ligne portant cet article. Le libellé de ce champ est affiché à sa droite, sans deux-points.                                                                                                                                                                                                                                                                                                     |
 | 4. **Saisie d'une période d'effet**                                            | Interrupteur désactivé par défaut. Activé, vous pourrez saisir une date de début d'effet et une date de fin d'effet pour chaque ligne d'article dans les pièces commerciales ; ces dates seront reprises dans les écritures. Cette option ne modifie rien dans la fiche article elle-même : son effet ne se voit que dans les pièces commerciales.                                                                                                              |
 
-## Rubrique « Numéros de comptes de vente en fonction du régime de TVA »
+## Section « Comptes de vente »
+
+Cette section a pour résumé « Par régime de TVA ».
 
 <figure><img src="../../.gitbook/assets/18-cm293-14-numeros-de-comptes-de-vente-en-fonction-du-regime-.png" alt="Articles — fichier des articles, Rubrique « Numéros de comptes de vente en fonction du régime de TVA »"><figcaption><p>Rubrique « Numéros de comptes de vente en fonction du régime de TVA »</p></figcaption></figure>
 
@@ -130,13 +149,15 @@ Le logiciel affiche une ligne par régime de TVA du fichier « Régimes de TVA �
 
 Si vous avez demandé la génération des écritures de vente dans le panneau « Paramètres » : « Paramètres > Gestion commerciale > Connexion comptabilité », ces comptes deviennent obligatoires : à l'enregistrement, le logiciel refuse la fiche et affiche « Les comptes de ventes sont obligatoires compte tenu de vos paramétrages ».
 
-## Rubrique « Numéros de comptes d'achat en fonction du régime de TVA »
+## Section « Comptes d'achat »
+
+Cette section a pour résumé « Par régime de TVA ».
 
 <figure><img src="../../.gitbook/assets/18-cm293-15-numeros-de-comptes-d-achat-en-fonction-du-regime-d.png" alt="Articles — fichier des articles, Rubrique « Numéros de comptes d&#x27;achat en fonction du régime de TVA »"><figcaption><p>Rubrique « Numéros de comptes d'achat en fonction du régime de TVA »</p></figcaption></figure>
 
 Même principe pour les achats : une ligne par régime de TVA, dans laquelle vous indiquez le compte d'achat à employer pour cet article, avec la même loupe de recherche et le même pictogramme de création de compte.
 
-## Rubrique « Articles complémentaires »
+## Section « Articles complémentaires »
 
 <figure><img src="../../.gitbook/assets/18-cm293-16-articles-complementaires.png" alt="Articles — fichier des articles, Rubrique « Articles complémentaires »"><figcaption><p>Rubrique « Articles complémentaires »</p></figcaption></figure>
 
@@ -146,11 +167,11 @@ Le bouton « Nouvel article » ajoute une ligne de saisie, dans laquelle vous in
 
 Le bouton « Supprimer les lignes » retire de la liste les lignes que vous avez cochées.
 
-## Rubrique « En-cours et stocks »
+## Section « En-cours et stocks »
 
 <figure><img src="../../.gitbook/assets/18-cm293-17-en-cours-et-stocks.png" alt="Articles — fichier des articles, Rubrique « En-cours et stocks »"><figcaption><p>Rubrique « En-cours et stocks »</p></figcaption></figure>
 
-Cette rubrique affiche, en lecture seule, les opérations commerciales en cours sur l'article ainsi que son stock s'il est géré en stock : valeur du stock, valeur unitaire, quantité en stock, stock théorique, quantités en commande client et fournisseur, quantités livrées ou reçues non facturées, quantités facturées client et fournisseur.
+Cette section affiche, en lecture seule, les opérations commerciales en cours sur l'article ainsi que son stock s'il est géré en stock : valeur du stock, valeur unitaire, quantité en stock, stock théorique, quantités en commande client et fournisseur, quantités livrées ou reçues non facturées, quantités facturées client et fournisseur.
 
 Ces informations sont calculées par le logiciel ; elles restent vides pour un article qui n'est pas géré en stock et qui n'a pas encore été employé.
 
@@ -158,7 +179,7 @@ Ces informations sont calculées par le logiciel ; elles restent vides pour un a
 
 <figure><img src="../../.gitbook/assets/18-cm293-18-bouton-enregistrer-enregistrer.png" alt="Articles — fichier des articles, Bouton [Enregistrer]"><figcaption><p>Bouton [Enregistrer]</p></figcaption></figure>
 
-Il enregistre la fiche et vous ramène à la liste des articles.
+Il enregistre la fiche et vous ramène à la liste des articles. La barre commune du bas de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé.
 
 Si aucun régime de TVA n'est indiqué comme régime par défaut, le logiciel refuse l'enregistrement et affiche « Vous devez définir un régime de TVA par défaut dans le menu Fichiers > Régimes de TVA » (message cité tel qu'il est écrit : le fichier des régimes de TVA se trouve désormais dans « Paramètres > Données > Dossier et comptabilité > Régimes de TVA »).
 

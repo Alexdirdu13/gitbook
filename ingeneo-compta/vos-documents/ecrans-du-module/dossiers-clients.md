@@ -113,7 +113,7 @@ Pour désigner un document, cliquez sur sa ligne : elle se colore et le bandeau 
 
 Au-dessus du tableau, la barre de la liste porte, de gauche à droite : la zone « Rechercher un document… » (rubrique d), le bouton bouton **\[Filtres]** (rubrique i), un rappel des raccourcis clavier (« / recherche », « Ctrl + Maj + F filtres », « Ctrl + Maj + V vue »), puis, à droite, le bouton bouton **\[Vue]** (rubrique h) et le bouton bouton **\[Exporter]**. \[Exporter] ouvre un menu qui porte l'édition de la liste — aperçu, impression, export Excel ou PDF, envoi de la liste par e-mail — et rappelle le nombre de documents de la liste affichée ; ses entrées n'ont pas été actionnées.
 
-Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place de la barre habituelle. À gauche, il indique le nombre de documents sélectionnés — l'écran affiche « 1 document sélectionnée » pour un seul — et propose le lien « Tout désélectionner ». À droite, il porte les boutons bouton **\[Supprimer]**, bouton **\[Déplacer]**, bouton **\[Dupliquer]**, bouton **\[Envoyer par mail]**, bouton **\[Ajouter à la sélection]**, bouton **\[Transférer]** et bouton **\[Extraire]**. Le bandeau n'est pas affiché tant qu'aucune ligne n'est sélectionnée.
+Dès qu'une ligne est sélectionnée, un bandeau apparaît au-dessus du pied de l'écran, dont la barre habituelle reste affichée. À gauche, il indique le nombre de documents sélectionnés — l'écran affiche « 1 document sélectionnée » pour un seul —, puis une croix « × » qui annule la sélection (la touche Échap aussi). À droite, il porte les boutons bouton **\[Supprimer]**, bouton **\[Déplacer]**, bouton **\[Dupliquer]**, bouton **\[Envoyer par mail]**, bouton **\[Ajouter à la sélection]**, bouton **\[Transférer]** et bouton **\[Extraire]**. Le bandeau n'est pas affiché tant qu'aucune ligne n'est sélectionnée.
 
 Ces commandes portent sur les documents sélectionnés. Le bandeau a été vu avec une seule ligne sélectionnée : l'écran n'a pas été observé avec plusieurs lignes.
 
@@ -135,7 +135,7 @@ Chaque ligne porte, en dernière colonne, des commandes qui n'agissent que sur l
 
 « Punaise » (Ajouter à la sélection) : épingle le document dans le menu « Sélection ». Une fois le document épinglé, le pictogramme change d'aspect et son infobulle devient « Supprimer de la sélection » : cliquez-le de nouveau pour retirer le document de votre sélection.
 
-« Trois points » (Autres actions) : ouvre un menu qui propose « Déplacer », « Dupliquer » et « Supprimer ».
+« Trois points » (Autres actions) : ouvre un menu qui propose « Déplacer », « Dupliquer », « Transférer » et « Supprimer ».
 
 La suppression d'un document est définitive : il n'est pas placé dans une corbeille.
 
@@ -163,6 +163,6 @@ bouton **\[Filtrer]** applique vos critères et bouton **\[Vider les filtres]** 
 
 Le pied de page, sous la liste, porte à droite bouton **\[Ouvrir le dépôt]** — son infobulle indique « Déposer des fichiers dans le dossier sélectionné » : sélectionnez d'abord le répertoire où vous voulez déposer — et un bouton ⋮, auquel l'écran associe l'entrée « Extraire le dossier ». Les effets de ces deux commandes n'ont pas été observés.
 
-La barre de boutons qui portait \[Transférer], \[Extraire] et \[Supprimer] a laissé la place au bandeau de sélection décrit à la rubrique f : ces trois commandes s'y trouvent désormais, avec bouton **\[Transférer]** qui transfère les documents sélectionnés.
+La barre de boutons qui portait \[Transférer], \[Extraire] et \[Supprimer] est complétée par le bandeau de sélection décrit à la rubrique f : ces trois commandes s'y trouvent désormais, avec bouton **\[Transférer]** qui transfère les documents sélectionnés.
 
 Un point à connaître : dans l'onglet « Thématique », la liste se vide et bouton **\[Ouvrir le dépôt]** disparaît du pied de page, où il ne reste que le bouton ⋮.

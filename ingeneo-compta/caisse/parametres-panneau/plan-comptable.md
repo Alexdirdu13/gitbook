@@ -9,7 +9,7 @@
 
 * Pour créer un compte : bouton \[Créer un compte], renseignez « Numéro » et « Intitulé », puis bouton \[Enregistrer].
 * Pour partir d'un plan type : bouton \[Charger un modèle] ; vos comptes existants sont conservés.
-* Pour modifier plusieurs comptes d'un coup : sélectionnez-les, puis bouton \[Modifications en série].
+* Pour modifier plusieurs comptes d'un coup : bouton \[Modifications en série], ou « Modification groupée » sur les comptes sélectionnés.
 {% endhint %}
 
 Cette option permet d'administrer les comptes généraux du plan comptable.
@@ -31,7 +31,7 @@ Trois critères sont proposés au-dessus de la liste :
 | **N° de compte** | Saisissez tout ou partie d'un numéro. Le logiciel retient tous les comptes qui contiennent la suite de caractères indiquée : « 411 » ramène donc aussi le compte 641100000. |
 | **Cycle**        | Si vous avez défini des cycles de révision, cette liste vous permet de ne retenir que les comptes rattachés à l'un d'eux. Le choix « Tous » n'écarte aucun compte.          |
 
-Un troisième critère, présenté sans libellé sous la forme de trois boutons, restreint la liste selon l'activité des comptes : « Tous les comptes », proposé par défaut, « Comptes mouvementés » ou « Comptes non mouvementés ».
+Deux groupes de boutons, placés au-dessus de la liste et munis chacun d'un compteur, complètent ces critères. Ils remplacent le menu « Filtres spéciaux ». Le groupe « Comptes » restreint la liste selon l'activité des comptes : « Tous », « Mouvementés » ou « Non mouvementés ». Le groupe « Utilisation » la restreint selon l'état du compte : « Tous », « Utilisables » ou « En réserve ».
 
 La liste présente aussi une barre de recherche, bouton **\[Filtres]**, bouton **\[Vue]**. Leur fonctionnement, commun à toutes les listes, est décrit dans la page commune « Les listes ».
 
@@ -41,29 +41,31 @@ Les colonnes de cette liste vous appartiennent : le choix des colonnes affichée
 
 Sur chaque ligne, vous disposez de trois commandes : « Modifier », « Supprimer » et « Dupliquer ». En bas de la liste, le pagineur vous permet de vous déplacer de page en page, d'aller directement à la première ou à la dernière, ou de saisir un numéro de page ; le nombre total de pages est affiché à sa droite.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un compte est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md). La liste de gauche propose, dans l'ordre : « Informations générales », « Propriétés », « Accélérateur de saisie », « TVA », « Options du compte » et « Soldes ». Une ligne d'en-tête rappelle le numéro et l'intitulé du compte, ainsi que « créé le … par … ».
 
 <figure><img src="../../.gitbook/assets/31-cm413-12-informations-generales.png" alt="Plan comptable, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/31-cm413-13-informations-generales.png" alt="Plan comptable, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-| Champ                             | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                  |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Numéro**                     | Le numéro de compte doit être unique et n'est plus modifiable après création du compte. En création, une loupe vous permet de le rechercher dans le référentiel comptable, et un pictogramme d'information rappelle la règle de composition : « Les caractères autorisés sont les lettres majuscules et les chiffres. Le numéro doit commencer par 3 chiffres. »                      |
-| 2. **Type de compte**             | Un compte peut être collectif ou standard. Ce choix n'est plus modifiable après création : la liste apparaît alors grisée.                                                                                                                                                                                                                                                            |
-| 3. **Intitulé**                   | Ce champ pourra être automatiquement repris dans les libellés d'écritures et est modifiable à tout moment.                                                                                                                                                                                                                                                                            |
-| 4. **Intitulé 2**                 | Il vous permet de compléter la désignation du compte.                                                                                                                                                                                                                                                                                                                                 |
-| 5. **Nature**                     | La nature du compte est déterminée par le logiciel et n'est pas saisissable.                                                                                                                                                                                                                                                                                                          |
-| 6. **Description du référentiel** | Ce champ n'existe qu'en création. Il n'est pas saisissable et vous restitue la description du compte dans le référentiel comptable.                                                                                                                                                                                                                                                   |
-| 7. **Observations**               | <p>Ce champ libre vous permet de noter ce que vous voulez sur le compte.<br>Enfin, la fiche vous rappelle qui a créé le compte et qui l'a modifié pour la dernière fois, avec les dates correspondantes. Ces informations ne sont pas saisissables, et n'apparaissent que lorsqu'elles sont connues : un compte jamais modifié depuis sa création n'affiche pas la seconde ligne.</p> |
-| **Compte collectif**              | Un compte collectif regroupe des comptes auxiliaires qui lui sont rattachés et doivent obligatoirement être renseignés lors de la saisie.                                                                                                                                                                                                                                             |
-| **Compte standard**               | Un compte standard admet la saisie sans compte auxiliaire.                                                                                                                                                                                                                                                                                                                            |
+| Champ                             | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                             |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Numéro**                     | Le numéro de compte doit être unique et n'est plus modifiable après création du compte. En création, une loupe vous permet de le rechercher dans le référentiel comptable, et un pictogramme d'information rappelle la règle de composition : « Les caractères autorisés sont les lettres majuscules et les chiffres. Le numéro doit commencer par 3 chiffres. » |
+| 2. **Type de compte**             | Un compte peut être collectif ou standard. Ce choix n'est plus modifiable après création : la liste apparaît alors grisée.                                                                                                                                                                                                                                       |
+| 3. **Intitulé**                   | Ce champ pourra être automatiquement repris dans les libellés d'écritures et est modifiable à tout moment.                                                                                                                                                                                                                                                       |
+| 4. **Intitulé 2**                 | Il vous permet de compléter la désignation du compte.                                                                                                                                                                                                                                                                                                            |
+| 5. **Nature**                     | La nature du compte est déterminée par le logiciel et n'est pas saisissable.                                                                                                                                                                                                                                                                                     |
+| 6. **Description du référentiel** | Ce champ n'existe qu'en création. Il n'est pas saisissable et vous restitue la description du compte dans le référentiel comptable.                                                                                                                                                                                                                              |
+| 7. **Observations**               | <p>Ce champ libre vous permet de noter ce que vous voulez sur le compte.<br>Enfin, l'en-tête de la fiche vous rappelle qui a créé le compte, avec la date de création. Cette information n'est pas saisissable.</p>                                                                                                                                              |
+| **Compte collectif**              | Un compte collectif regroupe des comptes auxiliaires qui lui sont rattachés et doivent obligatoirement être renseignés lors de la saisie.                                                                                                                                                                                                                        |
+| **Compte standard**               | Un compte standard admet la saisie sans compte auxiliaire.                                                                                                                                                                                                                                                                                                       |
 
-## Rubrique « TVA »
+## Section « TVA »
 
 <figure><img src="../../.gitbook/assets/31-cm413-14-tva.png" alt="Plan comptable, Rubrique « TVA »"><figcaption><p>Rubrique « TVA »</p></figcaption></figure>
 
-Cette rubrique ne concerne que les comptes standards : elle n'est pas présentée pour un compte collectif.
+Cette section ne concerne que les comptes standards : elle n'est pas présentée pour un compte collectif.
 
 | Champ                  | Ce qu'il faut savoir                                                                                                                                                                                                                                                     |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -74,21 +76,29 @@ Cette rubrique ne concerne que les comptes standards : elle n'est pas présenté
 | **N° de compte**       | Choisissez parmi les comptes de TVA celui qui devra être repris dans l'écriture.                                                                                                                                                                                         |
 | **Intitulé**           | L'intitulé du compte de TVA que vous venez de choisir. Il n'est pas saisissable.                                                                                                                                                                                         |
 
-## Rubrique « Devises »
+## Section « Propriétés »
 
-**Autoriser la saisie en devises** : cette option détermine si les écritures portées sur ce compte peuvent être saisies dans une autre monnaie que celle du dossier.
+Elle règle le comportement du compte en saisie et en restitution. Sous l'intertitre « Sens et comportement en saisie » : **Sens par défaut** (Débit ou Crédit), **Lettrable**, **Saisie d'une période d'effet** et **Compte utilisable** (si vous indiquez « Non », plus aucune écriture ne peut être enregistrée avec ce numéro de compte). Sous l'intertitre « Restitution et échanges » : **Détail en réouverture**, **Centraliser dans le grand-livre** et **Envoi systématique en demande info client**.
 
-## Rubrique « Soldes »
+## Section « Accélérateur de saisie »
 
-Cette rubrique est une restitution : aucun de ses champs n'est saisissable. Elle vous présente le « Solde à date », le « Solde n-1 », l'« Ecart n vs n-1 » et le « Solde n-2 » d'une part, le caractère « Mouvementé en n-1 » et l'« Ecart n-1 vs n-2 » d'autre part.
+Sous l'intertitre « Contrepartie », le champ **Contrepartie**. Sous l'intertitre « TVA par défaut » : **Code TVA** (à renseigner pour générer automatiquement une ligne de TVA), **Taux de TVA** et **N° de compte**.
 
-Les rubriques « Devises » et « Soldes » ne sont présentées ni pour un compte collectif, ni pendant la création d'un compte : un compte qui n'existe pas encore n'a pas de solde.
+## Section « Options du compte »
+
+Elle regroupe, sous des intertitres, des réglages qui avaient chacun leur rubrique. Sous « Analytique », **Gérer ce compte analytiquement** : cochez les axes utilisés par le compte, puis choisissez une ventilation type pour chacun. Sous « Devises », **Autoriser la saisie en devises** : cette option détermine si les écritures portées sur ce compte peuvent être saisies dans une autre monnaie que celle du dossier.
+
+## Section « Soldes »
+
+Cette section est une restitution : aucun de ses champs n'est saisissable. Un tableau présente, pour l'exercice en cours (N), l'exercice N−1 et l'exercice N−2, le « Solde », l'« Écart » et l'indication « Mouvementé ». Les écarts sont calculés par rapport à l'exercice précédent.
+
+La section « Soldes » n'est pas présentée pendant la création d'un compte : un compte qui n'existe pas encore n'a pas de solde.
 
 ## Bouton \[Créer un compte]
 
 <figure><img src="../../.gitbook/assets/31-cm413-11-bouton-creer-un-compte-creer-un-compte.png" alt="Plan comptable, Bouton [Créer un compte]"><figcaption><p>Bouton [Créer un compte]</p></figcaption></figure>
 
-Il ouvre une fiche vierge, limitée aux rubriques « Informations générales » et « TVA ».
+Il ouvre une fiche vierge, organisée en sections.
 
 ## Bouton \[Charger un modèle]
 
@@ -134,7 +144,7 @@ Il enregistre la fiche du compte.
 
 Il vous ramène à la liste des comptes sans enregistrer les modifications que vous auriez faites dans la fiche.
 
-Selon le paramétrage de votre dossier, la fiche d'un compte peut présenter des rubriques supplémentaires. Certains boutons peuvent également ne pas vous être proposés : leur affichage dépend des droits attachés à votre profil.
+Selon le paramétrage de votre dossier, la fiche d'un compte peut présenter des sections supplémentaires. Certains boutons peuvent également ne pas vous être proposés : leur affichage dépend des droits attachés à votre profil.
 
 ## Autres vues de l'écran
 

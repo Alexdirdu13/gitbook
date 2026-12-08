@@ -75,9 +75,11 @@ Il supprime les modèles dont vous avez coché la case en début de ligne.
 
 <figure><img src="../../.gitbook/assets/6-cm61302-14-les-champs-dynamiques.png" alt="E-mails, Rubrique « Les champs dynamiques »"><figcaption><p>Rubrique « Les champs dynamiques »</p></figcaption></figure>
 
-La fiche est la même en création et en modification. Les libellés suivis d'un astérisque rouge sont obligatoires. Elle se compose de deux rubriques, « Informations générales » puis « Documents ».
+La fiche est la même en création et en modification. Les libellés suivis d'un astérisque rouge sont obligatoires. Elle remplace la liste dans le panneau et se compose de trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (libellé, type, utilisation), « Objet et message » (objet, corps de l'e-mail) puis « Documents » (pièces jointes).
 
-**Rubrique « Informations générales »**
+**Sections « Informations générales » et « Objet et message »**
+
+Le libellé, le type, le texte modifiable lors de l'utilisation et l'e-mail par défaut relèvent de « Informations générales » ; l'objet et le corps de l'e-mail relèvent de « Objet et message ».
 
 | Champ                                                                                  | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -95,7 +97,7 @@ Les deux derniers bandeaux emploient les mêmes libellés — « Nom du contact 
 
 Le corps du message dispose du même mécanisme sous un autre nom : le bouton « Insérer des champs » de la barre d'outils de l'éditeur.
 
-**Rubrique « Documents »**
+**Section « Documents »**
 
 Vous joignez ici les documents qui accompagneront les envois faits avec ce modèle. La grille en présente la **Description**, le **Nom du fichier**, la **Date** et le nom de celui qui l'a déposé (**Créé par**) ; tant qu'aucun document n'est joint, elle affiche « Liste vide ».
 

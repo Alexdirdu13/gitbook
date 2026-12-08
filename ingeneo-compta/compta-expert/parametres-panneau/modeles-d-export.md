@@ -8,7 +8,7 @@
 **En bref** — Cet écran permet de gérer les modèles d'export de données livrés par l'éditeur et de créer les vôtres, en décrivant le format du fichier à produire.
 
 * Pour récupérer les modèles de l'éditeur : bouton \[Charger les nouveaux modèles].
-* Pour créer votre modèle : bouton \[Nouveau], renseignez les rubriques de la fiche, puis enregistrez.
+* Pour créer votre modèle : bouton \[Nouveau], renseignez les sections de la fiche, puis enregistrez.
 * Pour copier vos modèles dans d'autres sociétés : bouton \[Exporter].
 {% endhint %}
 
@@ -54,9 +54,11 @@ bouton **\[Supprimer]**
 
 Supprime les modèles que vous avez cochés dans la liste.
 
-La fiche d'un modèle présente trois rubriques dans cet ordre : « Informations générales », « Gestion des comptes auxiliaires et collectifs » et « Données du modèle ». La deuxième ne vous est pas proposée pour le type **Comptes**, où la fiche n'en compte donc que deux. La fiche est longue : vous la parcourez avec la barre de défilement. Elle se termine par les boutons bouton **\[Enregistrer]**, qui enregistre le modèle, et bouton **\[Retour]**, qui vous ramène à la liste sans rien enregistrer.
+La fiche d'un modèle remplace la liste dans le panneau. Elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois : « Informations générales » (sens, type, nom), « Format du fichier » (séparation, dates, lignes), « Montants » (décimales, débit et crédit, devises), « Comptes de tiers » (auxiliaires et collectifs) et « Données du modèle » (colonnes et positions). La section « Comptes de tiers » ne vous est pas proposée pour le type **Comptes**. Les sections « Numéros de compte » et « Journaux » n'apparaissent pas pour tous les types de modèle. Le bouton **\[Enregistrer]**, dans la barre du bas, enregistre le modèle ; la flèche « ‹ » en haut à gauche du panneau vous ramène à la liste.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales », « Format du fichier » et « Montants »
+
+Le tableau ci-dessous décrit les champs de ces trois sections. « Informations générales » porte le type de fichier, le libellé et la description. « Format du fichier » porte le type de séparation, le séparateur, le caractère d'encadrement, le format des dates, le format du fichier d'export et l'option « Afficher un en-tête ». « Montants » porte le séparateur des décimales, le nombre de décimales et les champs « Débit et crédit … dans un seul champ ».
 
 <figure><img src="../../.gitbook/assets/6-cm31-11-rubrique-informations-generales.png" alt="Modèles d&#x27;export, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -83,19 +85,19 @@ Le premier champ commande tous les autres : selon la nature des données que vou
 | **Séparateur de champs**                                                             | Les champs n'ont plus de longueur imposée — il n'y a plus d'espaces inutilisés — mais ils doivent tous être séparés par un caractère facilement identifiable.                                                                                                                                                                                   |
 | <p><strong>Format du fichier d'export</strong><br><em>Obligatoire</em></p>           | Choisissez **.txt** ou **.csv**, ce dernier étant directement exploitable dans un tableur.                                                                                                                                                                                                                                                      |
 | **Afficher un en-tête**                                                              | Répondez « Oui » pour que le fichier généré comporte une première ligne d'en-tête contenant, dans le même ordre, les libellés de tous les champs présents dans le fichier.                                                                                                                                                                      |
-| **Fichier FEC**                                                                      | Proposé pour le seul type **Ecritures**. Répondez « Oui » si le fichier produit doit respecter la norme du fichier des écritures comptables. Certains champs devront alors obligatoirement faire partie de l'export : dans la rubrique « Données du modèle », ils sont marqués d'un astérisque à droite de leur nom.                            |
+| **Fichier FEC**                                                                      | Proposé pour le seul type **Ecritures**. Répondez « Oui » si le fichier produit doit respecter la norme du fichier des écritures comptables. Certains champs devront alors obligatoirement faire partie de l'export : dans la section « Données du modèle », ils sont marqués d'un astérisque à droite de leur nom.                             |
 | **Supprimer les caractères '0' terminaux des comptes auxiliaires**                   | Proposé pour le seul type **Ecritures**. Répondez « Oui » si le logiciel destinataire attend les comptes auxiliaires sans leurs zéros de fin.                                                                                                                                                                                                   |
 
-## Rubrique « Gestion des comptes auxiliaires et collectifs »
+## Section « Comptes de tiers »
 
-Le logiciel gère les comptes auxiliaires dans un fichier distinct des comptes généraux : dans une écriture concernant un tiers, il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire. La rubrique rappelle ce principe à l'écran, puis vous pose une seule question.
+Cette section s'appelait « Gestion des comptes auxiliaires et collectifs » avant la refonte. Le logiciel gère les comptes auxiliaires dans un fichier distinct des comptes généraux : dans une écriture concernant un tiers, il gère le numéro de compte général — le compte collectif — et le numéro de compte auxiliaire. La section rappelle ce principe à l'écran, puis vous pose une seule question.
 
-| Champ                                                              | Ce qu'il faut savoir                                                                                                              |
-| ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| **Les écritures exportées sont-elles gérées de la même manière ?** | Pour le type **Ecritures**. Répondez « Oui » si le fichier attendu distingue lui aussi les deux comptes.                          |
-| **Les comptes exportés sont-ils gérés de la même manière ?**       | Même question, posée sous cette forme pour le type **Balance**. Pour le type **Comptes**, la rubrique entière n'est pas proposée. |
+| Champ                                                              | Ce qu'il faut savoir                                                                                                             |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| **Les écritures exportées sont-elles gérées de la même manière ?** | Pour le type **Ecritures**. Répondez « Oui » si le fichier attendu distingue lui aussi les deux comptes.                         |
+| **Les comptes exportés sont-ils gérés de la même manière ?**       | Même question, posée sous cette forme pour le type **Balance**. Pour le type **Comptes**, la section entière n'est pas proposée. |
 
-## Rubrique « Données du modèle »
+## Section « Données du modèle »
 
 <figure><img src="../../.gitbook/assets/6-cm31-13-rubrique-donnees-du-modele.png" alt="Modèles d&#x27;export, Rubrique « Rubrique « Données du modèle » »"><figcaption><p>Rubrique « Rubrique « Données du modèle » »</p></figcaption></figure>
 
@@ -105,7 +107,7 @@ La liste des données dépend du type de fichier : elle est longue pour le type 
 
 | Champ                     | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                              |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Champ Teogest**         | Le nom de la donnée. Cette colonne ne se saisit pas. Un astérisque à droite du nom signale une donnée obligatoire.                                                                                                                                                                                                                                                                |
+| **Champ Ingeneo Compta**  | Le nom de la donnée. Cette colonne ne se saisit pas. Un astérisque à droite du nom signale une donnée obligatoire.                                                                                                                                                                                                                                                                |
 | **Numéro de colonne**     | L'ordre de la donnée dans la ligne du fichier. Le logiciel la retrouvera grâce aux séparateurs.                                                                                                                                                                                                                                                                                   |
 | **Pos. du 1er caractère** | **Taille du champ :** la position du premier caractère de la donnée et sa longueur, en nombre de caractères. Ces deux colonnes ne se saisissent que si le type de séparation vaut **Caractères fixes** ; elles restent affichées mais grisées dans tous les autres cas, et notamment sur la fiche d'un modèle déjà enregistré, où le type de séparation ne vous est plus proposé. |
 | **Longueur maximale**     | La taille maximale gérée par le logiciel pour cette donnée. Cette colonne ne se saisit pas : elle vous sert de référence. Si vous indiquez une taille supérieure, vous ne pourrez pas enregistrer le modèle ; si la donnée est plus longue que la taille que vous avez indiquée, elle sera tronquée.                                                                              |

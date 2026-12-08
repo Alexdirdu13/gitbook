@@ -17,7 +17,7 @@ Cet écran s'ouvre depuis le panneau « Paramètres » : « Paramètres > Donné
 
 Les catalogues permettent d'affecter des prix de vente différents aux articles en fonction du contexte de la vente : nature du client, promotions, etc. Dans chaque fiche article, vous pouvez définir un prix pour chaque catalogue créé ; dans chaque fiche client, vous pouvez affecter un catalogue de prix par défaut.
 
-Cette option n'est utilisable que si les catalogues sont activés pour le dossier, par l'interrupteur **Gérer les catalogues** du panneau « Paramètres » : « Paramètres > Facturation > Articles », rubrique « Options de gestion des articles ».
+Cette option n'est utilisable que si les catalogues sont activés pour le dossier, par l'interrupteur **Gérer les catalogues** du panneau « Paramètres » : « Paramètres > Facturation > Articles », section « Catalogues et tarifs ».
 
 ## La liste des catalogues
 
@@ -35,7 +35,7 @@ Situé dans la barre du bas, à droite, hors du tableau, il ouvre une fiche vier
 
 bouton **\[Supprimer]**
 
-Il apparaît dans le bandeau de sélection, qui s'affiche au bas de l'écran dès qu'une ligne est sélectionnée (avec le lien « Tout désélectionner ») et remplace alors la barre où figure \[Créer un catalogue]. Il supprime les catalogues sélectionnés : vérifiez votre sélection avant de l'utiliser.
+Il apparaît dans la barre de sélection, qui s'affiche au-dessus du pied de l'écran dès qu'une ligne est sélectionnée (avec une croix « × » qui annule la sélection, comme la touche Échap) ; \[Créer un catalogue] reste affiché dans le pied. Il supprime les catalogues sélectionnés : vérifiez votre sélection avant de l'utiliser.
 
 ## La fiche d'un catalogue
 

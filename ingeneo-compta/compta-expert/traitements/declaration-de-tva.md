@@ -50,7 +50,7 @@ Pour les comptes de TVA collectée, si vous êtes dans un régime sur les débit
 
 <figure><img src="../../.gitbook/assets/6-cm267-12-bouton-nouvelle-declaration.png" alt="Déclaration de TVA, Bouton [Nouvelle déclaration]"><figcaption><p>Bouton [Nouvelle déclaration]</p></figcaption></figure>
 
-La zone de gauche du panneau liste les déclarations sous forme de cartes, sans zone de filtre. En tête de la zone figurent le bouton « Nouvelle déclaration » et l'icône « Replier la liste ». Chaque carte porte un titre (par exemple « Année 2026 »), un badge d'état (par exemple « En cours ») et le type de déclaration (par exemple « Déclaration périodique (RSIPER) »), dont l'infobulle donne le libellé complet (par exemple « Déclaration périodique annuelle Décembre 2026 »).
+La zone de gauche du panneau liste les déclarations sous forme de cartes, sans zone de filtre. En tête de la zone figurent le bouton « Nouvelle déclaration » et l'icône « Replier la liste ». Chaque carte porte un titre (par exemple « Année 2026 »), un badge qui nomme l'étape du suivi où en est la déclaration (par exemple « Modification » ou « Validation ») et le type de déclaration (par exemple « Déclaration périodique (RSIPER) »), dont l'infobulle donne le libellé complet (par exemple « Déclaration périodique annuelle Décembre 2026 »).
 
 Le libellé que vous avez donné à la déclaration, ainsi que les bornes de la période qu'elle couvre, figurent dans le récapitulatif de la déclaration, décrit plus bas.
 
@@ -58,7 +58,7 @@ Chaque carte est un bouton : cliquez dessus pour ouvrir la déclaration correspo
 
 bouton **\[Nouvelle déclaration]**
 
-Ce bouton ouvre l'écran de création, où vous saisissez les données d'en-tête de la déclaration.
+Ce bouton ouvre l'écran de création, où vous saisissez les données d'en-tête de la déclaration. Le bloc « Type de déclaration » y présente les types possibles sous forme de vignettes ; la vignette « Déclaration périodique », placée en premier, est cochée d'office.
 
 ## Créer une déclaration : les données d'en-tête
 
@@ -98,7 +98,7 @@ i) les données relatives à la déclaration :
 * la date de dernière modification et le nom de l'utilisateur l'ayant opérée,
 * la date de validation,
 * la date de clôture,
-* la date de transmission au partenaire EDI (ces quatre éléments forment le bloc « Suivi », en quatre étapes : Modification, Validation, Clôture, Transmission).
+* la date de transmission au partenaire EDI (ces quatre éléments forment le bloc « Suivi », en quatre étapes : « Modification », « Validation », « Clôture » et « Transmise » ; après la dernière, la frise se termine par deux branches, « Confirmée » et « En erreur »).
 
 ii) les données relatives à chaque formulaire, dans le bloc « État des formulaires » :
 
@@ -117,7 +117,7 @@ Pour visualiser un formulaire, vous pouvez cliquer soit sur son entrée dans le 
 
 <figure><img src="../../.gitbook/assets/6-cm267-18-bouton-ajout-de-formulaires-annexes.png" alt="Déclaration de TVA, Bouton [Ajout de formulaires annexes]"><figcaption><p>Bouton [Ajout de formulaires annexes]</p></figcaption></figure>
 
-Les boutons d'action se répartissent entre le pied du panneau, à droite, qui porte les boutons \[Retour], \[Import contextuel global] et \[Valider la déclaration], ainsi qu'un menu ⋮ « Plus d'actions », et la page de synthèse elle-même, qui porte les boutons « Etats préparatoires », « Contrôle Cohérence », « Valider la déclaration », « Contrôle global », « Ajout de formulaires annexes », « Lancer l'édition » et « Import contextuel global », ainsi qu'un menu ⋮ « Plus d'actions ». La liste varie selon l'endroit où vous vous trouvez — zone d'information ou formulaire — et selon l'état de la déclaration : validée ou non, clôturée ou non.
+Les boutons d'action se répartissent entre le pied du panneau, à droite, qui porte les boutons \[Import contextuel global], \[Envoyer par mail] et \[Valider la déclaration], ainsi qu'un menu ⋮ « Plus d'actions », et la page de synthèse elle-même, qui porte les boutons « Etats préparatoires », « Contrôle Cohérence », « Valider la déclaration », « Contrôle global », « Ajout de formulaires annexes », « Lancer l'édition » et « Import contextuel global », ainsi qu'un menu ⋮ « Plus d'actions ». La liste varie selon l'endroit où vous vous trouvez — zone d'information ou formulaire — et selon l'état de la déclaration : validée ou non, clôturée ou non. Le bouton \[Envoyer par mail] envoie la déclaration en PDF par mail ; son infobulle précise que le nombre d'envois s'affiche sur la carte de la déclaration, et le détail au survol.
 
 L'espace de droite du panneau porte cinq onglets : « États prépa. » (infobulle « États préparatoires »), « Erreurs » (infobulle « Liste des erreurs »), « Modifications » (infobulle « Liste des modifications »), « Cellule » et « Formules ». Les deux derniers sont désactivés tant que vous n'êtes pas placé dans une case calculée d'un formulaire (« Placez-vous dans une case calculée du formulaire pour afficher son détail ») ou qu'aucun formulaire n'est ouvert (« Ouvrez un formulaire pour afficher ses formules »).
 

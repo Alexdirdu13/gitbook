@@ -22,7 +22,7 @@ La liste présente deux colonnes : **Libellé** et **Texte**. Elle est triée pa
 
 Au-dessus de la liste, la barre « Rechercher un commentaire… » permet de retrouver un commentaire type par saisie, et le bouton \[Filtres] de poser des critères sur les colonnes ; à l'extrémité droite, le bouton \[Vue] permet de gérer vos vues et de choisir les colonnes affichées, et le bouton \[Exporter] ouvre le menu d'édition de la liste. Le bouton \[Filtres] ouvre un menu « Filtrer » : vous y ajoutez un critère sur une colonne par « + Ajouter un critère sur… », puis le bouton \[Filtrer] applique les critères et le bouton \[Vider les filtres] les retire.
 
-Un clic sur une ligne la sélectionne. Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les commentaires de la page ou tous les commentaires. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place du bouton de création : il indique le nombre de commentaires sélectionnés et porte le bouton \[Supprimer].
+Un clic sur une ligne la sélectionne. Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les commentaires de la page ou tous les commentaires. Dès qu'une ligne est sélectionnée, une barre de sélection apparaît au-dessus du pied de l'écran, sans retirer le bouton de création : elle indique le nombre de commentaires sélectionnés, porte le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 En dernière colonne de chaque ligne, un pictogramme « Autres actions » (trois points) ouvre un menu à trois entrées : « Modifier », « Dupliquer » et « Supprimer ».
 
@@ -32,11 +32,11 @@ Situé en bas à droite de l'écran, il ouvre une fiche vierge pour créer un co
 
 bouton **\[Supprimer]**
 
-Il s'affiche dans le bandeau de sélection, en bas de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime les commentaires types sélectionnés.
+Il s'affiche dans la barre de sélection, au-dessus du pied de l'écran, dès qu'une ligne au moins est sélectionnée, et supprime les commentaires types sélectionnés.
 
 ## La fiche d'un commentaire type
 
-La fiche comporte une seule rubrique, « Informations générales », et deux champs, tous deux obligatoires. La fiche se termine par le bouton **\[Enregistrer]**, en bas à droite. Le bouton \[Retour] n'est plus affiché : pour revenir à la liste sans enregistrer, utilisez le chevron « Retour » à gauche de la barre d'onglets du panneau Paramètres.
+La fiche ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), « Informations générales » (résumé « Libellé, texte »), et deux champs, tous deux obligatoires. La fiche se termine par le bouton **\[Enregistrer]**, en bas à droite. Le bouton \[Retour] n'est plus affiché : pour revenir à la liste sans enregistrer, utilisez le chevron « Retour » à gauche de la barre d'onglets du panneau Paramètres.
 
 | Champ       | Ce qu'il faut savoir                                                                                               |
 | ----------- | ------------------------------------------------------------------------------------------------------------------ |

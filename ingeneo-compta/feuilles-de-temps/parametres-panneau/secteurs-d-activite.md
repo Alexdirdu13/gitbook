@@ -11,7 +11,7 @@
 * Pour supprimer des secteurs : sélectionnez-les dans la liste, puis bouton \[Supprimer].
 {% endhint %}
 
-Les secteurs d'activité vous permettent de classer vos clients selon leur métier. Une fois créé, un secteur d'activité est proposé dans la liste déroulante **Secteur d'activité** de la rubrique « Identification » de chaque fiche client ; tant qu'aucun secteur n'a été créé, cette liste ne propose que l'entrée « Sélectionnez ».
+Les secteurs d'activité vous permettent de classer vos clients selon leur métier. Une fois créé, un secteur d'activité est proposé dans la liste déroulante **Secteur d'activité** de la section « Activité » de chaque fiche client ; tant qu'aucun secteur n'a été créé, cette liste ne propose que l'entrée « Sélectionnez ».
 
 <figure><img src="../../.gitbook/assets/12-cm334.jpg" alt="Écran Secteurs d&#x27;activité"><figcaption><p>Écran « Secteurs d'activité » de la nouvelle interface</p></figcaption></figure>
 

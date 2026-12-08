@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Les groupes de travail décrivent les équipes du cabinet : des collaborateurs, chacun avec son poste, dont l'un est tête de groupe. Ils se rattachent ensuite à vos missions.
 
-* Pour créer un groupe : bouton \[Nouveau], saisissez le Libellé, puis ajoutez chaque membre par le bouton \[Nouvelle ligne].
+* Pour créer un groupe : bouton \[Nouveau], saisissez le Libellé, puis ajoutez chaque membre par le bouton \[Ajouter un collaborateur].
 * Pour valider le groupe : désignez une tête de groupe, puis bouton \[Enregistrer].
 {% endhint %}
 
@@ -35,7 +35,9 @@ Il supprime les groupes de travail que vous avez cochés dans la liste.
 
 Un groupe de travail rattaché à une mission ne peut pas être supprimé : le logiciel refuse et vous répond « _Le groupe de travail "…" ne peut pas être supprimé car il est liée à des missions._ ». Si vous en supprimez plusieurs à la fois, le logiciel s'arrête sur le premier groupe rattaché à une mission.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un groupe de travail est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, descriptif) et « Composition » (collaborateurs et postes).
 
 <figure><img src="../../.gitbook/assets/16-cm257-11-informations-generales.png" alt="Groupes de travail, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -44,13 +46,13 @@ Un groupe de travail rattaché à une mission ne peut pas être supprimé : le l
 | 1. **Libellé**    | Signalé par un astérisque. Il est limité à trente caractères, et deux groupes de travail ne peuvent pas porter le même. |
 | 2. **Descriptif** | Zone de texte libre.                                                                                                    |
 
-## Rubrique « Composition »
+## Section « Composition »
 
 <figure><img src="../../.gitbook/assets/16-cm257-12-composition.png" alt="Groupes de travail, Rubrique « Composition »"><figcaption><p>Rubrique « Composition »</p></figcaption></figure>
 
 C'est ici que vous désignez les membres du groupe. Le tableau comporte trois colonnes, **Collaborateur**, **Poste** et **Tête de groupe**, et affiche « Liste vide » tant qu'aucun membre n'y figure.
 
-bouton **\[Nouvelle ligne]**
+bouton **\[Ajouter un collaborateur]**
 
 Placé sous le tableau, il ouvre une ligne en saisie. Vous la validez par le pictogramme « Coche », ou vous l'abandonnez par le pictogramme dont l'infobulle indique « Annuler ».
 

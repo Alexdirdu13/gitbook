@@ -11,13 +11,15 @@
 * Pour valider vos modifications : bouton \[Enregistrer], seul bouton de l'écran.
 {% endhint %}
 
-Cette option regroupe des paramètres dont plusieurs modules du logiciel ont besoin pour fonctionner de concert : ce que vous modifiez ici vaut donc aussi bien pour le Budget que pour les autres modules de votre abonnement. Le logiciel affiche en tête de page la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
+Cette option regroupe des paramètres dont plusieurs modules du logiciel ont besoin pour fonctionner de concert : ce que vous modifiez ici vaut donc aussi bien pour le Budget que pour les autres modules de votre abonnement. Le logiciel affiche, en tête de la section « Devise et banque », la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
 
 <figure><img src="../../.gitbook/assets/13-cm205.jpg" alt="Écran Multimodules"><figcaption><p>Écran « Multimodules » de la nouvelle interface</p></figcaption></figure>
 
-L'écran se compose de deux rubriques et d'un seul bouton, en bas de page. Il ne comporte ni onglet, ni grille. Certaines questions n'apparaissent que selon la réponse donnée à celle qui les précède : le nombre de champs affichés varie donc d'un dossier à l'autre.
+Les six sections sont « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité » ; une seule est affichée à la fois. L'écran comporte un seul bouton, en bas de l'écran. Il ne comporte ni onglet, ni grille. Certaines questions n'apparaissent que selon la réponse donnée à celle qui les précède : le nombre de champs affichés varie donc d'un dossier à l'autre.
 
-## Rubrique « Paramètres - Informations relevant de plusieurs modules »
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
+
+Les champs ci-dessous se répartissent entre ces cinq sections.
 
 <figure><img src="../../.gitbook/assets/13-cm379-11-parametres-informations-relevant-de-plusieurs-modu.png" alt="Multimodules, Rubrique « Paramètres - Informations relevant de plusieurs modules »"><figcaption><p>Rubrique « Paramètres - Informations relevant de plusieurs modules »</p></figcaption></figure>
 
@@ -37,11 +39,13 @@ L'écran se compose de deux rubriques et d'un seul bouton, en bas de page. Il ne
 | **Renseigner automatiquement les échéances pour les fournisseurs et les clients** | Cette question n'est affichée que si **Gérer les échéances** est à **Oui**. À **Oui**, l'échéance est renseignée automatiquement pour les comptes dont les échéances sont gérées, et le logiciel affiche la mention « Pour les comptes dont les paramètres d'échéances ne sont pas définis, les paramètres ci-dessous s'appliquent. », puis deux listes supplémentaires.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | **Délai de règlement par défaut des fournisseurs**                                | **Délai de règlement par défaut des clients :** si aucun délai de règlement n'a été défini sur un fournisseur ou sur un client, c'est celui que vous indiquez ici qui s'applique. Ces deux listes sont alimentées par les délais enregistrés dans le panneau Paramètres, rubrique « Données » > « Dossier et comptabilité » > « Délais de règlement » : leur contenu dépend donc de votre dossier, et il faut avoir défini ces délais au préalable.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-## Rubrique « Type de revenus et mode d'imposition »
+## Section « Fiscalité »
+
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
 
 <figure><img src="../../.gitbook/assets/13-cm379-12-type-de-revenus-et-mode-d-imposition.png" alt="Multimodules, Rubrique « Type de revenus et mode d&#x27;imposition »"><figcaption><p>Rubrique « Type de revenus et mode d'imposition »</p></figcaption></figure>
 
-Le logiciel affiche en tête de rubrique cet avertissement : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
+Le logiciel affiche en tête de la section cet avertissement : « La modification du type de revenus et mode d'imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. »
 
 **Type de revenus et mode d'imposition** : obligatoire. Cette liste indique à quel régime est soumise la société gérée. Elle propose neuf régimes — par exemple les bénéfices agricoles, les bénéfices industriels et commerciaux à l'impôt sur le revenu ou à l'impôt sur les sociétés, ou encore les revenus fonciers. L'information est déterminante dans plusieurs modules, et sa modification peut avoir de nombreuses conséquences sur vos paramétrages.
 

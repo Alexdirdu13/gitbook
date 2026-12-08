@@ -31,7 +31,9 @@ En bas de la liste, le pagineur vous permet de vous déplacer d'une, de dix ou d
 
 La liste présente aussi une barre de recherche, bouton **\[Filtres]**, bouton **\[Vue]** et bouton **\[Exporter]**. Leur fonctionnement, commun à toutes les listes — dont le choix des colonnes affichées —, est décrit dans la page commune « Les listes ».
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
+
+La fiche d'un journal est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » et « Propriétés ».
 
 <figure><img src="../../.gitbook/assets/31-cm609-12-informations-generales.png" alt="Journaux, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -45,7 +47,7 @@ La liste présente aussi une barre de recherche, bouton **\[Filtres]**, bouton *
 
 Vous pouvez rencontrer, dans la colonne « Type de journal » de la liste, la valeur « Situation », portée par des journaux créés antérieurement : elle n'est pas proposée à la création d'un nouveau journal.
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/31-cm609-13-proprietes.png" alt="Journaux, Rubrique « Propriétés »"><figcaption><p>Rubrique « Propriétés »</p></figcaption></figure>
 
@@ -55,7 +57,7 @@ Vous pouvez rencontrer, dans la colonne « Type de journal » de la liste, la va
 
 <figure><img src="../../.gitbook/assets/31-cm609-11-bouton-creer-un-journal-creer-un-journal.png" alt="Journaux, Bouton [Créer un journal]"><figcaption><p>Bouton [Créer un journal]</p></figcaption></figure>
 
-Il ouvre une fiche vierge. Les deux rubriques et les mêmes champs vous y sont présentés, avec trois différences : le « Code » est saisissable et obligatoire, le « Libellé du journal » est obligatoire, et le « Type de journal » est positionné sur une valeur vide qu'il vous appartient de renseigner.
+Il ouvre une fiche vierge. Les deux sections et les mêmes champs vous y sont présentés, avec trois différences : le « Code » est saisissable et obligatoire, le « Libellé du journal » est obligatoire, et le « Type de journal » est positionné sur une valeur vide qu'il vous appartient de renseigner.
 
 ## Bouton \[Supprimer]
 

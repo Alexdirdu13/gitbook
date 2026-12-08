@@ -20,17 +20,19 @@ Deux conditions doivent être remplies avant de venir sur cet écran : le cabine
 
 Cet écran se trouve dans le panneau « Paramètres » : rubrique « Gestion commerciale », puis onglet « Chorus ».
 
-## Rubrique « Paramètres généraux »
+L'écran est organisé en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Facturation Chorus Pro » (activation), « Connexion au portail » (identifiants Chorus Pro) et « Modèles d'impression » (factures et avoirs déposés). Une seule section est affichée à la fois. Deux boutons figurent en pied d'écran : \[Enregistrer] et \[Tester].
+
+## Section « Facturation Chorus Pro »
 
 <figure><img src="../../.gitbook/assets/18-cm1101-11-parametres-generaux.png" alt="Chorus — paramètres, Rubrique « Paramètres généraux »"><figcaption><p>Rubrique « Paramètres généraux »</p></figcaption></figure>
 
-**Souhaitez-vous activer l'envoi de factures vers le portail Chorus Pro ?** : interrupteur sans texte, activé ou désactivé. Il commande l'envoi des documents vers le portail pour la société en cours ; il est activé à l'ouverture lorsque l'envoi est déjà actif pour la société. L'interrupteur porte toujours l'une de ses deux positions : il n'y a pas de réponse vide possible, et donc aucun message d'obligation sur ce champ. Si vous le désactivez, les deux rubriques suivantes sont masquées : il n'y a rien d'autre à paramétrer.
+**Souhaitez-vous activer l'envoi de factures vers le portail Chorus Pro ?** : interrupteur sans texte, activé ou désactivé. Il commande l'envoi des documents vers le portail pour la société en cours ; il est activé à l'ouverture lorsque l'envoi est déjà actif pour la société. L'interrupteur porte toujours l'une de ses deux positions : il n'y a pas de réponse vide possible, et donc aucun message d'obligation sur ce champ. Si vous le désactivez, les deux sections suivantes sont masquées : il n'y a rien d'autre à paramétrer.
 
-## Rubrique « Connexion »
+## Section « Connexion au portail »
 
 <figure><img src="../../.gitbook/assets/18-cm1101-12-connexion.png" alt="Chorus — paramètres, Rubrique « Connexion »"><figcaption><p>Rubrique « Connexion »</p></figcaption></figure>
 
-Le logiciel affiche en tête de cette rubrique l'invitation « Veuillez saisir vos identifiants de connexion au portail ».
+Le logiciel affiche en tête de cette section l'invitation « Veuillez saisir vos identifiants de connexion au portail ».
 
 {% hint style="warning" %}
 Attention : ces identifiants sont ceux du **compte technique** que vous avez créé au préalable sur le portail Chorus Pro, et non ceux de votre compte utilisateur. Le logiciel ne les crée pas et ne peut pas les retrouver à votre place.
@@ -43,7 +45,7 @@ Attention : ces identifiants sont ceux du **compte technique** que vous avez cr�
 
 Ces deux champs portent à l'écran l'astérisque qui signale un champ obligatoire.
 
-## Rubrique « Modèles d'impression »
+## Section « Modèles d'impression »
 
 <figure><img src="../../.gitbook/assets/18-cm1101-13-modeles-d-impression.png" alt="Chorus — paramètres, Rubrique « Modèles d&#x27;impression »"><figcaption><p>Rubrique « Modèles d'impression »</p></figcaption></figure>
 

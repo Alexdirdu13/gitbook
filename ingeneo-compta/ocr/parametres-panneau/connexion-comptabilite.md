@@ -9,7 +9,7 @@
 
 * Pour envoyer les écritures directement en comptabilité : activez « Indiquez si vous souhaitez générer les écritures directement dans le module de comptabilité », puis bouton \[Enregistrer].
 * Pour choisir les journaux : renseignez « Journal d'intégration pour les écritures d'achat », de ventes et de notes de frais, puis bouton \[Enregistrer].
-* Pour orienter les propositions de comptes : rubrique « Comptes des lignes de détail », saisissez les racines par nature de pièce, puis bouton \[Enregistrer].
+* Pour orienter les propositions de comptes : section « Lignes de détail », saisissez les racines par nature de pièce, puis bouton \[Enregistrer].
 {% endhint %}
 
 Ces paramètres définissent la destination des écritures comptables générées lors de la comptabilisation des pièces, ainsi que les comptes que le logiciel proposera pendant la saisie.
@@ -18,7 +18,7 @@ Ces paramètres définissent la destination des écritures comptables générée
 
 Dans la nouvelle interface, cet écran s'ouvre depuis le panneau « Paramètres » : rubrique **OCR** de la barre latérale, puis onglet **Connexion comptabilité**.
 
-L'écran se compose de quatre rubriques : **Fonctionnalités**, **Comptes des lignes de détail**, **Paramètres du plan comptable** et **Paramètres de création des comptes auxiliaires**. Les points a) à e) ci-dessous décrivent la rubrique **Fonctionnalités**.
+L'écran est organisé en quatre [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : **Écritures générées**, **Lignes de détail**, **Plan comptable** et **Comptes auxiliaires**. Une seule section est affichée à la fois. Les points a) à e) ci-dessous décrivent la section **Écritures générées**.
 
 ## Indiquez si vous souhaitez générer les écritures directement dans le module de comptabilité
 
@@ -48,7 +48,7 @@ Si vous désactivez l'interrupteur de l'une de ces trois natures, le logiciel ne
 
 Si vous avez activé la comptabilisation automatique des pièces dans l'écran « Configuration » du module (panneau « Paramètres », rubrique OCR), les écritures sont générées sans qu'un utilisateur les prévisualise.
 
-Ce paramètre se trouve dans la rubrique **Validation automatique** de l'écran « Configuration », sous la question **Souhaitez-vous comptabiliser automatiquement les pièces complètes ?**
+Ce paramètre se trouve dans la section **Validation et approbation** de l'écran « Configuration », sous la question **Souhaitez-vous comptabiliser automatiquement les pièces complètes ?**
 
 Vous pouvez donc désigner ici un **journal distinct** pour ces écritures automatiques — la liste **Journal d'intégration pour les écritures automatiques d'achat** et la liste **Journal d'intégration pour les écritures automatiques de ventes** — afin d'en faciliter la révision.
 
@@ -68,7 +68,7 @@ Ce champ est **obligatoire** : il est suivi d'une astérisque à l'écran, et d'
 
 Ce paramètre se règle au moyen d'un interrupteur.
 
-## Rubrique « Comptes des lignes de détail »
+## Section « Lignes de détail »
 
 <figure><img src="../../.gitbook/assets/33-cm361-12-comptes-des-lignes-de-detail.png" alt="Connexion comptabilité, Rubrique « Comptes des lignes de détail »"><figcaption><p>Rubrique « Comptes des lignes de détail »</p></figcaption></figure>
 
@@ -88,11 +88,11 @@ Pour définir une **fourchette**, séparez les deux valeurs par un **tiret** (-)
 
 Pour indiquer **plusieurs valeurs**, séparez-les par des **points-virgules** (;).
 
-## Rubrique « Paramètres du plan comptable »
+## Section « Plan comptable »
 
 <figure><img src="../../.gitbook/assets/33-cm361-13-parametres-du-plan-comptable.png" alt="Connexion comptabilité, Rubrique « Paramètres du plan comptable »"><figcaption><p>Rubrique « Paramètres du plan comptable »</p></figcaption></figure>
 
-Cette rubrique indique au logiciel comment classer les comptes généraux du dossier. Elle se remplit en deux temps.
+Cette section indique au logiciel comment classer les comptes généraux du dossier. Elle se remplit en deux temps.
 
 **Les racines générales**, employées pour les éditions de la balance générale et pour les opérations de clôture :
 
@@ -110,7 +110,7 @@ Cette rubrique indique au logiciel comment classer les comptes généraux du dos
 * **TVA déductible** et **TVA collectée**
 * **Comptes d'attente**
 
-## Rubrique « Paramètres de création des comptes auxiliaires »
+## Section « Comptes auxiliaires »
 
 <figure><img src="../../.gitbook/assets/33-cm361-14-parametres-de-creation-des-comptes-auxiliaires.png" alt="Connexion comptabilité, Rubrique « Paramètres de création des comptes auxiliaires »"><figcaption><p>Rubrique « Paramètres de création des comptes auxiliaires »</p></figcaption></figure>
 
@@ -124,6 +124,6 @@ La règle de saisie des racines, décrite ci-dessus, vaut pour ces zones comme p
 
 ## Enregistrer
 
-Le bouton bouton **\[Enregistrer]**, en bas de l'écran, valide l'ensemble des quatre rubriques en une fois.
+Le bouton bouton **\[Enregistrer]**, en bas de l'écran, valide l'ensemble des quatre sections en une fois.
 
-Les rubriques « Paramètres du plan comptable » et « Paramètres de création des comptes auxiliaires » sont enregistrées dans des paramètres communs à plusieurs modules.
+Les sections « Plan comptable » et « Comptes auxiliaires » sont enregistrées dans des paramètres communs à plusieurs modules.

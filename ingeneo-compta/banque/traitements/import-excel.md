@@ -65,8 +65,6 @@ Son titre, « Lier un document », ne nomme ni le module ni le format : c'est bi
 
 Vous ne pouvez sélectionner **qu'un seul fichier à la fois**.
 
-L'onglet « Depuis la GED » ouvre un second volet « Sélection d'un document » : non vérifié, onglet non ouvert le 27/10/2026.
-
 bouton **\[Lier le document]**
 
 Il reste grisé tant qu'aucun fichier n'est choisi. Il envoie le classeur au logiciel et lance l'import. Le logiciel édite ensuite le rapport d'import annoncé par le texte de l'écran.

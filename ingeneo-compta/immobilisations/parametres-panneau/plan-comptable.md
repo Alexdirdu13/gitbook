@@ -20,7 +20,7 @@ Le plan comptable est celui de la comptabilité : il est commun à tous les modu
 
 Un compte d'immobilisation n'est pas un compte à part : sa fiche est exactement celle d'un compte de capitaux propres ou de charges. Ce qui le distingue tient à deux informations que le logiciel déduit de son numéro, sa **nature** et son **cycle de révision**, et sur lesquelles vous pouvez trier et filtrer la liste.
 
-Depuis les immobilisations, la fiche d'un compte ne présente pas toutes ses rubriques, et la liste ne propose pas tous les traitements de masse. Le paragraphe k) vous dit précisément ce qui ne s'affiche pas ici, pour que vous ne le cherchiez pas.
+Depuis les immobilisations, la fiche d'un compte ne présente pas toutes ses sections, et la liste ne propose pas tous les traitements de masse. Le paragraphe k) vous dit précisément ce qui ne s'affiche pas ici, pour que vous ne le cherchiez pas.
 
 ## La barre de filtres
 
@@ -30,7 +30,7 @@ Elle surmonte la liste et sert à réduire l'affichage, qui compte facilement pl
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **N° de compte**        | Saisissez un numéro ou son début pour ne conserver que les comptes correspondants. C'est le moyen le plus rapide d'atteindre une classe entière : saisissez 2 pour les comptes d'immobilisations, 28 pour leurs amortissements.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Cycle**               | Le cycle de révision du compte. La liste propose « Tous », puis les onze cycles du dossier : « A. Trésorerie / Financement », « B. Fournisseurs / Achats & chg externes », « C. Clients / ventes », « D. Stocks et en-cours », « E. Immobilisations », « F. Personnel », « G. Etat - Impôts & taxes », « H. Capitaux propres, prov. », « I. Autres comptes de bilan », « J. Autres comptes de résultat » et « K. Engagements hors-bilan ». Le cycle « E. Immobilisations » vous donne d'un coup les comptes qui vous intéressent. Le logiciel affecte lui-même le cycle d'après le numéro du compte ; sachez que depuis les immobilisations, la fiche du compte ne vous le montre pas, alors que la liste et ce filtre l'exposent. |
-| **Comptes mouvementés** | Les trois boutons-bascule « Tous les comptes », « Comptes mouvementés » et « Comptes non mouvementés » s'excluent l'un l'autre. La liste s'ouvre sur « Tous les comptes ». Un compte mouvementé est un compte qui porte au moins une écriture sur l'exercice ; c'est aussi celui que vous ne pourrez pas supprimer.                                                                                                                                                                                                                                                                                                                                                                                                                |
+| **Comptes mouvementés** | Le groupe de boutons « Comptes » propose « Tous », « Mouvementés » et « Non mouvementés », qui s'excluent l'un l'autre, chacun avec son compteur ; un second groupe, « Utilisation », propose « Tous », « Utilisables » et « En réserve ». Le menu « Filtres spéciaux » n'existe plus. Un compte mouvementé est un compte qui porte au moins une écriture sur l'exercice ; c'est aussi celui que vous ne pourrez pas supprimer.                                                                                                                                                                                                                                                                                                    |
 
 ## Bouton \[Filtrer]
 
@@ -56,9 +56,9 @@ Selon les droits qui vous sont accordés, ces commandes et les boutons de bas de
 
 ## Bouton \[Nouveau]
 
-Il ouvre une fiche vierge. Deux rubriques y sont présentées, « Informations générales » et « TVA » ; les rubriques « Devises » et « Soldes », décrites plus bas, n'existent que sur la fiche d'un compte déjà créé.
+Il ouvre une fiche vierge, qui remplace la liste dans le panneau. Elle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois. Deux sections y sont présentées, « Informations générales » et « TVA » ; la section « Soldes » et la gestion des devises (section « Options du compte »), décrites plus bas, n'existent que sur la fiche d'un compte déjà créé.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 | Champ                                                    | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -71,38 +71,37 @@ Il ouvre une fiche vierge. Deux rubriques y sont présentées, « Informations g
 | **Observations**                                         | Une zone de texte libre pour vos propres notes, jusqu'à mille vingt-quatre caractères.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Créé le**                                              | **Par :** puis **Modifié le :** et **Par :** la date et l'auteur de la création, puis de la dernière modification. Vous ne les saisissez pas. Chacun n'apparaît que si le logiciel en a l'information : un compte venu du chargement d'un modèle de plan comptable n'a pas d'auteur de création, et sa fiche n'affiche donc que la modification. Ces quatre champs sont absents de la fiche d'un compte en cours de création.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-## Rubrique « TVA »
+## Section « TVA »
 
-Cette rubrique commande la façon dont les mouvements du compte alimenteront les états préparatoires et les déclarations de TVA. Si la société gérée n'est pas soumise à la TVA, vous n'avez rien à y renseigner : le logiciel affiche à la place « Pour modifier les paramètres concernant la gestion de la TVA, veuillez vous rendre dans le menu « Paramètres », option « Paramètres généraux », rubrique « Régime de TVA ».
+Cette section commande la façon dont les mouvements du compte alimenteront les états préparatoires et les déclarations de TVA. Si la société gérée n'est pas soumise à la TVA, vous n'avez rien à y renseigner : le logiciel affiche à la place « Pour modifier les paramètres concernant la gestion de la TVA, veuillez vous rendre dans le menu « Paramètres », option « Paramètres généraux », rubrique « Régime de TVA ».
 
 | Champ               | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                        |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Régime de TVA**   | Le régime en cours sur le dossier, rappelé en grisé. Vous ne le modifiez pas ici, et son infobulle vous dit où le faire : « Si vous souhaitez modifier le régime de TVA, veuillez vous rendre dans le menu "Paramètres", sous-option "Paramètres généraux", rubrique "Régime de TVA". » Cet écran-là appartient au module « Comptabilité ». |
 | **Soumis à la TVA** | Répondez « Oui » si les mouvements de ce compte doivent être pris en compte pour la TVA.                                                                                                                                                                                                                                                    |
 
-## Rubrique « Devises »
+## Section « Options du compte »
 
-Cette rubrique n'apparaît que sur la fiche d'un compte déjà créé.
+La gestion des devises se trouve dans cette section, sous l'intertitre « Devises ». Elle n'apparaît que sur la fiche d'un compte déjà créé.
 
 | Champ                                | Ce qu'il faut savoir                                                                                                                                                                                         |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Autoriser la saisie en devises**   | Répondez « Oui » pour pouvoir passer sur ce compte des écritures libellées dans une autre devise que la devise locale du dossier, celle que vous fixez dans le menu « Paramètres », option « Multimodules ». |
 | **Devise par défaut pour ce compte** | Ce second champ n'apparaît que si vous avez répondu « Oui » au précédent. Choisissez la devise que le logiciel proposera d'emblée en saisie ; elle restera modifiable écriture par écriture.                 |
 
-## Rubrique « Soldes »
+## Section « Soldes »
 
-Cette rubrique n'apparaît elle aussi que sur la fiche d'un compte déjà créé, et rien n'y est saisissable : le logiciel calcule ces valeurs au moment où vous ouvrez la fiche. Elle présente, dans cet ordre, le **Solde à date**, le **Solde n-1**, l'**Ecart n vs n-1** et le **Solde n-2** sur la gauche, **Mouvementé en n-1** et l'**Ecart n-1 vs n-2** sur la droite. C'est le moyen le plus court de vérifier qu'un compte d'immobilisation évolue comme vous l'attendiez d'un exercice à l'autre.
+Cette section n'apparaît elle aussi que sur la fiche d'un compte déjà créé, et rien n'y est saisissable : le logiciel calcule ces valeurs au moment où vous ouvrez la fiche. Un tableau donne, pour l'« Exercice en cours (N) », l'« Exercice N−1 » et l'« Exercice N−2 », le **Solde**, l'**Écart** et le caractère **Mouvementé**, avec le rappel « Les écarts sont calculés par rapport à l'exercice précédent. » C'est le moyen le plus court de vérifier qu'un compte d'immobilisation évolue comme vous l'attendiez d'un exercice à l'autre.
 
 ## Ce qui ne s'affiche pas depuis les immobilisations
 
-Le compte porte quatre autres rubriques, que cette option ne vous montre pas. Elles concernent la saisie et la révision comptables, et se règlent depuis le module « Comptabilité », sur la même fiche. Ne les cherchez donc pas ici, et ne vous étonnez pas de les voir décrites dans l'aide de la comptabilité :
+Le compte porte d'autres sections et réglages, que cette option ne vous montre pas. Elles concernent la saisie et la révision comptables, et se règlent depuis le module « Comptabilité », sur la même fiche. Ne les cherchez donc pas ici, et ne vous étonnez pas de les voir décrites dans l'aide de la comptabilité :
 
 * « Propriétés » : sens par défaut, caractère lettrable, détail en réouverture, centralisation dans le grand-livre, saisie d'une période d'effet, compte utilisable, envoi systématique en demande d'informations au client et commentaire par défaut ;
 * « Accélérateur de saisie » : le compte de contrepartie et le code de TVA qui génèrent automatiquement une écriture ;
-* « Gestion analytique » : la ventilation analytique du compte ;
-* « Quantités » : les unités saisissables sur les lignes d'écritures.
+* les intertitres « Analytique » (la ventilation analytique du compte) et « Quantités » (les unités saisissables sur les lignes d'écritures) de la section « Options du compte », dont seule la gestion des devises vous est présentée ici.
 
-Le champ « Cycle » de la rubrique « Informations générales » est masqué de la même façon, alors que la liste et le filtre l'exposent.
+Le champ « Cycle » de la section « Informations générales » est masqué de la même façon, alors que la liste et le filtre l'exposent.
 
 Ces paramètres continuent de s'appliquer : les masquer ne les désactive pas.
 
@@ -125,7 +124,7 @@ Un compte ne se supprime que s'il ne sert plus à rien ni à personne. Le logici
 * « Le compte … est utilisé dans un paramétrage. » : le message nomme l'écran et le paramètre à corriger d'abord — par exemple le compte de contrepartie d'un journal, ou l'un des comptes de l'option « Comptes » du paramétrage ;
 * « Ce compte est géré analytiquement, il ne peut pas être supprimé. »
 
-Plutôt que de supprimer un compte devenu inutile, vous pouvez le rendre inutilisable, mais ce paramètre-là appartient à la rubrique « Propriétés », qui ne s'affiche pas depuis les immobilisations.
+Plutôt que de supprimer un compte devenu inutile, vous pouvez le rendre inutilisable, mais ce paramètre-là appartient à la section « Propriétés », qui ne s'affiche pas depuis les immobilisations.
 
 ## Bouton \[Charger un modèle]
 

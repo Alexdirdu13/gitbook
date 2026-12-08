@@ -15,11 +15,11 @@ Cet écran vous permet de changer le mot de passe avec lequel vous vous connecte
 
 <figure><img src="../../.gitbook/assets/8-mot-de-passe.jpg" alt="Écran Mot de passe"><figcaption><p>Écran « Mot de passe » de la nouvelle interface</p></figcaption></figure>
 
-Il s'ouvre par Paramètres (en bas de la barre latérale) > Utilisateur > Sécurité, où il constitue la carte « Mot de passe », la première des trois cartes de l'écran.
+Il s'ouvre par Paramètres (en bas de la barre latérale) > Utilisateur > Sécurité, où il constitue la section « Mot de passe » (résumé « Changer votre mot de passe »), la première des trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) de l'écran, listées à gauche.
 
 Votre mot de passe est enregistré sous une forme chiffrée : il n'est lisible par personne, pas même par un administrateur. Un administrateur habilité peut en revanche vous envoyer un lien de réinitialisation pour en choisir un nouveau : il ne saisit pas lui-même votre mot de passe.
 
-## Rubrique « Mot de passe »
+## Section « Mot de passe »
 
 <figure><img src="../../.gitbook/assets/8-cm143-11-rubrique-mot-de-passe.png" alt="Mot de passe, Rubrique « Rubrique « Mot de passe » »"><figcaption><p>Rubrique « Rubrique « Mot de passe » »</p></figcaption></figure>
 
@@ -39,9 +39,7 @@ Indiquez à nouveau le nouveau mot de passe, à l'identique.
 
 bouton **\[Enregistrer]**
 
-Ce bouton est propre à la carte « Mot de passe » ; les autres cartes de l'écran ont chacune le leur. Le logiciel contrôle votre saisie puis enregistre votre nouveau mot de passe. Un message de confirmation « Votre nouveau mot de passe a bien été enregistré » vous l'indique. Le nouveau mot de passe est actif immédiatement : vous l'utiliserez à votre prochaine connexion.
-
-Ce bouton n'apparaît que si le droit d'accès correspondant vous a été accordé. S'il est absent, rapprochez-vous de l'administrateur de votre abonnement.
+Ce bouton est unique, en bas de l'écran, et enregistre toutes les sections de l'écran ; si vous avez modifié d'autres sections, elles sont enregistrées en même temps. Le logiciel contrôle votre saisie puis enregistre votre nouveau mot de passe. Un message de confirmation « Votre nouveau mot de passe a bien été enregistré » vous l'indique. Le nouveau mot de passe est actif immédiatement : vous l'utiliserez à votre prochaine connexion.
 
 ## Messages de contrôle
 

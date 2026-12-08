@@ -8,7 +8,7 @@
 **En bref** — Cet écran gère les modèles d'export de données fournis par Ingeneo Compta et vous permet de créer vos propres modèles, notamment pour exporter le brouillard d'écritures.
 
 * Pour récupérer les modèles fournis par Ingeneo Compta : bouton \[Charger les nouveaux modèles].
-* Pour créer un modèle : bouton \[Nouveau], renseignez les « Informations générales » puis la position de chaque champ dans « Données du modèle », et bouton \[Enregistrer].
+* Pour créer un modèle : bouton \[Créer un modèle], renseignez les sections « Informations générales », « Format du fichier » et « Montants » puis la position de chaque champ dans « Données du modèle », et bouton \[Enregistrer].
 * Pour supprimer des modèles : cochez-les dans la liste, puis bouton \[Supprimer].
 {% endhint %}
 
@@ -22,9 +22,9 @@ L'en-tête de la liste vous propose les pictogrammes habituels de sélection, de
 
 Chaque ligne porte trois pictogrammes : « Crayon » pour ouvrir le modèle, « Croix » pour le supprimer et « Feuille avec un plus » pour le dupliquer.
 
-bouton **\[Nouveau]**
+bouton **\[Créer un modèle]**
 
-Ouvre le formulaire de création d'un modèle, décrit ci-dessous.
+Ouvre un menu proposant le type de modèle à créer, puis le formulaire de création, décrit ci-dessous.
 
 bouton **\[Charger les nouveaux modèles]**
 
@@ -34,7 +34,11 @@ bouton **\[Supprimer]**
 
 Supprime les modèles que vous avez cochés dans la liste.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales », « Format du fichier » et « Montants »
+
+Le formulaire est organisé en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Informations générales », « Format du fichier », « Montants », « Comptes de tiers » et « Données du modèle ». Les sections « Numéros de compte » et « Journaux » n'apparaissent que selon le type de modèle.
+
+Dans le tableau ci-dessous, « Type de fichier », « Libellé » et « Description » sont dans la section « Informations générales » ; « Type de séparation », « Séparateur », « Caractère d'encadrement » et « Afficher un en-tête » dans « Format du fichier » ; « Séparateur des décimales » et « Nombre de décimales » dans « Montants ».
 
 <figure><img src="../../.gitbook/assets/33-cm385-21-informations-generales.png" alt="Modèles d&#x27;export, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -53,13 +57,13 @@ Supprime les modèles que vous avez cochés dans la liste.
 | **Afficher un en-tête**                                            | Le fichier généré aura une ligne d'en-tête contenant, dans le même ordre, les libellés de tous les champs présents dans le fichier exporté.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Supprimer les caractères '0' terminaux des comptes auxiliaires** | Si l'interrupteur est activé, les zéros de fin des numéros de comptes auxiliaires ne sont pas exportés.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-## Rubrique « Gestion des comptes auxiliaires et collectifs »
+## Section « Comptes de tiers »
 
 <figure><img src="../../.gitbook/assets/33-cm385-23-gestion-des-comptes-auxiliaires-et-collectifs.png" alt="Modèles d&#x27;export, Rubrique « Gestion des comptes auxiliaires et collectifs »"><figcaption><p>Rubrique « Gestion des comptes auxiliaires et collectifs »</p></figcaption></figure>
 
-L'écran rappelle qu'Ingeneo Compta gère les comptes auxiliaires dans un fichier distinct des comptes généraux, puis vous pose la question **« Les écritures exportées sont-elles gérées de la même manière ? »**. Si ce n'est pas le cas pour le fichier exporté, les écritures concernant des tiers et contenant un compte collectif et un compte auxiliaire seront retraitées ; le compte auxiliaire sera placé à la place du compte collectif avant d'être exporté.
+L'écran rappelle qu'Ingeneo Compta gère les comptes auxiliaires dans un fichier distinct des comptes généraux, puis vous pose la question **« Les comptes exportés sont-ils gérés de la même manière ? »**. Si ce n'est pas le cas pour le fichier exporté, les écritures concernant des tiers et contenant un compte collectif et un compte auxiliaire seront retraitées ; le compte auxiliaire sera placé à la place du compte collectif avant d'être exporté.
 
-## Rubrique « Données du modèle »
+## Section « Données du modèle »
 
 <figure><img src="../../.gitbook/assets/33-cm385-24-donnees-du-modele.png" alt="Modèles d&#x27;export, Rubrique « Données du modèle »"><figcaption><p>Rubrique « Données du modèle »</p></figcaption></figure>
 

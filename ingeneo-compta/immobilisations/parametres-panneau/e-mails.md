@@ -34,9 +34,11 @@ Selon les droits qui vous sont accordés, ces commandes et les boutons de bas de
 
 ## Création d'un modèle
 
-Le bouton de création de la barre du bas ouvre une fiche vierge, dont les deux rubriques sont décrites ci-dessous.
+Le bouton de création de la barre du bas ouvre une fiche vierge, qui remplace la liste dans le panneau. Elle est organisée en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois : « Informations générales » (libellé, type, utilisation), « Objet et message » (objet, corps de l'e-mail) et « Documents » (pièces jointes). Elles sont décrites ci-dessous.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales » et « Objet et message »
+
+Le libellé, le type, le texte modifiable lors de l'utilisation et l'e-mail par défaut relèvent de « Informations générales » ; l'objet et le corps de l'e-mail relèvent de « Objet et message ».
 
 | Champ                                                                                  | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -57,7 +59,7 @@ Les champs sont rangés en trois groupes, replié à l'ouverture : « Emetteur �
 
 Pour insérer un champ, cliquez sur sa ligne : il n'y a pas de bouton de validation. La croix située en haut à droite de la fenêtre, comme le Bouton \[Annuler] situé en bas à droite, la referment sans rien insérer.
 
-## Rubrique « Documents »
+## Section « Documents »
 
 Vous pouvez joindre au modèle les documents qui accompagneront le message. Le tableau affiche « Liste vide » tant qu'aucun document n'est joint, puis, pour chacun, sa description, le nom du fichier, sa date et son auteur.
 

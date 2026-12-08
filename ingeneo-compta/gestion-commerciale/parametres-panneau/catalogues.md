@@ -34,7 +34,7 @@ Situé dans la barre du bas, à droite, hors du tableau, il ouvre une fiche vier
 
 bouton **\[Supprimer]**
 
-Il apparaît dans le bandeau de sélection, qui s'affiche au bas de l'écran dès qu'une ligne est sélectionnée (« 1 catalogue sélectionné », avec le lien « Tout désélectionner ») et remplace alors la barre où figure \[Créer un catalogue]. Il supprime les catalogues sélectionnés.
+Il apparaît dans le bandeau de sélection, qui s'affiche au-dessus du pied de l'écran dès qu'une ligne est sélectionnée (« 1 catalogue sélectionné », avec une croix « × » qui annule la sélection, comme la touche Échap) ; la barre où figure \[Créer un catalogue] reste affichée. Il supprime les catalogues sélectionnés.
 
 ## Rubrique « Informations générales »
 

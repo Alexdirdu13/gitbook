@@ -9,7 +9,7 @@
 
 * Pour partir d'un plan comptable type : bouton \[Charger un modèle], choisissez-le dans la liste, puis bouton \[Valider].
 * Pour reprendre les comptes d'un autre logiciel ou de l'exercice n-1 : bouton \[Importer].
-* Pour appliquer les mêmes réglages à plusieurs comptes : bouton \[Modifications en série].
+* Pour appliquer les mêmes réglages à plusieurs comptes : bouton \[Modifications en série], ou « Modification groupée » sur les comptes sélectionnés.
 {% endhint %}
 
 Cette option permet d'administrer les comptes généraux du plan comptable.
@@ -20,15 +20,17 @@ Cette option permet d'administrer les comptes généraux du plan comptable.
 Notez que vous avez la possibilité de charger un modèle de plan comptable parmi les modèles fournis par Ingeneo Compta ou ceux éventuellement créés par vous-même. Si vous avez déjà créé des comptes, ils seront conservés lors du chargement du modèle.
 {% endhint %}
 
-Vous pouvez filtrer l'affichage des comptes de votre plan comptable en saisissant un numéro de compte, en choisissant un cycle de révision, et en affichant au choix tous les comptes, les seuls comptes mouvementés ou les seuls comptes non mouvementés. Pour appliquer vos critères, cliquez sur le bouton **\[Filtrer]**.
+Vous pouvez filtrer l'affichage des comptes de votre plan comptable en saisissant un numéro de compte dans la barre de recherche, en choisissant un cycle de révision, et en cliquant sur les groupes de boutons placés au-dessus de la liste, chacun avec un compteur. Le groupe « Comptes » propose « Tous », « Mouvementés » et « Non mouvementés » ; le groupe « Utilisation » propose « Tous », « Utilisables » et « En réserve ». Ces groupes remplacent le menu « Filtres spéciaux ».
 
 La grille présente, pour chaque compte, les colonnes suivantes : **Numéro**, **Intitulé**, **Cycle de révision**, **Type**, **Nature de compte**, **Sens par défaut**, **Lettrable**, **Contrôle de cycle**, **Analytique**, **Période d'effet**, **Code devise**, **Saisie en devise**, **Solde n-1**, **Solde n-2** et **Ecart n-1 vs n-2**. Chaque ligne porte trois pictogrammes qui permettent respectivement de modifier, de supprimer et de dupliquer le compte.
 
 La suppression d’un compte n'est possible qu'à la condition qu’aucune écriture n’ait été passée sur l’exercice pour le compte concerné.
 
-A chaque modification d'un compte, le nom de l'utilisateur ainsi que la date de la modification sont mémorisés dans le fichier plan comptable. Ces informations sont visualisables en sélectionnant ces champs dans la personnalisation de la grille. Elles sont également affichées dans la fiche du compte, rubrique « Informations générales », par les zones **Créé le**, **Par**, **Modifié le** et **Par**.
+A chaque modification d'un compte, le nom de l'utilisateur ainsi que la date de la modification sont mémorisés dans le fichier plan comptable. Ces informations sont visualisables en sélectionnant ces champs dans la personnalisation de la grille. La date de création et l'auteur sont également rappelés dans la ligne d'en-tête de la fiche du compte (« créé le … par … »).
 
-## Rubrique « Informations générales »
+La fiche d'un compte est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md). La liste de gauche propose, dans l'ordre : « Informations générales », « Propriétés », « Accélérateur de saisie », « TVA », « Options du compte » et « Soldes ». Les paragraphes ci-dessous les décrivent.
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/33-cm413-12-informations-generales.png" alt="Plan comptable, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -45,7 +47,7 @@ A chaque modification d'un compte, le nom de l'utilisateur ainsi que la date de 
 | **Compte collectif**              | Un compte collectif regroupe des comptes auxiliaires qui lui sont rattachés et doivent obligatoirement être renseignés lors de la saisie.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Compte standard**               | Un compte standard admet la saisie sans compte auxiliaire.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
-## Rubrique « TVA »
+## Section « TVA »
 
 <figure><img src="../../.gitbook/assets/33-cm413-13-tva.png" alt="Plan comptable, Rubrique « TVA »"><figcaption><p>Rubrique « TVA »</p></figcaption></figure>
 
@@ -59,7 +61,7 @@ Si la société gérée n'est pas soumise à la TVA il n'y aura pas d'informatio
 | **Taux de TVA**        | Exprimé en pourcentage, le logiciel le renseigne à partir du code de TVA choisi.                                                                                                                                                             |
 | **N° de compte**       | Choisissez le compte de TVA à mouvementer ; le logiciel ne propose que les comptes de TVA du plan comptable, suivis de leur nature entre parenthèses. Le champ **Intitulé** qui le suit est une zone d'affichage renseignée par le logiciel. |
 
-## Rubrique « Propriétés »
+## Section « Propriétés »
 
 <figure><img src="../../.gitbook/assets/33-cm413-14-proprietes.png" alt="Plan comptable, Rubrique « Propriétés »"><figcaption><p>Rubrique « Propriétés »</p></figcaption></figure>
 
@@ -73,7 +75,7 @@ Si la société gérée n'est pas soumise à la TVA il n'y aura pas d'informatio
 | 6. **Centraliser dans le grand-livre**        | Si cette option est activée, lors de l’édition du grand-livre, c'est le solde des écritures passées dans chaque journal qui s’affiche au lieu du détail de toutes les lignes.                                                                                                                                                                                                                                                                                                            |
 | **Envoi systématique en demande info client** | Ce champ n'apparaît qu'à la modification d'un compte existant.                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-## Rubrique « Accélérateur de saisie »
+## Section « Accélérateur de saisie »
 
 <figure><img src="../../.gitbook/assets/33-cm413-15-accelerateur-de-saisie.png" alt="Plan comptable, Rubrique « Accélérateur de saisie »"><figcaption><p>Rubrique « Accélérateur de saisie »</p></figcaption></figure>
 
@@ -90,16 +92,18 @@ Vous avez la possibilité de définir un accélérateur de saisie qui générera
 
 Les champs **Intitulé** qui suivent la contrepartie et le numéro de compte sont des zones d'affichage : le logiciel y reporte l'intitulé du compte choisi.
 
-## Rubrique « Devises »
+## Section « Options du compte »
+
+Cette section regroupe des réglages qui avaient chacun leur rubrique : ils sont désormais présentés sous des intertitres. Sous « Analytique », le champ **Gérer ce compte analytiquement** : cochez les axes utilisés par le compte, puis choisissez une ventilation type pour chacun. Sous « Devises », le champ **Autoriser la saisie en devises** et, si vous l'avez autorisée, la devise par défaut.
 
 | Champ                                | Ce qu'il faut savoir                                                                                                                                                                                                                                                                       |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Autoriser la saisie en devises**   | <p>Si cette option est activée, vous pourrez saisir, dans ce compte, des écritures dans d'autres devises que la devise locale indiquée dans la page « Multimodules ».<br>Pour saisir des écritures en devises, il faut que cette même option soit activée dans les journaux concernés.</p> |
 | **Devise par défaut pour ce compte** | Cette option n'est affichée que si vous avez autorisé la saisie en devises. Choisissez dans le sélecteur la devise qui sera proposée par défaut lors de la saisie d'une écriture sur ce compte. La devise pourra être modifiée lors de la saisie de chaque écriture.                       |
 
-## Rubrique « Soldes »
+## Section « Soldes »
 
-Cette rubrique n'apparaît qu'à la modification d'un compte existant. Elle ne comporte que des zones d'affichage, que vous ne pouvez pas modifier : **Solde à date**, **Solde n-1**, **Mouvementé en n-1**, **Ecart n vs n-1**, **Solde n-2** et **Ecart n-1 vs n-2**.
+Cette section n'apparaît qu'à la modification d'un compte existant. Elle ne comporte que des zones d'affichage, que vous ne pouvez pas modifier : un tableau présente, pour l'exercice en cours (N), l'exercice N−1 et l'exercice N−2, le **Solde**, l'**Écart** et l'indication **Mouvementé**. Les écarts sont calculés par rapport à l'exercice précédent.
 
 Elle vous permet de situer le compte d'un exercice à l'autre sans quitter la fiche.
 

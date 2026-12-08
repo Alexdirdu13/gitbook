@@ -29,7 +29,7 @@ La liste présente trois colonnes : **Libellé**, **Description** et **Type de m
 
 À l'extrémité droite de la barre, le bouton \[Vue] permet de gérer vos vues et de choisir les colonnes affichées, et le bouton \[Exporter] ouvre le menu d'édition de la liste.
 
-Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne et ouvre un menu à trois entrées : « Modifier », qui ouvre le modèle en modification, « Dupliquer », qui en crée une copie, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les modèles de la page ou tous les modèles. Dès qu'une ligne est sélectionnée, un bandeau apparaît au bas de l'écran, à la place de la barre du bas : il indique le nombre de pages de document sélectionnées et propose « Tout désélectionner » et les boutons \[Supprimer] et \[Exporter].
+Un clic sur une ligne la sélectionne. Au survol d'une ligne, un pictogramme « Autres actions » (trois points) apparaît en dernière colonne et ouvre un menu à trois entrées : « Modifier », qui ouvre le modèle en modification, « Dupliquer », qui en crée une copie, et « Supprimer ». Sous la liste, « Sélectionner la page » et « Tout sélectionner (N) » sélectionnent d'un coup les modèles de la page ou tous les modèles. Dès qu'une ligne est sélectionnée, un bandeau apparaît au-dessus du pied de l'écran, dont les boutons restent affichés : il indique le nombre de pages de document sélectionnées et propose les boutons \[Supprimer] et \[Exporter] et une croix « × » qui annule la sélection (la touche Échap aussi).
 
 ## Bouton \[Créer une page de document]
 

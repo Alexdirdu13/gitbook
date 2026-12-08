@@ -43,7 +43,7 @@ Une ligne de filtres est placée au-dessus de la liste.
 | **N° de compte** | Saisissez tout ou partie d'un numéro de compte.                                                                                                                                                                            |
 | **Cycle**        | Choisissez un cycle de révision pour ne conserver que les comptes qui lui sont rattachés. La liste proposée est celle des cycles de révision définis pour le dossier : elle n'est donc pas la même d'un dossier à l'autre. |
 
-Trois boutons complètent la ligne : « Tous les comptes », actif par défaut, « Comptes mouvementés » et « Comptes non mouvementés ».
+Deux groupes de boutons, avec leur compteur, complètent ces critères : le groupe « Comptes » (« Tous », « Mouvementés », « Non mouvementés ») et le groupe « Utilisation » (« Tous », « Utilisables », « En réserve »). Le menu « Filtres spéciaux » n'existe plus.
 
 Cliquez sur le bouton **\[Filtrer]** pour appliquer vos critères. Le bouton **\[Annuler les filtres]** n'apparaît qu'une fois un critère renseigné ; il vide les filtres et réaffiche la liste complète.
 
@@ -97,9 +97,9 @@ bouton **\[Supprimer]**
 
 Ce bouton supprime les comptes sélectionnés dans la liste, aux conditions rappelées plus haut. Le pictogramme « Supprimer » d'une ligne supprime le seul compte de cette ligne.
 
-La fiche d'un compte s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Elle se compose des rubriques suivantes ; le bouton **\[Enregistrer]** valide votre saisie et le bouton **\[Retour]** revient à la liste sans enregistrer.
+La fiche d'un compte s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme « Modifier » d'une ligne. Elle remplace la liste dans le panneau et se compose de [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois : « Informations générales », « TVA », « Options du compte » (qui porte la gestion des devises) et « Soldes ». Le bouton **\[Enregistrer]** valide votre saisie ; la flèche « ‹ » en haut à gauche du panneau revient à la liste.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/13-cm413-12-informations-generales.png" alt="Plan comptable, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -121,23 +121,23 @@ La fiche d'un compte s'ouvre par le bouton **\[Nouveau]** ou par le pictogramme 
 Notez que le cycle de révision du compte, lisible en colonne dans la liste, n'est pas affiché sur la fiche depuis ce module : inutile de l'y chercher.
 {% endhint %}
 
-## Rubrique « TVA »
+## Section « TVA »
 
 <figure><img src="../../.gitbook/assets/13-cm413-14-tva.png" alt="Plan comptable, Rubrique « TVA »"><figcaption><p>Rubrique « TVA »</p></figcaption></figure>
 
-Cette rubrique n'apparaît que pour un compte de type « Standard ».
+Cette section n'apparaît que pour un compte de type « Standard ».
 
 | Champ               | Ce qu'il faut savoir                                                                                                                                                              |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Régime de TVA**   | En lecture seule. Si vous souhaitez modifier le régime de TVA, veuillez vous rendre dans le menu « Paramètres », sous-option « Paramètres généraux », rubrique « Régime de TVA ». |
 | **Soumis à la TVA** | Indiquez si le compte est relatif à des opérations soumises à la TVA.                                                                                                             |
 
-## Rubrique « Devises »
+## Section « Options du compte »
 
-Cette rubrique apparaît à la modification d'un compte de type « Standard ».
+La gestion des devises figure dans cette section, sous l'intertitre « Devises ». Elle apparaît à la modification d'un compte de type « Standard ».
 
 **Autoriser la saisie en devises** : positionnez cet interrupteur sur « Oui » pour saisir des montants en devise sur ce compte. Le logiciel affiche alors le champ **Devise par défaut pour ce compte :**, où vous choisissez la devise proposée en saisie.
 
-## Rubrique « Soldes »
+## Section « Soldes »
 
-Cette rubrique apparaît à la modification d'un compte de type « Standard ». Elle est entièrement en lecture seule et rappelle la situation du compte : **Solde à date :**, **Solde n-1 :**, **Mouvementé en n-1 :**, **Ecart n vs n-1 :**, **Solde n-2 :** et **Ecart n-1 vs n-2 :**.
+Cette section apparaît à la modification d'un compte de type « Standard ». Elle est entièrement en lecture seule et rappelle la situation du compte : un tableau donne, pour l'« Exercice en cours (N) », l'« Exercice N−1 » et l'« Exercice N−2 », le **Solde**, l'**Écart** et le caractère **Mouvementé**, avec le rappel « Les écarts sont calculés par rapport à l'exercice précédent. »

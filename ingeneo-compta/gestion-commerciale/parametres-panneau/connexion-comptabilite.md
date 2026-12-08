@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran commande les échanges entre la gestion commerciale et la comptabilité : écritures générées, journaux, comptes, régularisation des écarts de règlement et racines de comptes.
 
-* Pour modifier le paramétrage comptable : complétez les rubriques concernées, puis bouton \[Enregistrer].
+* Pour modifier le paramétrage comptable : complétez les sections concernées, puis bouton \[Enregistrer].
 {% endhint %}
 
 Cette page commande tout ce qui passe entre la gestion commerciale et la comptabilité : quelles écritures sont générées, dans quels journaux, sur quels comptes, et comment les petits écarts de règlement sont régularisés. C'est ici aussi que sont déclarées les racines de comptes qui servent aux propositions du logiciel et aux éditions de la balance.
@@ -16,11 +16,11 @@ Cette page commande tout ce qui passe entre la gestion commerciale et la comptab
 
 Cet écran s'ouvre par le panneau « Paramètres » : rubrique « Gestion commerciale », onglet « Connexion comptabilité », le dernier de la barre d'onglets (après Articles, Pièces commerciales, Scénarios de relance, Stock, Chorus et Identifiants API). Il n'y a pas de bandeau d'information en tête.
 
-Elle se présente en six rubriques, toutes affichées les unes sous les autres : « Fonctionnalités », « Ecarts de règlements », « Ecriture en validation », « Paramètres du plan comptable », « Paramètres de création des comptes auxiliaires » et « Eco-contribution ». Il n'y a ni liste, ni fiche, ni bouton de retour : le seul bouton de l'écran est bouton **\[Enregistrer]**, en bas.
+Elle est organisée en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche, dont une seule est affichée à la fois : « Écritures générées », « Écarts de règlement », « Écritures en validation », « Plan comptable », « Comptes auxiliaires » et « Éco-contribution ». Il n'y a ni liste, ni fiche, ni bouton de retour : le seul bouton de l'écran est bouton **\[Enregistrer]**, en bas.
 
 Plusieurs champs de comptes fonctionnent par couples : vous saisissez le numéro du compte, et le logiciel affiche à côté son libellé, que vous ne pouvez pas modifier ici. Chacun de ces couples porte un bouton **+** pour créer le compte et un pictogramme « Loupe » pour le rechercher dans le référentiel comptable. L'écran compte cinq de ces couples, et tous les cinq portent les deux commandes.
 
-## Rubrique « Fonctionnalités »
+## Section « Écritures générées »
 
 <figure><img src="../../.gitbook/assets/18-cm397-11-fonctionnalites.png" alt="Connexion comptabilité, Rubrique « Fonctionnalités »"><figcaption><p>Rubrique « Fonctionnalités »</p></figcaption></figure>
 
@@ -40,29 +40,29 @@ Plusieurs champs de comptes fonctionnent par couples : vous saisissez le numéro
 
 Un exemple de réglage utile : si vous importez vos relevés bancaires par ailleurs, activez la génération des écritures de vente et désactivez celle des écritures de règlement et de remboursement clients. Vous saisissez alors vos règlements en gestion commerciale, vous suivez vos paiements facture par facture et vous utilisez les relances automatiques, sans qu'aucune écriture de banque ne soit générée en double.
 
-## Rubrique « Ecarts de règlements »
+## Section « Écarts de règlement »
 
 <figure><img src="../../.gitbook/assets/18-cm397-12-ecarts-de-reglements.png" alt="Connexion comptabilité, Rubrique « Ecarts de règlements »"><figcaption><p>Rubrique « Ecarts de règlements »</p></figcaption></figure>
 
-Cette rubrique traite les petites différences qui empêchent de solder une facture ou un règlement au centime près. Elle s'ouvre sur un champ, **Journal par défaut**, puis se divise en deux sous-titres, **Régularisation des écarts négatifs** et **Régularisation des écarts positifs**.
+Cette section traite les petites différences qui empêchent de solder une facture ou un règlement au centime près. Elle s'ouvre sur un champ, **Journal par défaut**, puis se divise en deux sous-titres, **Régularisation des écarts négatifs** et **Régularisation des écarts positifs**.
 
-| Champ                                  | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1. **Journal par défaut**              | <p>Le journal dans lequel les écritures de régularisation seront passées. La liste ne propose que les journaux de votre dossier.<br>Chacune des deux sous-rubriques suivantes comporte les mêmes champs : un <strong>Plafond</strong>, puis le numéro du compte de régularisation, dont le libellé s'affiche à côté sans être modifiable. Le libellé <strong>Plafond</strong> apparaît donc deux fois dans la rubrique : c'est le sous-titre qui vous dit lequel vous saisissez.</p> |
-| **Régularisation des écarts négatifs** | Lors de l'affectation d'un règlement à une facture, si le solde de la facture est inférieur au plafond indiqué, le logiciel vous proposera de passer une écriture de régularisation afin de solder la facture, qui n'apparaîtra alors plus dans la liste. Indiquez un compte de charges — 658 pour « Charges diverses de gestion courante », par exemple.                                                                                                                            |
-| **Régularisation des écarts positifs** | Lors de l'affectation d'un règlement à une facture, si le montant du règlement restant à affecter est inférieur au plafond indiqué, le logiciel vous proposera de passer une écriture de régularisation afin de solder le règlement, c'est-à-dire de l'affecter totalement pour qu'il n'apparaisse plus dans la liste. Indiquez un compte de produits — 758 pour « Produits divers de gestion courante », par exemple.                                                               |
+| Champ                                  | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Journal par défaut**              | <p>Le journal dans lequel les écritures de régularisation seront passées. La liste ne propose que les journaux de votre dossier.<br>Chacune des deux sous-sections suivantes comporte les mêmes champs : un <strong>Plafond</strong>, puis le numéro du compte de régularisation, dont le libellé s'affiche à côté sans être modifiable. Le libellé <strong>Plafond</strong> apparaît donc deux fois dans la section : c'est le sous-titre qui vous dit lequel vous saisissez.</p> |
+| **Régularisation des écarts négatifs** | Lors de l'affectation d'un règlement à une facture, si le solde de la facture est inférieur au plafond indiqué, le logiciel vous proposera de passer une écriture de régularisation afin de solder la facture, qui n'apparaîtra alors plus dans la liste. Indiquez un compte de charges — 658 pour « Charges diverses de gestion courante », par exemple.                                                                                                                          |
+| **Régularisation des écarts positifs** | Lors de l'affectation d'un règlement à une facture, si le montant du règlement restant à affecter est inférieur au plafond indiqué, le logiciel vous proposera de passer une écriture de régularisation afin de solder le règlement, c'est-à-dire de l'affecter totalement pour qu'il n'apparaisse plus dans la liste. Indiquez un compte de produits — 758 pour « Produits divers de gestion courante », par exemple.                                                             |
 
-## Rubrique « Ecriture en validation »
+## Section « Écritures en validation »
 
 <figure><img src="../../.gitbook/assets/18-cm397-13-ecriture-en-validation.png" alt="Connexion comptabilité, Rubrique « Ecriture en validation »"><figcaption><p>Rubrique « Ecriture en validation »</p></figcaption></figure>
 
 **Souhaitez-vous visualiser les écritures lors de la validation des pièces ?** : interrupteur. Activé, le logiciel vous montre l'écriture générée au moment où vous validez une pièce, dans une fenêtre où vous pouvez compléter ce que la pièce ne portait pas — la ventilation analytique, les périodes d'effet. Désactivé, la validation se fait sans cet affichage.
 
-## Rubrique « Paramètres du plan comptable »
+## Section « Plan comptable »
 
 <figure><img src="../../.gitbook/assets/18-cm397-14-parametres-du-plan-comptable.png" alt="Connexion comptabilité, Rubrique « Paramètres du plan comptable »"><figcaption><p>Rubrique « Paramètres du plan comptable »</p></figcaption></figure>
 
-La rubrique s'ouvre sur deux consignes affichées à l'écran : « Pour les éditions de la balance générale et les opérations de clôture, veuillez indiquer les racines générales », puis « Veuillez indiquer les racines des comptes ci-dessous (par défaut, un compte sera enregistré dans la catégorie "Divers") ».
+La section s'ouvre sur deux consignes affichées à l'écran : « Pour les éditions de la balance générale et les opérations de clôture, veuillez indiquer les racines générales », puis « Veuillez indiquer les racines des comptes ci-dessous (par défaut, un compte sera enregistré dans la catégorie "Divers") ».
 
 Les trois premiers champs sont les racines générales : **Comptes de bilan**, **Comptes de résultat** et **Comptes hors bilan**. Un intervalle s'y écrit avec un tiret — par exemple 1-5 pour les classes 1 à 5.
 
@@ -72,21 +72,21 @@ Une nature peut réunir plusieurs racines : elles s'écrivent alors séparées p
 
 Un compte dont la racine ne figure dans aucune de ces natures est enregistré dans la catégorie « Divers ».
 
-## Rubrique « Paramètres de création des comptes auxiliaires »
+## Section « Comptes auxiliaires »
 
 <figure><img src="../../.gitbook/assets/18-cm397-15-parametres-de-creation-des-comptes-auxiliaires.png" alt="Connexion comptabilité, Rubrique « Paramètres de création des comptes auxiliaires »"><figcaption><p>Rubrique « Paramètres de création des comptes auxiliaires »</p></figcaption></figure>
 
-La rubrique s'ouvre sur la consigne affichée « Veuillez indiquer les racines à utiliser pour la création des comptes auxiliaires ».
+La section s'ouvre sur la consigne affichée « Veuillez indiquer les racines à utiliser pour la création des comptes auxiliaires ».
 
-Les comptes auxiliaires étant tenus dans un fichier distinct des comptes généraux, cette rubrique dit par quoi commence le numéro d'un compte auxiliaire selon la nature du tiers. Cinq champs, dans cet ordre : **Divers**, **Clients**, **Fournisseurs**, **Salariés** et **Aucun**. La valeur usuelle est une lettre — C pour les clients, F pour les fournisseurs, S pour les salariés, D pour les divers.
+Les comptes auxiliaires étant tenus dans un fichier distinct des comptes généraux, cette section dit par quoi commence le numéro d'un compte auxiliaire selon la nature du tiers. Cinq champs, dans cet ordre : **Divers**, **Clients**, **Fournisseurs**, **Salariés** et **Aucun**. La valeur usuelle est une lettre — C pour les clients, F pour les fournisseurs, S pour les salariés, D pour les divers.
 
-Ces racines sont reprises par le logiciel au moment de créer un compte auxiliaire, en même temps que le compte collectif indiqué dans la rubrique « Fonctionnalités ».
+Ces racines sont reprises par le logiciel au moment de créer un compte auxiliaire, en même temps que le compte collectif indiqué dans la section « Écritures générées ».
 
-## Rubrique « Eco-contribution »
+## Section « Éco-contribution »
 
 <figure><img src="../../.gitbook/assets/18-cm397-16-eco-contribution.png" alt="Connexion comptabilité, Rubrique « Eco-contribution »"><figcaption><p>Rubrique « Eco-contribution »</p></figcaption></figure>
 
-La rubrique s'ouvre sur la consigne affichée « Si certains des articles vendus sont soumis à l'éco-contribution, indiquez le numéro de compte de comptabilisation de la taxe. Si vous ne le renseignez pas, elle sera comptabilisée dans le compte de vente de chaque article. »
+La section s'ouvre sur la consigne affichée « Si certains des articles vendus sont soumis à l'éco-contribution, indiquez le numéro de compte de comptabilisation de la taxe. Si vous ne le renseignez pas, elle sera comptabilisée dans le compte de vente de chaque article. »
 
 **Numéro de compte de l'éco-contribution** : facultatif. Son libellé s'affiche à côté du numéro, sans être modifiable. Un bouton **+** vous permet de créer le compte si nécessaire, et le pictogramme « Loupe » de le rechercher.
 

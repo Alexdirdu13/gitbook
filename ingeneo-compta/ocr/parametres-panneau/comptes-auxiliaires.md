@@ -7,7 +7,7 @@
 {% hint style="success" %}
 **En bref** — Cet écran administre les comptes auxiliaires (clients, fournisseurs, salariés, divers) de l'exercice en cours, avec leurs adresses, propriétés, coordonnées bancaires et règles d'approbation.
 
-* Pour retrouver des comptes : saisissez un numéro, choisissez une catégorie, puis bouton \[Filtrer].
+* Pour retrouver des comptes : saisissez un numéro dans la barre de recherche, choisissez une catégorie, ou cliquez sur « Mouvementés ».
 * Pour compléter l'adresse d'un tiers à partir de son Siren : renseignez le « N° de Siren », puis bouton \[Lire Siren].
 * Pour modifier plusieurs comptes à la fois : bouton \[Modifications en série].
 {% endhint %}
@@ -16,11 +16,15 @@ Cette option permet d'administrer les comptes auxiliaires de l'exercice (dossier
 
 <figure><img src="../../.gitbook/assets/33-cm390.jpg" alt="Écran Comptes auxiliaires"><figcaption><p>Écran « Comptes auxiliaires » de la nouvelle interface</p></figcaption></figure>
 
-Vous pouvez filtrer l'affichage des comptes de votre plan comptable en saisissant un numéro de compte, en choisissant une catégorie (clients, fournisseurs, salariés ou divers) et en n’affichant que les comptes mouvementés ou tous les comptes. Pour appliquer vos critères, cliquez sur le bouton **\[Filtrer]**.
+Vous pouvez filtrer l'affichage des comptes de votre plan comptable en saisissant un numéro de compte, en choisissant une catégorie (clients, fournisseurs, salariés ou divers) et en cliquant sur le groupe de boutons « Comptes » placé au-dessus de la liste, avec un compteur sur chaque bouton : « Tous » ou « Mouvementés ». Ce groupe remplace le menu « Filtres spéciaux ».
 
 La suppression d’un compte n'est possible qu'à la condition qu’aucune écriture n’ait été passée sur l’exercice pour le compte concerné.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales » et « Identification »
+
+La fiche d'un compte auxiliaire est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), regroupées sous deux intitulés dans la liste de gauche. Sous « Identité » : « Informations générales », « Identification », « Adresses », « Coordonnées bancaires » et « Documents ». Sous « Comptabilité » : « Saisie », « Options du compte », « Prestataire », « Approbation » et « Soldes ».
+
+Dans le tableau ci-dessous, les champs « Compte collectif », « Catégorie », « Observations », « Numéro de compte », « Intitulé du compte » et « Mode de règlement » sont dans la section « Informations générales » ; « N° de TVA intracommunautaire », « N° de Siren », « Forme juridique », « Code DGFIP », « Code juridique usuel », « Capital » et « Code NAF » sont dans la section « Identification ». La section « Informations générales » comporte aussi, sous l'intertitre « Traçabilité », la date de création.
 
 <figure><img src="../../.gitbook/assets/33-cm390-11-informations-generales.png" alt="Comptes auxiliaires, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -28,7 +32,7 @@ La suppression d’un compte n'est possible qu'à la condition qu’aucune écri
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1. **Compte collectif**          | Le compte collectif doit obligatoirement être renseigné. Un compte auxiliaire est obligatoirement rattaché à un seul compte collectif.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | 2. **Catégorie**                 | <p>La catégorie est automatiquement renseignée en fonction du compte collectif auquel vous avez rattaché le compte.<br>L’application gère 4 catégories de comptes auxiliaires : Clients / Fournisseurs / Salariés et Divers.</p>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| 3. **Observations**              | <p>Zone de texte libre.<br>Les zones <strong>Créé le</strong> et <strong>Par</strong> sont des zones d'affichage renseignées par le logiciel.</p>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| 3. **Observations**              | <p>Zone de texte libre.<br>La zone <strong>Créé le</strong> est une zone d'affichage renseignée par le logiciel.</p>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | **Intitulé du compte collectif** | Il est affiché automatiquement pour contrôle.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | **Numéro de compte**             | <p>Le numéro de compte doit être unique et n’est plus modifiable après création du compte.<br>Si dans la page « Paramètres généraux » vous avez indiqué un préfixe, il est automatiquement proposé en fonction de la catégorie de compte que le logiciel a détecté à l'aide du compte collectif. En effet, un compte auxiliaire ne peut être rattaché qu'à une seule catégorie de comptes collectifs. Le compte collectif qui est associé au compte auxiliaire sera donc modifiable en saisie pourvu que le nouveau compte collectif soit de la même catégorie (clients, fournisseurs, salariés ou divers).<br>Le logiciel vous propose le préfixe que vous avez éventuellement paramétré dans les paramètres généraux.</p> |
 | **Intitulé du compte**           | Ce champ pourra être automatiquement repris dans les libellés d'écritures et est modifiable à tout moment.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
@@ -37,7 +41,7 @@ La suppression d’un compte n'est possible qu'à la condition qu’aucune écri
 | **Mode de règlement**            | Champ facultatif. Il s'agit du mode de règlement par défaut qui sera repris en différents lieux du logiciel. Les valeurs proposées sont « Chèques », « Carte bancaire », « Prélèvement », « Virement » et « Espèces ».                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Soumis à TVA autoliquidée**    | Ce champ est notamment utile pour générer les écritures d'autoliquidation de la TVA intracommunautaire dans le module OCR lorsqu'un fournisseur est situé dans la zone CEE. Les valeurs proposées sont « Non soumis », « Acquisitions intracommunautaires de biens », « Prestations de services intracommunautaires », « Importations hors EU » et « Sous-traitance BTP ».                                                                                                                                                                                                                                                                                                                                                  |
 
-## Rubrique « Adresses »
+## Section « Adresses »
 
 Un compte auxiliaire peut contenir autant d'adresses que vous le souhaitez. Chaque adresse doit contenir au moins un intitulé, un nom de contact et sa civilité.
 
@@ -47,7 +51,7 @@ Le « Code Officiel Géographique Insee » est nécessaire pour la DAS2.
 
 Les adresses sont communes aux fichiers clients et comptes auxiliaires.
 
-## Rubrique « Propriétés »
+## Section « Saisie », intertitre « Propriétés »
 
 <figure><img src="../../.gitbook/assets/33-cm390-12-proprietes.png" alt="Comptes auxiliaires, Rubrique « Propriétés »"><figcaption><p>Rubrique « Propriétés »</p></figcaption></figure>
 
@@ -61,7 +65,7 @@ Si la catégorie est « Salariés », le sens par défaut se positionne automati
 
 Si la catégorie est « Divers », le sens par défaut se positionne automatiquement sur « Débit ».
 
-## Rubrique « Accélérateur de saisie »
+## Section « Saisie », intertitre « Accélérateur de saisie »
 
 <figure><img src="../../.gitbook/assets/33-cm390-13-accelerateur-de-saisie.png" alt="Comptes auxiliaires, Rubrique « Accélérateur de saisie »"><figcaption><p>Rubrique « Accélérateur de saisie »</p></figcaption></figure>
 
@@ -75,16 +79,16 @@ Vous avez la possibilité de définir un accélérateur de saisie qui générera
 | 2. **Code TVA**     | Si un code et un taux sont renseignés, l’écriture générée comprend une ligne de TVA dont le montant est calculé automatiquement. |
 | 3. **N° de compte** | Choisissez parmi les comptes de TVA celui qui devra être repris dans l'écriture.                                                 |
 
-## Rubrique « Prestataire »
+## Section « Prestataire »
 
-Cette rubrique n'est disponible que pour les comptes auxiliaire de catégorie « Fournisseurs ».
+Cette section n'est disponible que pour les comptes auxiliaire de catégorie « Fournisseurs ».
 
 | Champ                                          | Ce qu'il faut savoir                                                                                                                                                                                                                          |
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Prestataire de services au sens de la DAS2** | Si le compte auxiliaire correspond à un prestataire de services, vous pouvez répondre « Oui » pour l’intégrer à votre déclaration DAS2. Entrez ensuite la profession et s'il s'agit d'une « Personne morale » ou d'une « Personne physique ». |
 | **Prestataire de services au sens de la TVA**  | Cette option est à activer pour les prestataires de services qui n'ont pas opté pour la TVA sur les débits.                                                                                                                                   |
 
-## Rubrique « Coordonnées bancaires »
+## Section « Coordonnées bancaires »
 
 Vous avez la possibilité de créer autant de banques que nécessaire pour un tiers.
 
@@ -92,30 +96,32 @@ Vous avez la possibilité de créer autant de banques que nécessaire pour un ti
 
 **Référence unique de mandat** et **Date de signature de mandat :** ces deux champs sont utilisés pour déclencher les prélèvements automatiques. Reportez-vous à l'aide traitant de ce sujet pour plus d'informations.
 
-## Rubrique « Devises »
+## Section « Options du compte », intertitre « Devises »
 
 <figure><img src="../../.gitbook/assets/33-cm390-15-devises.png" alt="Comptes auxiliaires, Rubrique « Devises »"><figcaption><p>Rubrique « Devises »</p></figcaption></figure>
+
+La section « Options du compte » réunit, sous des intertitres, des réglages qui avaient chacun leur rubrique : « Analytique » (la question **Gérer ce compte analytiquement**, avec les axes à cocher et une ventilation type pour chacun) et « Devises ». Son résumé mentionne aussi les échéances et les quantités.
 
 | Champ                                 | Ce qu'il faut savoir                                                                                                                                                                                                                                                                       |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1. **Autoriser la saisie en devises** | <p>Si cette option est activée, vous pourrez saisir, dans ce compte, des écritures dans d'autres devises que la devise locale indiquée dans la page « Multimodules ».<br>Pour saisir des écritures en devises, il faut que cette même option soit activée dans les journaux concernés.</p> |
 | **Devise par défaut pour ce compte**  | Cette option n'est affichée que si vous avez autorisé la saisie en devises. Choisissez dans le sélecteur la devise qui sera proposée par défaut lors de la saisie d'une écriture sur ce compte. La devise pourra être modifiée lors de la saisie de chaque écriture.                       |
 
-## Rubrique « Approbation »
+## Section « Approbation »
 
-Cette rubrique n'est disponible que pour les comptes auxiliaires de catégorie « Fournisseurs ». Elle comporte deux interrupteurs, activés ou désactivés : **Les factures de ce fournisseurs doivent-elles être approuvées automatiquement ?** et **Souhaitez-vous attribuer un circuit d’approbation particulier pour ce fournisseur ?**
+Cette section n'est disponible que pour les comptes auxiliaires de catégorie « Fournisseurs ». Elle comporte deux interrupteurs, activés ou désactivés : **Les factures de ce fournisseurs doivent-elles être approuvées automatiquement ?** et **Souhaitez-vous attribuer un circuit d’approbation particulier pour ce fournisseur ?**
 
 Les circuits d'approbation se paramètrent dans la page « Circuits d’approbation ».
 
-## Rubrique « Soldes »
+## Section « Soldes »
 
-Cette rubrique contient un certain nombre de valeurs (Solde n-1, Solde n-2, Ecart n vs n-1 et Ecart n-1 vs n-2) qui sont calculées et mises à jour par le logiciel au moment où vous entrez dans la fiche du compte.
+Cette section contient un certain nombre de valeurs (Solde n-1, Solde n-2, Ecart n vs n-1 et Ecart n-1 vs n-2) qui sont calculées et mises à jour par le logiciel au moment où vous entrez dans la fiche du compte.
 
-## Rubrique « Documents »
+## Section « Documents »
 
-Cette rubrique présente les documents rattachés au compte, dans une liste comportant les colonnes **Description**, **Nom du fichier**, **Date** et **Créé par**.
+Cette section présente les documents rattachés au compte, dans une liste comportant les colonnes **Description**, **Nom du fichier**, **Date** et **Créé par**. Tant qu'aucun document n'est lié, elle affiche « Aucun document lié ».
 
-Trois boutons permettent d'y ajouter un document : bouton **\[Nouveau doc depuis mon poste]**, bouton **\[Nouveau doc depuis la GED]** et bouton **\[Nouveau doc depuis l'OCR]**.
+Le bouton « Lier un document » permet d'en rattacher un.
 
 ## Bouton \[Modifications en série]
 

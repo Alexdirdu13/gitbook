@@ -49,7 +49,7 @@ Situé dans la barre du bas, à droite, hors du tableau, il ouvre une fiche vier
 
 ## Bouton \[Supprimer]
 
-Il apparaît dans le bandeau de sélection, qui s'affiche au bas de l'écran dès qu'une ligne est sélectionnée (« 1 famille d'articles sélectionnée », avec le lien « Tout désélectionner ») et remplace alors la barre où figure \[Créer une famille d'articles]. Il supprime en une fois, après confirmation, toutes les familles sélectionnées. Les règles de suppression décrites ci-dessus s'appliquent de la même façon.
+Il apparaît dans le bandeau de sélection, qui s'affiche au-dessus du pied de l'écran dès qu'une ligne est sélectionnée (« 1 famille d'articles sélectionnée », avec une croix « × » qui annule la sélection, comme la touche Échap) ; la barre où figure \[Créer une famille d'articles] reste affichée. Il supprime en une fois, après confirmation, toutes les familles sélectionnées. Les règles de suppression décrites ci-dessus s'appliquent de la même façon.
 
 ## Rubrique « Informations générales »
 

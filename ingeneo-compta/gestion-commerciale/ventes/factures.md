@@ -79,18 +79,14 @@ Situé en bas à droite de l'écran, il ouvre une fiche de facture vide. Les rub
 
 <figure><img src="../../.gitbook/assets/18-cm281-11-informations-generales.png" alt="Factures clients, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-| Champ                         | Ce qu'il faut savoir                                                                                                                                                |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Etat**                   | Reprend la valeur décrite à la rubrique des colonnes de la liste.                                                                                                   |
-| 3. **Statut**                 | Indique si la facture est validée ou non. Ce champ n'est jamais saisissable.                                                                                        |
-| 4. **N° de facture**          | Champ obligatoire. Le numéro est attribué automatiquement en fonction de la règle de création indiquée dans le menu « Paramètres », option « Pièces commerciales ». |
-| **Trou dans la numérotation** | Pour éviter la présence de « trous » dans la numérotation des factures, il est nécessaire de décrire le fonctionnement de la numérotation.                          |
+| Champ                         | Ce qu'il faut savoir                                                                                                                                                                                                                                                              |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Etat**                   | Reprend la valeur décrite à la rubrique des colonnes de la liste.                                                                                                                                                                                                                 |
+| 3. **Statut**                 | Indique si la facture est validée ou non. Ce champ n'est jamais saisissable.                                                                                                                                                                                                      |
+| 4. **N° de facture**          | Champ obligatoire. Le numéro est attribué automatiquement en fonction de la règle de création indiquée dans le menu « Paramètres », option « Pièces commerciales ». Il n'est attribué qu'à la validation de la facture : d'ici là, le champ affiche « Attribué à la validation ». |
+| **Trou dans la numérotation** | Pour éviter la présence de « trous » dans la numérotation des factures, il est nécessaire de décrire le fonctionnement de la numérotation.                                                                                                                                        |
 
-Lorsque vous créez une facture, le numéro est automatiquement affecté à la nouvelle facture. Si vous n'allez pas au bout de cette création (que vous annulez l'opération), le numéro sera libéré et réattribué à la prochaine facture.
-
-Par contre, si vous créez la facture n° 100 au 12 janvier, la facture 101 au 14 janvier et enfin la facture 102 au 18 janvier et que vous ne les validiez pas, si vous détruisez la facture 100, ce numéro ne sera pas réutilisé car non seulement les numéros de factures doivent se suivre mais ils doivent respecter la chronologie.
-
-En revanche, dans ce même exemple, si vous détruisez ensuite les factures 101 et 102, la prochaine facture sera bien créée cette fois avec le n° 100 car il n'y a plus de facture suivant ce numéro.
+Le numéro n'est attribué à la facture qu'à sa validation : un brouillon enregistré, imprimé ou envoyé par e-mail n'en a pas, et ne crée donc pas de trou dans la numérotation. C'est ce que rappelle le pictogramme d'information placé à droite du champ.
 
 {% hint style="info" %}
 Notez que si un trou apparaît dans la numérotation et que les factures sont à la même date, vous pouvez combler ce trou en vous rendant dans le menu « Paramètres », option « Pièces commerciales » et en modifiant le numéro séquentiel de la facture pour indiquer celui du trou. Une fois la facture créée et le trou comblé, modifiez à nouveau le numéro séquentiel.
@@ -262,9 +258,7 @@ La facture au format .PDF est attachée à chaque ligne d'écriture générée.
 
 La commande « Valider » présente sur la ligne de la facture donne accès à la même fonction.
 
-## Bouton \[Dévalider]
-
-Ce bouton n'est présent que sur une facture validée, et seulement si votre profil vous en donne le droit. L'écriture comptable correspondante est supprimée de la comptabilité et, si elle était lettrée avec d'autres écritures, les lettrages sont eux aussi supprimés. L'événement éventuellement créé dans le module de gestion bancaire est également supprimé, afin qu'une nouvelle validation ne le fasse pas apparaître en double.
+Une facture validée ne se dévalide pas : sa fiche ne porte pas de bouton de dévalidation.
 
 ## Boutons \[Edition], \[Edition originale] et \[Edition duplicata]
 
@@ -326,7 +320,7 @@ Les colonnes des tableaux de lignes, articles et notes de factures, ne sont pas 
 
 La flèche « Revenir en arrière », à gauche du fil d'Ariane, quitte la fiche et ramène à la liste des factures, sans enregistrer les modifications en cours.
 
-## Bouton \[Validations groupées] et Bouton \[Dévalidations groupées]
+## Bouton \[Validations groupées]
 
 Dans le bandeau de sélection qui s'affiche en bas de l'écran, bouton **\[Validations groupées]** (comme bouton **\[Impressions groupées]**, décrit plus bas) n'apparaît que lorsque deux factures au moins sont sélectionnées.
 
@@ -334,7 +328,7 @@ bouton **\[Validations groupées]** : pour éviter de valider les factures une �
 
 Par défaut, le logiciel traite les factures de tous les clients, mais vous avez la possibilité de restreindre le traitement en indiquant les seuls clients concernés. Pour les choisir, saisissez quelques caractères du nom recherché et retenez l'un de ceux qui vous sont alors proposés ; répétez l'opération pour sélectionner plusieurs clients. Vous pouvez également utiliser le pictogramme « Loupe » et les sélectionner dans la fenêtre. Cliquez ensuite sur bouton **\[Valider]** pour lancer le traitement.
 
-bouton **\[Dévalidations groupées]** : il n'est présent que si votre profil vous en donne le droit et dévalide en une seule fois toutes les factures validées que vous avez cochées. Si aucune facture validée n'est cochée, le message « Vous devez sélectionner au moins une facture validée. » est affiché. Dans le cas contraire, le logiciel vous demande de confirmer la dévalidation du nombre de factures concernées, les factures non validées cochées étant déduites du compte. Certaines factures peuvent ne pas être dévalidables, par exemple si un paiement leur a été affecté : le message de fin vous indique alors combien de factures ont été dévalidées et combien ne l'ont pas été.
+Il n'y a pas de dévalidation groupée.
 
 ## Bouton \[Impressions groupées]
 

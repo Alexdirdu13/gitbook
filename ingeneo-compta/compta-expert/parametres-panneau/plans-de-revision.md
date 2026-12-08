@@ -37,9 +37,9 @@ La commande **Modifier** n'est pas exposée sur toutes les lignes : certains mod
 
 ## La fiche d'un modèle
 
-La fiche s'ouvre par la commande **Modifier** d'une ligne. Elle comporte trois rubriques, dans l'ordre suivant, puis, en bas à droite, le bouton **\[Enregistrer]**. Pour revenir à la liste sans enregistrer, cliquez sur la flèche « < » située à gauche du menu du haut du panneau : le bouton \[Retour] n'est plus proposé.
+La fiche s'ouvre par la commande **Modifier** d'une ligne. Elle est organisée en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois, dans l'ordre suivant, puis, en bas à droite, le bouton **\[Enregistrer]**. Pour revenir à la liste sans enregistrer, cliquez sur la flèche « < » située à gauche du menu du haut du panneau : le bouton \[Retour] n'est plus proposé.
 
-**Rubrique « Informations générales »**
+**Section « Informations générales »** (résumé « Nom, intervenants, description »)
 
 * **Libellé** : le nom du modèle. Ce champ est obligatoire.
 * **Souhaitez-vous rendre obligatoire le nom du réviseur** : interrupteur désactivé par défaut, et une icône d'information « i » l'accompagne.
@@ -47,22 +47,22 @@ La fiche s'ouvre par la commande **Modifier** d'une ligne. Elle comporte trois r
 * **Souhaitez-vous rendre obligatoire le nom de l'expert-comptable** : même principe pour le nom de l'expert-comptable. Il est activé par défaut.
 * **Descriptif** : une zone de saisie de plusieurs lignes, facultative.
 
-**Rubrique « Eléments constitutifs du dossier de révision »**
+**Section « Éléments constitutifs »** (résumé « Chapitres et points de contrôle »)
 
-Cette rubrique porte la liste hiérarchique des éléments du plan. Elle n'est pas paginée : toutes les lignes sont affichées. Elle comporte deux colonnes de données :
+Cette section, qui s'appelait « Eléments constitutifs du dossier de révision » avant la refonte, porte la liste hiérarchique des éléments du plan. Elle n'est pas paginée : toutes les lignes sont affichées. Elle comporte deux colonnes de données :
 
 * **Type de ligne** : la nature de l'élément — « Chapitre obligatoire », « Elément obligatoire », « Chapitre », « Sous-chapitre », « Point de contrôle » ou « Synthèse de cycle ».
 * **Libellé** : le libellé de l'élément.
 
-Deux boutons accompagnent cette rubrique : le bouton **\[Nouvel élément]** et le bouton **\[Supprimer la sélection]**.
+Deux boutons accompagnent cette section : le bouton **\[Ajouter un élément]** et le bouton **\[Supprimer la sélection]**.
 
-**Rubrique « Feuilles de travail standards »**
+**Section « Feuilles de travail »** (résumé « Feuilles standards »)
 
-Cette rubrique s'ouvre sur la phrase « Indiquez parmi toutes les feuilles de calcul et feuilles rédactionnelles disponibles celles qui seront proposées dans le dossier de révision. »
+Cette section, qui s'appelait « Feuilles de travail standards » avant la refonte, s'ouvre sur la phrase « Indiquez parmi toutes les feuilles de calcul et feuilles rédactionnelles disponibles celles qui seront proposées dans le dossier de révision. »
 
 Elle présente un interrupteur sans texte par feuille disponible, réparti en deux sous-rubriques : **Feuilles de calcul** puis **Feuilles rédactionnelles**, chacune accompagnée d'un compteur (« 18 / 30 activées » sur le modèle relevé). Activez les feuilles que vous voulez voir proposées dans les dossiers de révision créés à partir de ce plan.
 
-Les boutons **\[Tout sélectionner]** et **\[Tout désélectionner]**, placés en tête de la rubrique, vous permettent de basculer d'un seul geste l'ensemble des feuilles.
+Les boutons **\[Tout sélectionner]** et **\[Tout désélectionner]**, placés en tête de la section, vous permettent de basculer d'un seul geste l'ensemble des feuilles.
 
 ## Autres vues de l'écran
 

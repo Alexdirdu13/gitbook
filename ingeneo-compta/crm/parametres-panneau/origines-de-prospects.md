@@ -52,11 +52,11 @@ Placé en bas à droite de l'écran, il ouvre une fiche vide, pour créer une or
 
 Dès qu'une ligne est sélectionnée, un bandeau apparaît en bas de l'écran avec un bouton \[Supprimer] : il supprime en une fois, après confirmation, toutes les origines que vous avez sélectionnées. Le logiciel les traite les unes après les autres et s'arrête à la première qu'il ne peut pas supprimer : si l'une d'elles est affectée à un prospect, il vous affiche le même refus qu'à la suppression ligne à ligne, et les origines suivantes de votre sélection ne sont pas traitées.
 
-## La fiche d'une origine — rubrique « Informations générales »
+## La fiche d'une origine — section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/14-cm243-11-informations-generales.png" alt="Origines de prospects, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-La fiche ne comporte qu'une rubrique et deux champs. La création et la modification présentent exactement le même formulaire, et les deux champs restent modifiables après enregistrement, y compris le libellé. Aucun identifiant n'est affiché.
+La fiche ne comporte qu'une [section](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) et deux champs. La création et la modification présentent exactement le même formulaire, et les deux champs restent modifiables après enregistrement, y compris le libellé. Aucun identifiant n'est affiché.
 
 | Champ                                                   | Ce qu'il faut savoir                                                                                                                                                                                                                                                          |
 | ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

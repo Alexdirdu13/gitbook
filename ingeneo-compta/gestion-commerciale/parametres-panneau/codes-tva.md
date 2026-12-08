@@ -31,7 +31,7 @@ Elle présente les colonnes suivantes :
 | **Libellé**    | Le libellé du code, celui qui est proposé dans le sélecteur « Code TVA » des fiches articles. |
 | **Par défaut** | « Oui » sur le code retenu comme code par défaut, « Non » sur les autres.                     |
 
-Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne, un second clic la désélectionne, et le lien « Sélectionner la page », sous la liste, sélectionne toutes les lignes affichées. Tant qu'une ligne est sélectionnée, un bandeau « 1 code TVA sélectionné » avec le lien « Tout désélectionner » remplace le bouton de création ; il ne porte aucun autre bouton. Le fonctionnement des listes du logiciel, la personnalisation des colonnes et la barre de pagination sont décrits dans le chapitre « Généralités » en tête de la présente aide.
+Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne, un second clic la désélectionne, et le lien « Sélectionner la page », sous la liste, sélectionne toutes les lignes affichées. Tant qu'une ligne est sélectionnée, un bandeau « 1 code TVA sélectionné » apparaît au-dessus du pied de l'écran, où le bouton de création reste affiché ; il ne porte aucun autre bouton, seulement une croix « × » qui annule la sélection (la touche Échap aussi). Le fonctionnement des listes du logiciel, la personnalisation des colonnes et la barre de pagination sont décrits dans le chapitre « Généralités » en tête de la présente aide.
 
 {% hint style="info" %}
 Notez que le sélecteur « Code TVA » des fiches articles propose une entrée « Sans TVA » qui ne figure pas dans cette liste : ce n'est pas un code TVA, c'est l'absence de code.
@@ -53,7 +53,9 @@ Ce menu est proposé sur toutes les lignes, y compris sur le code retenu comme c
 
 Il est en bas à droite de l'écran, hors de la liste, et ouvre une fiche vierge pour créer un code TVA. C'est le seul bouton de la barre du bas : la suppression se fait ligne par ligne, avec l'entrée « Supprimer » du menu « Autres actions ».
 
-## Rubrique « Informations générales »
+La fiche d'un code TVA est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (« Code, taux, libellé »), « TVA déductible » (« Comptes et contreparties d'autoliquidation ») et « TVA collectée » (« Comptes sur débits et sur encaissements »).
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/18-cm467-11-informations-generales.png" alt="Codes TVA, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -64,7 +66,7 @@ Il est en bas à droite de l'écran, hors de la liste, et ouvre une fiche vierge
 | 3. **Libellé**                            | C'est ce libellé, et non le code, qui est proposé dans les sélecteurs de code TVA des fiches articles et des pièces commerciales : choisissez-le parlant.                                                                                                               |
 | 4. **Est-ce le taux de TVA par défaut ?** | L'interrupteur activé, ce code est proposé chaque fois qu'un code TVA est demandé, par exemple à la création d'un article. Un seul code peut être le code par défaut : en désigner un nouveau retire ce statut au précédent. En création, l'interrupteur est désactivé. |
 
-## Rubrique « TVA déductible »
+## Section « TVA déductible »
 
 <figure><img src="../../.gitbook/assets/18-cm467-12-tva-deductible.png" alt="Codes TVA, Rubrique « TVA déductible »"><figcaption><p>Rubrique « TVA déductible »</p></figcaption></figure>
 
@@ -91,17 +93,17 @@ Les lignes suivantes concernent les opérations pour lesquelles vous êtes redev
 
 Chacune de ces lignes porte, à droite du compte de TVA, un second compte intitulé **Contrepartie :** avec sa propre loupe de recherche et son intitulé en lecture seule. C'est le compte de TVA collectée qui fait face au compte de TVA déductible dans l'écriture d'autoliquidation. Il est repris de la fiche du compte de TVA déductible ; si vous le modifiez ici, il est également modifié dans la fiche du compte.
 
-## Rubrique « TVA collectée »
+## Section « TVA collectée »
 
 <figure><img src="../../.gitbook/assets/18-cm467-14-tva-collectee.png" alt="Codes TVA, Rubrique « TVA collectée »"><figcaption><p>Rubrique « TVA collectée »</p></figcaption></figure>
 
-Indiquez ici tous les numéros de comptes qui devront être utilisés lors de la génération d'écritures de TVA collectée liées à ce code TVA. Les deux lignes fonctionnent comme celles de la rubrique précédente — saisie, loupe, pictogramme de création, intitulé en lecture seule — mais sans compte de contrepartie :
+Indiquez ici tous les numéros de comptes qui devront être utilisés lors de la génération d'écritures de TVA collectée liées à ce code TVA. Les deux lignes fonctionnent comme celles de la section précédente — saisie, loupe, pictogramme de création, intitulé en lecture seule — mais sans compte de contrepartie :
 
 * **Sur débits** : le compte de TVA collectée sur les débits, employé pour les ventes de biens.
 * **Sur encaissements** : le compte de TVA collectée sur les encaissements, employé pour les prestations de services.
 
 {% hint style="warning" %}
-Attention, l'intitulé « Sur débits » figure dans les deux rubriques de la fiche : celui qui vous intéresse est celui de la rubrique où vous vous trouvez. Notez également que la TVA déductible parle de « décaissements » là où la TVA collectée parle d'« encaissements ».
+Attention, l'intitulé « Sur débits » figure dans les deux sections de la fiche : celui qui vous intéresse est celui de la section où vous vous trouvez. Notez également que la TVA déductible parle de « décaissements » là où la TVA collectée parle d'« encaissements ».
 {% endhint %}
 
 C'est le champ « Type d'opération » de la fiche article qui décide, entre ces deux comptes, lequel sera employé pour une vente donnée.
@@ -110,7 +112,7 @@ C'est le champ « Type d'opération » de la fiche article qui décide, entre ce
 
 <figure><img src="../../.gitbook/assets/18-cm467-15-bouton-enregistrer-enregistrer.png" alt="Codes TVA, Bouton [Enregistrer]"><figcaption><p>Bouton [Enregistrer]</p></figcaption></figure>
 
-Il enregistre la fiche et vous ramène à la liste des codes TVA.
+Il enregistre la fiche et vous ramène à la liste des codes TVA. La barre commune du bas de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé.
 
 ## Retour à la liste
 

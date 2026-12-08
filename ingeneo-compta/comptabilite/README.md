@@ -2,6 +2,10 @@
 
 Cette partie de l'aide décrit les écrans du module **Comptabilité** dans la nouvelle interface.
 
+{% hint style="info" %}
+**Comptabilité et Compta expert sont le même module.** Il s'appelle Comptabilité pour une entreprise et Compta expert pour un cabinet. La saisie, la révision, les éditions (grand livre, balances, journaux), le lettrage, l'import et le rapprochement sont décrits dans la partie [Compta expert](../compta-expert/).
+{% endhint %}
+
 ## Traitements
 
 * [Ecritures supprimées](../compta-expert/traitements/ecritures-supprimees.md) — page commune avec un autre module

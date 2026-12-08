@@ -120,7 +120,7 @@ Vous pouvez joindre des documents à la mission — une lettre de mission qui n'
 **Cette mission doit elle être reconduite automatiquement** : un interrupteur, désactivé par défaut. Activé, le logiciel crée de lui-même, le lendemain de la date de fin de celle-ci, une nouvelle mission de même durée. Comme le précise le texte affiché sous l'option, il faut pour cela que la mission ait été validée et porte le statut « En cours ». Le logiciel vous demande de décrire la nouvelle mission :
 
 * **Statut des nouvelles missions** : obligatoire, **En cours** ou **Proposée**. Une mission créée directement « En cours » n'a pas à être validée ensuite ;
-* **Libellé des nouvelles missions** : obligatoire, 40 caractères au plus ;
+* **Libellé des nouvelles missions** : obligatoire, 40 caractères au plus. Un pictogramme d'information, à droite du champ, affiche au survol « Année de fin de mission : \[GIANNEEFIN] » : vous pouvez écrire ce code entre crochets dans le libellé pour y faire figurer l'année de fin de mission ;
 * **Pourcentage d'inflation** : facultatif, et réservé à une mission au forfait. Si vous le renseignez, le **Niveau de l'arrondi** (**Aucun**, **Entier**, **Dizaine**, **Centaine** ou **Millier**) et la **Borne des arrondis** (**La plus proche**, **Borne inférieure** ou **Borne supérieure**) deviennent obligatoires.
 
 ## Les boutons au bas de la fiche

@@ -21,7 +21,7 @@ L'écran présente la liste des régimes de TVA du dossier, une ligne par régim
 
 Au-dessus de la liste, la barre « Rechercher un régime de TVA… » et les boutons \[Filtres], \[Vue] et \[Exporter] permettent de chercher un régime, de filtrer la liste, de personnaliser les colonnes et de l'imprimer ou de l'exporter.
 
-Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne, un second clic la désélectionne. Sous la liste, le lien « Sélectionner la page » sélectionne toutes les lignes affichées et le lien « Tout sélectionner (5) » étend la sélection à toutes les pages (le nombre entre parenthèses est celui des régimes de la liste). Tant qu'une ligne est sélectionnée, un bandeau « 1 régime de TVA sélectionnée » avec le lien « Tout désélectionner » et le bouton \[Supprimer] remplace le bouton de création. Au survol d'une ligne, le pictogramme « Autres actions » (trois points verticaux) apparaît à droite de la ligne. Il ouvre deux entrées : « Modifier » ouvre la fiche du régime et « Supprimer » le supprime ; il n'y a pas d'entrée « Dupliquer » sur cet écran.
+Il n'y a pas de case à cocher : un clic sur une ligne la sélectionne, un second clic la désélectionne. Sous la liste, le lien « Sélectionner la page » sélectionne toutes les lignes affichées et le lien « Tout sélectionner (5) » étend la sélection à toutes les pages (le nombre entre parenthèses est celui des régimes de la liste). Tant qu'une ligne est sélectionnée, une barre de sélection « 1 régime de TVA sélectionnée » avec le bouton \[Supprimer] et une croix « × » qui annule la sélection (la touche Échap aussi) apparaît au-dessus du pied de l'écran, sans retirer le bouton de création. Au survol d'une ligne, le pictogramme « Autres actions » (trois points verticaux) apparaît à droite de la ligne. Il ouvre deux entrées : « Modifier » ouvre la fiche du régime et « Supprimer » le supprime ; il n'y a pas d'entrée « Dupliquer » sur cet écran.
 
 bouton **\[Créer un régime de TVA]**
 
@@ -29,22 +29,26 @@ Il est en bas à droite de l'écran, hors de la liste, et ouvre une fiche vierge
 
 bouton **\[Supprimer]**
 
-Il se trouve dans le bandeau de sélection, qui apparaît dès qu'au moins un régime est sélectionné dans la liste.
+Il se trouve dans la barre de sélection, qui apparaît dès qu'au moins un régime est sélectionné dans la liste.
 
-## Rubrique « Informations générales »
+## La fiche d'un régime de TVA
 
-| Champ                                    | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                     |
-| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Libellé**                              | Il est saisissable à la création, puis n'est plus modifiable ensuite. C'est ce libellé qui est utilisé dans les listes de choix, pour affecter un régime de TVA à un client ou à une pièce commerciale.                                                                                                                                  |
-| **Description**                          | Facultative. Elle se saisit sur plusieurs lignes et se retrouve dans la colonne « Description » de la liste.                                                                                                                                                                                                                             |
-| **Type de régime**                       | Deux boutons de choix vous sont proposés, « Avec TVA » et « Sans TVA » ; « Avec TVA » est retenu à la création. Sur la fiche d'un régime existant, les deux boutons sont grisés : le choix n'est plus modifiable. C'est lui qui commande, avec le champ suivant, l'affichage de la rubrique « Tableau de correspondance inter-régimes ». |
-| **Est-ce le régime de TVA par défaut ?** | Interrupteur sans texte, désactivé à la création. Ce champ n'est marqué d'aucun astérisque, mais il commande lui aussi l'affichage de la rubrique suivante.                                                                                                                                                                              |
+La fiche est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : une liste à gauche et une seule section affichée à la fois. La section « Informations générales » est toujours présente ; la section « Correspondances » n'apparaît que selon le régime, comme expliqué plus bas.
 
-## Rubrique « Tableau de correspondance inter-régimes »
+## Section « Informations générales »
 
-Cette rubrique n'est affichée que si le type de régime est « Avec TVA » **et** que le régime n'est pas le régime de TVA par défaut. Chacune de ces deux conditions suffit à la masquer, et l'affichage suit immédiatement le champ que vous modifiez, sans avoir à enregistrer. Sur la fiche du régime de TVA par défaut du dossier, cette rubrique n'apparaît donc jamais.
+| Champ                                    | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                            |
+| ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Libellé**                              | Il est saisissable à la création, puis n'est plus modifiable ensuite. C'est ce libellé qui est utilisé dans les listes de choix, pour affecter un régime de TVA à un client ou à une pièce commerciale.                                                                                                         |
+| **Description**                          | Facultative. Elle se saisit sur plusieurs lignes et se retrouve dans la colonne « Description » de la liste.                                                                                                                                                                                                    |
+| **Type de régime**                       | Deux boutons de choix vous sont proposés, « Avec TVA » et « Sans TVA » ; « Avec TVA » est retenu à la création. Sur la fiche d'un régime existant, les deux boutons sont grisés : le choix n'est plus modifiable. C'est lui qui commande, avec le champ suivant, l'affichage de la section « Correspondances ». |
+| **Est-ce le régime de TVA par défaut ?** | Interrupteur sans texte, désactivé à la création. Ce champ n'est marqué d'aucun astérisque, mais il commande lui aussi l'affichage de la section suivante.                                                                                                                                                      |
 
-Le logiciel rappelle en tête de rubrique le principe : dans les fiches articles, les taux de TVA indiqués s'appliquent au régime par défaut ; pour vos clients qui sont soumis à un autre régime, vous définissez ici une table de correspondance, ce qui vous évite d'avoir à modifier les taux de TVA sur chaque ligne d'articles dans les pièces commerciales.
+## Section « Correspondances »
+
+Cette section, qui s'appelait auparavant « Tableau de correspondance inter-régimes », n'est affichée que si le type de régime est « Avec TVA » **et** que le régime n'est pas le régime de TVA par défaut. Chacune de ces deux conditions suffit à la masquer, et l'affichage suit immédiatement le champ que vous modifiez, sans avoir à enregistrer. Sur la fiche du régime de TVA par défaut du dossier, cette section n'apparaît donc jamais.
+
+Le logiciel rappelle en tête de section le principe : dans les fiches articles, les taux de TVA indiqués s'appliquent au régime par défaut ; pour vos clients qui sont soumis à un autre régime, vous définissez ici une table de correspondance, ce qui vous évite d'avoir à modifier les taux de TVA sur chaque ligne d'articles dans les pièces commerciales.
 
 Le tableau porte une ligne par code TVA du dossier et quatre colonnes : **Code TVA originel** et **Taux originel** rappellent le libellé du code TVA et son taux, sans que vous puissiez les saisir ; **Code de remplacement** est une liste de choix, une par ligne, qui propose une valeur vide et l'ensemble des codes TVA du dossier, et qui vous présente d'emblée le code originel lui-même ; **Taux de remplacement** affiche le taux du code que vous avez retenu.
 

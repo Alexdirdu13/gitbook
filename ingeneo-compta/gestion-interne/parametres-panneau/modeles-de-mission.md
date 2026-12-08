@@ -8,14 +8,14 @@
 **En bref** — Un modèle de mission décrit une mission type : ses tâches, le poste qui tient chacune d'elles et les modes de facturation qu'elle autorise.
 
 * Pour créer un modèle : bouton \[Nouveau], saisissez le Libellé et activez les modes de facturation autorisés (code article requis au forfait).
-* Pour composer la mission type : bouton \[Nouvelle tâche], choisissez famille, tâche et poste, validez la ligne par la coche, puis bouton \[Enregistrer].
+* Pour composer la mission type : bouton \[Ajouter une tâche], choisissez famille, tâche et poste, validez la ligne par la coche, puis bouton \[Enregistrer].
 {% endhint %}
 
 Un modèle de mission décrit une mission type : les tâches qu'elle comprend, le poste qui doit tenir chacune d'elles, et les modes de facturation qu'elle autorise. Vous créez ici ces modèles.
 
 <figure><img src="../../.gitbook/assets/16-modeles-de-mission.jpg" alt="Écran Modèles de mission"><figcaption><p>Écran « Modèles de mission » de la nouvelle interface</p></figcaption></figure>
 
-L'écran s'ouvre sur la liste des modèles déjà enregistrés. La fiche d'un modèle se présente en trois rubriques : « Informations générales », « Facturation » et « Tâches et postes ».
+L'écran s'ouvre sur la liste des modèles déjà enregistrés. La fiche d'un modèle est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Informations générales » (libellé, descriptif), « Facturation » (modes de facturation) et « Tâches et postes » (tâches, postes, couleur).
 
 ## La liste des modèles de mission
 
@@ -35,7 +35,7 @@ Un modèle ne peut pas être supprimé dans deux cas, et le logiciel vous l'indi
 
 Le contrôle porte sur l'ensemble de votre sélection : si l'un des modèles désignés est retenu par l'un de ces deux motifs, aucun des modèles sélectionnés n'est supprimé.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/16-cm197-11-informations-generales.png" alt="Modèles de mission, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -46,11 +46,11 @@ Le contrôle porte sur l'ensemble de votre sélection : si l'un des modèles dé
 | 3. **Modèle de lettre de mission** | La liste vous propose « Sélectionnez », puis les modèles enregistrés dans le panneau « Paramètres », rubrique « Modèles », groupe « Documents », option « Lettres de mission ».                                                                                                                                                  |
 | 4. **Créée le**                    | **Par :** la date de création du modèle et son auteur. Le logiciel les renseigne lui-même ; vous ne pouvez pas les modifier.                                                                                                                                                                                                     |
 
-## Rubrique « Facturation »
+## Section « Facturation »
 
 <figure><img src="../../.gitbook/assets/16-cm197-12-facturation.png" alt="Modèles de mission, Rubrique « Facturation »"><figcaption><p>Rubrique « Facturation »</p></figcaption></figure>
 
-La rubrique s'ouvre sur la phrase « _Indiquez les modes de facturation autorisés pour le modèle de mission :_ » et vous propose trois interrupteurs. Vous pouvez en activer plusieurs : ce sont les modes que les missions issues de ce modèle pourront employer.
+La section s'ouvre sur la phrase « _Modes de facturation autorisés pour le modèle de mission._ » et vous propose trois interrupteurs. Vous pouvez en activer plusieurs : ce sont les modes que les missions issues de ce modèle pourront employer.
 
 À la création d'un modèle, **Au forfait** est proposé sur « Oui », **Par quantité** et **Au temps effectif** sur « Non ».
 
@@ -60,13 +60,13 @@ La rubrique s'ouvre sur la phrase « _Indiquez les modes de facturation autoris�
 | 2. **Par quantité**      | Aucun autre champ ne l'accompagne.                                                                                                                                               |
 | 3. **Au temps effectif** | Aucun autre champ ne l'accompagne.                                                                                                                                               |
 
-C'est le point à retenir de cette rubrique : **le code article n'est réclamé que par le forfait**, et il devient obligatoire dès que ce mode est autorisé. Si vous enregistrez le modèle sans l'avoir renseigné, le logiciel refuse par le message « _Code article obligatoire_ ». Le code article ne peut pas dépasser 40 caractères.
+C'est le point à retenir de cette section : **le code article n'est réclamé que par le forfait**, et il devient obligatoire dès que ce mode est autorisé. Si vous enregistrez le modèle sans l'avoir renseigné, le logiciel refuse par le message « _Code article obligatoire_ ». Le code article ne peut pas dépasser 40 caractères.
 
 Le champ est accompagné de deux boutons : le bouton « + » vous permet de créer un article sans quitter la fiche, et la loupe de rechercher un article existant.
 
-Les modes autorisés commandent également la rubrique suivante : la liste **Tâche** ne vous propose que les tâches compatibles avec les modes activés ici. Si vous désactivez un mode alors que des tâches figurent déjà dans le tableau, le logiciel vous demande confirmation par le message « _Si vous modifiez le mode de facturation, les tâches associées seront supprimées. Confirmez-vous la modification ?_ ». Le bouton **\[Confirmer]** désactive le mode, et les tâches qui en relevaient sont alors retirées du tableau ; le bouton **\[Annuler]** laisse l'interrupteur sur « Oui » et le tableau inchangé.
+Les modes autorisés commandent également la section suivante : la liste **Tâche** ne vous propose que les tâches compatibles avec les modes activés ici. Si vous désactivez un mode alors que des tâches figurent déjà dans le tableau, le logiciel vous demande confirmation par le message « _Si vous modifiez le mode de facturation, les tâches associées seront supprimées. Confirmez-vous la modification ?_ ». Le bouton **\[Confirmer]** désactive le mode, et les tâches qui en relevaient sont alors retirées du tableau ; le bouton **\[Annuler]** laisse l'interrupteur sur « Oui » et le tableau inchangé.
 
-## Rubrique « Tâches et postes »
+## Section « Tâches et postes »
 
 <figure><img src="../../.gitbook/assets/16-cm197-13-taches-et-postes.png" alt="Modèles de mission, Rubrique « Tâches et postes »"><figcaption><p>Rubrique « Tâches et postes »</p></figcaption></figure>
 
@@ -74,7 +74,7 @@ Les modes autorisés commandent également la rubrique suivante : la liste **Tâ
 
 Vous définissez ici la liste des tâches qui composeront la mission. Tant qu'aucune tâche n'y figure, le tableau affiche « _Indiquez les tâches susceptibles d'être effectuées pour ce modèle de mission_ ». Il porte trois colonnes :
 
-bouton **\[Nouvelle tâche]**
+bouton **\[Ajouter une tâche]**
 
 Ajoute une ligne au tableau, que vous complétez par la famille, la tâche et le poste. Vous ne saisissez qu'une ligne à la fois : le bouton ne vous est proposé de nouveau qu'une fois la ligne en cours enregistrée ou abandonnée.
 
@@ -82,7 +82,7 @@ La ligne en cours de saisie porte deux pictogrammes : la coche l'enregistre dans
 
 **Champ « Couleur »**
 
-Sous le tableau et le bouton \[Nouvelle tâche], la rubrique « Tâches et postes » se termine par le champ **Couleur**, où vous choisissez une couleur pour le modèle de mission. Cette couleur sert à repérer la mission dans le planning : dans la liste des tâches à placer, le nom de chaque mission issue de ce modèle est précédé d'un repère de cette couleur.
+Sous le tableau et le bouton \[Ajouter une tâche], la section « Tâches et postes » se termine par le champ **Couleur**, où vous choisissez une couleur pour le modèle de mission. Cette couleur sert à repérer la mission dans le planning : dans la liste des tâches à placer, le nom de chaque mission issue de ce modèle est précédé d'un repère de cette couleur.
 
 bouton **\[Enregistrer]**
 

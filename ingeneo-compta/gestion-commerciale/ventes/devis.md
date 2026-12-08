@@ -52,7 +52,7 @@ Comme pour les factures, une pastille chiffrée se superpose au pictogramme « E
 
 Sous le tableau, bouton **\[Sélectionner la page]** sélectionne les devis de la page et bouton **\[Tout sélectionner (n)]** étend la sélection à toutes les pages. Les commandes d'impression et d'export sont regroupées sous Bouton \[Exporter].
 
-Dans la barre du bas, bouton **\[Créer un devis]** ouvre une fiche de devis vide et bouton **\[Impressions groupées]** imprime en une seule fois les devis sélectionnés. Dès qu'un devis est sélectionné, un bandeau de sélection prend la place de cette barre : il porte « Tout désélectionner », bouton **\[Supprimer]**, bouton **\[Envoyer tout par mail]**, bouton **\[Archiver]** et bouton **\[Impressions groupées]**, qui traitent tous les devis sélectionnés, dès le premier ; bouton **\[Créer un devis]** n'est plus visible. Il n'y a pas de validations groupées : un devis ne se valide pas.
+Dans la barre du bas, bouton **\[Créer un devis]** ouvre une fiche de devis vide et bouton **\[Impressions groupées]** imprime en une seule fois les devis sélectionnés. Dès qu'un devis est sélectionné, un bandeau de sélection apparaît au-dessus de cette barre, qui reste affichée : il porte une croix « × » qui annule la sélection (la touche Échap aussi), bouton **\[Supprimer]**, bouton **\[Envoyer tout par mail]**, bouton **\[Archiver]** et bouton **\[Impressions groupées]**, qui traitent tous les devis sélectionnés, dès le premier ; bouton **\[Créer un devis]** reste visible. Il n'y a pas de validations groupées : un devis ne se valide pas.
 
 Selon les droits qui vous ont été attribués, certaines de ces commandes peuvent ne pas vous être proposées.
 

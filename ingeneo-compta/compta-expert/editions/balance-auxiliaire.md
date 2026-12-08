@@ -11,7 +11,7 @@
 * Pour ajouter les mouvements : passez « Affichage des mouvements » à « Oui », puis bouton \[Générer l'édition].
 {% endhint %}
 
-Cette option permet d'éditer les soldes des comptes auxiliaires.
+Cette option permet d'éditer ou d'imprimer la balance auxiliaire, par exemple la balance clients ou la balance fournisseurs : les soldes des comptes auxiliaires.
 
 <figure><img src="../../.gitbook/assets/6-cm109.png" alt="Écran Balance auxiliaire"><figcaption><p>Écran « Balance auxiliaire » de la nouvelle interface</p></figcaption></figure>
 

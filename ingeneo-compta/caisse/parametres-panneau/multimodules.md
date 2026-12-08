@@ -11,15 +11,17 @@
 * Pour abandonner vos modifications : quittez l'écran sans utiliser le bouton \[Enregistrer].
 {% endhint %}
 
-Cette option est ainsi nommée parce qu'elle regroupe des paramètres dont plusieurs modules ont besoin pour fonctionner de concert. L'écran l'annonce lui-même par la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
+Cette option est ainsi nommée parce qu'elle regroupe des paramètres dont plusieurs modules ont besoin pour fonctionner de concert. La section « Devise et banque » l'annonce elle-même par la phrase « Cette page permet de paramétrer des options dont plusieurs modules ont besoin pour fonctionner de concert. »
 
 <figure><img src="../../.gitbook/assets/31-cm205.png" alt="Écran Multimodules"><figcaption><p>Écran « Multimodules » de la nouvelle interface</p></figcaption></figure>
 
 Une valeur modifiée ici est donc prise en compte immédiatement dans les autres modules du dossier : ce que vous changez depuis la Caisse vaut aussi, par exemple, pour la comptabilité ou la facturation.
 
-L'écran se compose de deux rubriques, sans onglet ni liste. Les champs suivis d'un astérisque sont obligatoires.
+L'écran est organisé en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité ». Il n'a ni onglet ni liste. Les champs suivis d'un astérisque sont obligatoires.
 
-## Rubrique « Paramètres - Informations relevant de plusieurs modules »
+## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
+
+Les champs ci-dessous se répartissent entre ces cinq sections.
 
 <figure><img src="../../.gitbook/assets/31-cm379-11-parametres-informations-relevant-de-plusieurs-modu.png" alt="Multimodules, Rubrique « Paramètres - Informations relevant de plusieurs modules »"><figcaption><p>Rubrique « Paramètres - Informations relevant de plusieurs modules »</p></figcaption></figure>
 
@@ -40,11 +42,13 @@ L'écran se compose de deux rubriques, sans onglet ni liste. Les champs suivis d
 | **Délai de règlement par défaut des fournisseurs**                                                      | Le délai qui s'applique aux fournisseurs pour lesquels aucun délai propre n'a été défini.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | **Délai de règlement par défaut des clients**                                                           | <p>Le délai qui s'applique aux clients pour lesquels aucun délai propre n'a été défini.<br>Les deux listes proposent les mêmes valeurs : « A date de facture », « Fin de mois », « 30 jours », « 45 Jours », « 30 jours fin de mois », « 30 jours fin décade », « 45 jours fin de mois », « 60 jours », « 60 jours fin décade » et « 90 jours ». Tant que vous n'avez rien choisi, la liste affiche « Sélectionnez ».</p>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-## Rubrique « Type de revenus et mode d’imposition »
+## Section « Fiscalité »
+
+Résumé affiché dans la liste : « Type de revenus et mode d'imposition ».
 
 <figure><img src="../../.gitbook/assets/31-cm379-12-type-de-revenus-et-mode-d-imposition.png" alt="Multimodules, Rubrique « Type de revenus et mode d&#x27;imposition »"><figcaption><p>Rubrique « Type de revenus et mode d'imposition »</p></figcaption></figure>
 
-Un avertissement en rouge ouvre cette rubrique : « La modification du type de revenus et mode d’imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. » Lisez-le avant toute modification : la portée de ce changement dépasse le dossier annuel sur lequel vous êtes positionné.
+Un avertissement en rouge ouvre cette section : « La modification du type de revenus et mode d’imposition dans un dossier annuel entraîne la même modification dans le dossier permanent et dans les éventuels autres dossiers annuels non clôturés de la société gérée. » Lisez-le avant toute modification : la portée de ce changement dépasse le dossier annuel sur lequel vous êtes positionné.
 
 **Type de revenus et mode d’imposition** \* : indiquez le régime auquel est soumise la société gérée. Le choix est obligatoire ; la liste propose « Bénéfices Agricoles », « Bénéfices Industriels et Commerciaux / Impôts sur le Revenu », « Bénéfices Industriels et Commerciaux / Impôts sur les Sociétés », « Bénéfices Non Commerciaux », « Non imposable », « Nouvelle-Calédonie », « Revenus Fonciers », « Revenus Fonciers Professionnels » et « Revenus Fonciers professionnels et non professionnels ». Tant que vous n'avez rien choisi, la liste affiche « Sélectionnez ».
 
@@ -54,4 +58,4 @@ Prenez garde aux deux dernières valeurs, qui se ressemblent beaucoup : « Reven
 
 <figure><img src="../../.gitbook/assets/31-cm379-13-bouton-enregistrer-enregistrer.png" alt="Multimodules, Bouton [Enregistrer]"><figcaption><p>Bouton [Enregistrer]</p></figcaption></figure>
 
-Il enregistre l'ensemble des paramètres de l'écran. C'est le seul bouton de cet écran : il n'y a ni retour, ni annulation, ni impression. Pour abandonner vos modifications, quittez l'écran sans enregistrer.
+Il enregistre l'ensemble des sections de l'écran. C'est le seul bouton de cet écran : il n'y a ni retour, ni annulation, ni impression. Pour abandonner vos modifications, quittez l'écran sans enregistrer.

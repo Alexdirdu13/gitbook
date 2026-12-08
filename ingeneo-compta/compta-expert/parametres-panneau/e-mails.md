@@ -54,9 +54,11 @@ bouton **\[Supprimer]**
 
 Supprime les modèles que vous avez cochés dans la liste.
 
-La fiche d'un modèle, en création comme en modification, présente deux rubriques dans cet ordre : « Informations générales » et « Documents ». Elle se termine par les boutons bouton **\[Enregistrer]**, qui enregistre le modèle, et bouton **\[Retour]**, qui vous ramène à la liste sans rien enregistrer.
+La fiche d'un modèle remplace la liste dans le panneau. En création comme en modification, elle est organisée en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche avec un résumé d'une ligne, dont une seule est affichée à la fois, dans cet ordre : « Informations générales » (libellé, type, utilisation), « Objet et message » (objet, corps de l'e-mail) et « Documents » (pièces jointes). Le bouton **\[Enregistrer]**, dans la barre du bas, enregistre le modèle ; la flèche « ‹ » en haut à gauche du panneau vous ramène à la liste.
 
-## Rubrique « Informations générales »
+## Sections « Informations générales » et « Objet et message »
+
+L'objet et le corps de l'e-mail ne figurent plus dans « Informations générales » : ils sont dans la section « Objet et message », décrits aux lignes 5 et 6 du tableau ci-dessous.
 
 <figure><img src="../../.gitbook/assets/6-cm1302-11-rubrique-informations-generales.png" alt="E-mails, Rubrique « Rubrique « Informations générales » »"><figcaption><p>Rubrique « Rubrique « Informations générales » »</p></figcaption></figure>
 
@@ -71,11 +73,11 @@ La fiche d'un modèle, en création comme en modification, présente deux rubriq
 | <p>5. <strong>Objet de l'e-mail</strong><br><em>Obligatoire</em></p>                      | C'est l'objet du message envoyé. Le pictogramme « Crayon », à droite de la zone, ouvre la fenêtre « Champs », où vous choisissez un champ de fusion à insérer dans l'objet.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | <p>6. <strong>Corps de l'e-mail</strong><br><em>Obligatoire</em></p>                      | C'est le texte du message. Vous le saisissez dans un éditeur de texte enrichi, dont la barre d'outils vous permet de mettre en gras, en italique ou en souligné, de choisir la police, la taille, la couleur du texte et celle du fond, de composer des listes numérotées ou à puces, de gérer les retraits et les alignements, d'insérer un lien, un tableau, une ligne horizontale, un caractère spécial ou un modèle de texte, de couper, copier, coller, annuler et rétablir, d'afficher la source du message et de passer l'éditeur en plein écran.                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-## Rubrique « Documents »
+## Section « Documents »
 
 <figure><img src="../../.gitbook/assets/6-cm1302-13-rubrique-documents.png" alt="E-mails, Rubrique « Rubrique « Documents » »"><figcaption><p>Rubrique « Rubrique « Documents » »</p></figcaption></figure>
 
-Cette rubrique vous permet de joindre au modèle les documents qui accompagneront systématiquement l'envoi. Tant qu'aucun document n'est attaché, la grille affiche « Liste vide ».
+Cette section vous permet de joindre au modèle les documents qui accompagneront systématiquement l'envoi. Tant qu'aucun document n'est attaché, la grille affiche « Liste vide ».
 
 Elle présente quatre colonnes — **Description**, **Nom du fichier**, **Date** et **Créé par** — précédées d'une colonne de commandes.
 
