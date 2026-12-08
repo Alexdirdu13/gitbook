@@ -47,7 +47,7 @@
       * [Comment connecter un compte bancaire avec Powens dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/connecteurs-tiers/parametrage-powens.md "Connecter un compte bancaire avec Powens")
       * [Comment paramétrer JeDéclare pour récupérer les mouvements bancaires dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/connecteurs-tiers/parametrage-jedeclare.md "Paramétrer JeDéclare")
     * [Saisie banque](ingeneo-pre-compta/banque/saisie-banque/README.md)
-      * [Saisie de banque](ingeneo-pre-compta/banque/saisie-banque/saisie-de-banque.md)
+      * [Comment faire la pré-saisie comptable des mouvements bancaires dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/saisie-banque/saisie-de-banque.md "Pré-saisie comptable des mouvements")
     * [Gestion des BNC - Rapprochement de facture](ingeneo-pre-compta/banque/gestion-des-bnc-rapprochement-de-facture.md)
   * [APPLICATION MOBILE](ingeneo-pre-compta/application-mobile/README.md)
     * [Application mobile](ingeneo-pre-compta/application-mobile/application-mobile.md)
