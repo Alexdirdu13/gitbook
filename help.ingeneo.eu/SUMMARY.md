@@ -90,7 +90,7 @@
   * [Guide de démarrage — Mandats & enrôlement en masse](enrolement-and-mandats/guide-de-demarrage-mandats-and-enrolement-en-masse.md "Guide — Mandats & enrôlement en masse")
   * [Côté cabinet](enrolement-and-mandats/cote-cabinet/README.md)
     * [Comment démarrer l'envoi et la signature des mandats FE dans INGENEO PRECOMPTA ?](enrolement-and-mandats/cote-cabinet/guide-de-demarrage-mandats.md "Guide de démarrage — Mandats")
-    * [Procédure d'enrôlement - Cabinet d'expertise comptable](enrolement-and-mandats/cote-cabinet/procedure-denrolement-cabinet-dexpertise-comptable.md "Procédure d'enrôlement")
+    * [Comment enrôler une entreprise cliente sur la PA SEPTEO dans INGENEO PRECOMPTA ?](enrolement-and-mandats/cote-cabinet/procedure-denrolement-cabinet-dexpertise-comptable.md "Procédure d'enrôlement")
     * [Procédure de portabilité - Cabinet d'expertise comptable](enrolement-and-mandats/cote-cabinet/procedure-de-portabilite-cabinet-dexpertise-comptable/README.md "Procédure de portabilité")
       * [Comment transférer une entreprise d'une autre PA vers la PA SEPTEO dans INGENEO PRECOMPTA ?](enrolement-and-mandats/cote-cabinet/procedure-de-portabilite-cabinet-dexpertise-comptable/comment-transferer-une-entreprise-dune-autre-pa-vers-la-pa-septeo.md "Transférer une entreprise vers la PA SEPTEO")
       * [Comment transférer une entreprise de la PA SEPTEO à une autre PA ?](enrolement-and-mandats/cote-cabinet/procedure-de-portabilite-cabinet-dexpertise-comptable/comment-transferer-une-entreprise-de-la-pa-septeo-a-une-autre-pa.md "Transférer depuis la PA SEPTEO")
