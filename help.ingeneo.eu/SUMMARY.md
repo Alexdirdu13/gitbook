@@ -48,7 +48,7 @@
       * [Comment paramétrer JeDéclare pour récupérer les mouvements bancaires dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/connecteurs-tiers/parametrage-jedeclare.md "Paramétrer JeDéclare")
     * [Saisie banque](ingeneo-pre-compta/banque/saisie-banque/README.md)
       * [Comment faire la pré-saisie comptable des mouvements bancaires dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/saisie-banque/saisie-de-banque.md "Pré-saisie comptable des mouvements")
-    * [Gestion des BNC - Rapprochement de facture](ingeneo-pre-compta/banque/gestion-des-bnc-rapprochement-de-facture.md)
+    * [Comment rapprocher une facture d'un mouvement bancaire (gestion des BNC) dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/banque/gestion-des-bnc-rapprochement-de-facture.md "Gestion des BNC - Rapprochement de facture")
   * [APPLICATION MOBILE](ingeneo-pre-compta/application-mobile/README.md)
     * [Application mobile](ingeneo-pre-compta/application-mobile/application-mobile.md)
   * [Processus métiers](ingeneo-pre-compta/processus-metiers/README.md)
