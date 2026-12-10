@@ -25,7 +25,7 @@
     * [Comment valider ou refuser un document dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/valider-un-document.md "Valider ou refuser un document")
     * [Comment créer et utiliser un masque de saisie dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/masque-de-saisie.md "Masque de saisie")
     * [Validation automatique et semi automatique](ingeneo-pre-compta/gestion-des-documents/validation-automatique-et-semi-automatique.md)
-    * [Gestion des mots-clés](ingeneo-pre-compta/gestion-des-documents/gestion-des-mots-cles.md)
+    * [Comment définir des mots-clés sur une ligne d'imputation dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/gestion-des-mots-cles.md "Gestion des mots-clés")
     * [Classeur de plan de classement](ingeneo-pre-compta/gestion-des-documents/classeur-de-plan-de-classement.md)
     * [Annexes comptables](ingeneo-pre-compta/gestion-des-documents/annexes-comptables.md)
     * [Comment prendre en charge ou refuser une facture électronique dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/comment-prendre-en-charge-ou-refuser-une-facture-electronique-dans-ingeneo-precompta.md "Prendre en charge ou refuser une facture")
