@@ -96,7 +96,7 @@
       * [Comment transférer une entreprise de la PA SEPTEO à une autre PA ?](enrolement-and-mandats/cote-cabinet/procedure-de-portabilite-cabinet-dexpertise-comptable/comment-transferer-une-entreprise-de-la-pa-septeo-a-une-autre-pa.md "Transférer depuis la PA SEPTEO")
       * [Qu'implique la cessation d'activité d'une entreprise ?](enrolement-and-mandats/cote-cabinet/procedure-de-portabilite-cabinet-dexpertise-comptable/quimplique-la-cessation-dactivite-dune-entreprise.md "Cessation d'activité d'une entreprise")
   * [Côté Entreprises](enrolement-and-mandats/cote-entreprises/README.md)
-    * [Guide de démarrage](enrolement-and-mandats/cote-entreprises/guide-de-demarrage.md)
+    * [Comment enrôler votre entreprise sur la PA SEPTEO dans INGENEO PRECOMPTA ?](enrolement-and-mandats/cote-entreprises/guide-de-demarrage.md "Guide de démarrage")
     * [Procédure d'enrôlement - Entreprises](enrolement-and-mandats/cote-entreprises/procedure-denrolement-entreprises.md)
 * [Portail de Services](portail-de-services/README.md)
   * [Côté Cabinet](portail-de-services/cote-cabinet/README.md)
