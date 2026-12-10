@@ -1,4 +1,8 @@
 ---
+description: >-
+  Créer, utiliser, définir par défaut, modifier ou supprimer un masque de saisie
+  d'un compte tiers dans l'écran de pré-saisie comptable d'INGENEO PRECOMPTA.
+  Nécessite le droit Enregistrer les documents.
 layout:
   width: default
   title:
@@ -23,85 +27,121 @@ tags:
   - ingeneo
 ---
 
-# Masque de saisie
+# Comment créer et utiliser un masque de saisie dans INGENEO PRECOMPTA ?
 
-### <sup>**Prérequis & Permissions**</sup>
+**Résumé :** Cette procédure permet de créer un masque de saisie pour un compte tiers dans INGENEO PRECOMPTA, puis de l'appliquer par `CTRL` + code ou de le définir par défaut. Elle prend environ 1 minute et nécessite le droit `Enregistrer les documents` sur le classeur comptable.
 
-{% hint style="warning" %}
-Tout utilisateur ayant accès à la saisie dans **Bannettes** peut créer et utiliser des masques de saisie.
-{% endhint %}
+## Objectif
 
-***
+Dans INGENEO PRECOMPTA, un masque de saisie mémorise les lignes d'écriture d'un compte tiers : compte, `Code TVA`, `Type` et `Sens`. Il se rappelle par le raccourci `CTRL` + code dans l'écran de pré-saisie comptable du menu `Bannettes`.
 
-### <sup>Vidéo interactive 💡</sup>
+Un masque de saisie est propre à un compte tiers. Il n'est proposé que sur les documents de ce compte tiers.
 
-{% @arcade/embed flowId="jpM6a9nsm2lPZZaWd2RD" url="https://app.arcade.software/share/jpM6a9nsm2lPZZaWd2RD" %}
+Un masque de saisie défini par défaut s'applique automatiquement à l'ouverture de chaque document de ce compte tiers. Il prend alors le dessus sur la reconnaissance automatique.
 
-***
+Utilisez un masque de saisie pour les pré-saisies comptables récurrentes d'un même compte tiers, ou pour harmoniser les écritures d'une équipe. Un compte tiers peut avoir plusieurs masques de saisie. Définissez par défaut le masque de la pré-saisie la plus fréquente, puis créez un masque pour chaque autre pré-saisie fréquente.
 
-### <sup>**Contexte & Recommandations**</sup>
+Pour des pré-saisies ponctuelles ou très variables, ou si la reconnaissance automatique propose déjà la bonne pré-saisie, un masque de saisie n'est pas utile.
 
-Les masques de saisie permettent de mémoriser des schémas d'écritures répétitifs et de les rappeler par raccourci clavier. Ils peuvent également être définis par défaut.
+## Prérequis
 
-**Quand les utiliser :**
+* Avoir le droit par classeur `Enregistrer les documents` sur le classeur comptable du document. Ce droit suffit pour créer, utiliser, modifier et supprimer un masque de saisie dans INGENEO PRECOMPTA.
+* Avoir, dans le menu `Bannettes`, un document du compte tiers concerné, avec son compte tiers renseigné dans la pré-saisie comptable.
 
-* Pour des saisies récurrentes avec des structures comptables similaires
-* Pour standardiser les écritures d'une équipe
-* Pour gagner du temps sur des opérations répétitives
+## Étapes
 
-**Quand NE PAS les utiliser :**
+### Créer un masque de saisie
 
-* Pour des saisies ponctuelles ou très variables
-* Si la reconnaissance automatique suffit
+1. Dans INGENEO PRECOMPTA, ouvrez le menu `Bannettes`.
+2. Sélectionnez l'entreprise.
+3. Sélectionnez le classeur comptable du document.
+4. Cliquez sur la loupe en bout de ligne du document. L'écran de pré-saisie comptable s'ouvre.
+5. Complétez la pré-saisie comptable avec les comptes à mémoriser.
+6. Cliquez sur le bouton `Masque de saisie`, à gauche du bouton `Enregistrer`.
+7. Sélectionnez `Créer un nouveau masque de saisie`. Le panneau `Gestion des imputations` s'ouvre à l'étape `Masques de saisies`.
+8. Vérifiez les lignes du nouveau bloc : elles reprennent les comptes de charge et de TVA de la pré-saisie comptable, sans la ligne du compte tiers ni les montants.
+9. Si une ligne est en trop, cliquez sur la croix rouge de cette ligne.
+10. Si une ligne manque, cliquez sur le bouton `+` sous les lignes, puis renseignez `Compte`, `Code TVA`, `Type` et `Sens`.
+11. Dans le champ `Code du masque`, à droite de `CTRL +`, saisissez un chiffre de `0` à `9`.
+12. Dans le champ `Nom du masque`, saisissez un nom qui identifie le masque.
+13. Si le masque doit s'appliquer automatiquement aux documents de ce compte tiers, activez l'interrupteur `Définir par défaut`.
+14. Cliquez sur `Enregistrer`. Le message `Masques de saisies enregistrés avec succès.` s'affiche.
+15. Fermez le panneau `Gestion des imputations` avec la croix en haut à gauche.
+16. Fermez l'écran de pré-saisie comptable, puis rouvrez-le. Le nouveau masque n'apparaît dans le menu `Masque de saisie` qu'après cette réouverture.
 
-**Impact important :** Un masque défini par défaut prend le dessus sur la reconnaissance automatique
+Dans le panneau `Gestion des imputations`, le bouton `Ajouter un masque de saisie` ajoute un bloc vide, avec une ligne à renseigner.
 
-***
+### Appliquer un masque de saisie
 
-### <sup>**Créer le masque de saisie**</sup>
+1. Dans le menu `Bannettes`, ouvrez l'écran de pré-saisie comptable d'un document du compte tiers.
+2. Appuyez sur `CTRL` + le code du masque (exemple : `CTRL + 1`).
 
-{% hint style="warning" %}
-Votre saisie actuelle sera automatiquement reportée dans le masque\
-Préparez votre saisie complète avant de créer le masque pour éviter les modifications ultérieures.
-{% endhint %}
+Pour choisir le masque dans une liste, cliquez sur `Masque de saisie`, à gauche du bouton `Enregistrer`, ou appuyez sur `Ctrl + Espace`. Sélectionnez ensuite `Utiliser le masque #N - nom du masque`. Chaque entrée de la liste rappelle son raccourci (exemple : `CTRL + 1`).
 
-1. Depuis **Bannettes**, accédez à la saisie de votre document.
-2. Complétez votre saisie habituelle avec tous les éléments nécessaires
-3. Cliquez sur **Masque de saisie**, le bouton se trouve à la gauche du bouton **Enregistrer**
-4. Sélectionnez **Créer un nouveau masque de saisie**
-5. Modifiez si nécessaire les lignes et éléments comptables (ajout/suppression possible)
-6. Renseignez le code du masque (pour le raccourci clavier CTRL + code)
-7. Indiquez un nom explicite pour identifier le masque
-8. Cliquez sur **Enregistrer**
+Le masque remplace les lignes de la pré-saisie comptable par ses propres lignes. INGENEO PRECOMPTA répartit les montants du document sur ces lignes. Exemple observé sur une facture de 20,00 € TTC : 16,67 sur le `Compte d'imputation` et 3,33 sur le `Compte de TVA`. Contrôlez la pré-saisie comptable, puis cliquez sur `Enregistrer`.
 
-{% hint style="warning" %}
-Le masque est créé et immédiatement utilisable via le raccourci CTRL + votre code choisi. Vous pouvez créer plusieurs masques de saisies.
-{% endhint %}
+### Définir un masque de saisie par défaut
 
-{% hint style="success" %}
-Bonne pratique : mettez par défaut la saisie la plus souvent représentée, créez un second masque pour une saisie fréquente et ainsi de suite.
-{% endhint %}
+1. Dans l'écran de pré-saisie comptable d'un document du compte tiers, cliquez sur le bouton `Imputations`.
+2. Dans le panneau `Gestion des imputations`, cliquez sur l'étape `Masques de saisies`.
+3. Sur le bloc du masque, activez l'interrupteur `Définir par défaut`.
+4. Cliquez sur `Enregistrer`.
 
-***
+Un compte tiers n'a qu'un seul masque de saisie par défaut. Activer `Définir par défaut` sur un masque désactive celui des autres masques du compte tiers.
 
-### <sup>**Questions fréquentes**</sup>
+À l'ouverture d'un document de ce compte tiers, le masque par défaut remplace la pré-saisie proposée par la reconnaissance automatique. Un triangle orange s'affiche en tête de la grille de pré-saisie comptable, avec l'info-bulle `Un masque de saisie par défaut est utilisé pour ce compte tiers.`
 
-**Vous souhaitez modifier un masque existant ?**&#x20;
+### Modifier ou supprimer un masque de saisie
 
-Accédez à **Masque de saisie** depuis une saisie, sélectionnez le masque à modifier et apportez vos changements.
+1. Dans l'écran de pré-saisie comptable d'un document du compte tiers, cliquez sur le bouton `Imputations`.
+2. Dans le panneau `Gestion des imputations`, cliquez sur l'étape `Masques de saisies`.
+3. Pour modifier le masque, changez son code, son nom, ses lignes ou l'interrupteur `Définir par défaut`.
+4. Pour supprimer le masque, cliquez sur la croix rouge en haut à droite de son bloc.
+5. Cliquez sur `Enregistrer`. Le message `Masques de saisies enregistrés avec succès.` s'affiche.
 
-**Vous voulez définir un masque par défaut ?**&#x20;
+Quand le compte tiers n'a plus de masque, le panneau affiche « Aucun masque de saisie défini sur ce compte tiers. ».
 
-Cette option est disponible dans les paramètres de masque et remplacera la reconnaissance automatique.
+## Résultat attendu
 
-**Votre raccourci clavier ne fonctionne pas ?**&#x20;
+Dans l'écran de pré-saisie comptable d'un document du compte tiers, le menu `Masque de saisie` propose l'entrée `Utiliser le masque #N - nom du masque` avec son raccourci (exemple : `CTRL + 1`). Le raccourci `CTRL` + code remplace les lignes de la pré-saisie comptable par celles du masque, avec les montants du document répartis.
 
-Vérifiez que le code choisi ne contient que des caractères alphanumériques et qu'il n'entre pas en conflit avec d'autres raccourcis.
+Si le masque est défini par défaut, il s'applique dès l'ouverture d'un document du compte tiers, et un triangle orange s'affiche en tête de la grille de pré-saisie comptable.
 
-***
+## Erreurs fréquentes
 
-### **Avertissement**
+| Situation                                                                                                                                                     | Cause                                                                                                                                                                | Solution                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Après la création, le masque n'apparaît pas dans le menu `Masque de saisie` de l'écran de pré-saisie comptable.                                               | Le menu n'est mis à jour qu'à l'ouverture de l'écran.                                                                                                                | Fermez l'écran de pré-saisie comptable, puis rouvrez-le.                                                            |
+| Le menu `Masque de saisie` ne propose que `Créer un nouveau masque de saisie` sur un document.                                                                | Un masque de saisie est propre à un compte tiers. Le document appartient à un autre compte tiers.                                                                    | Ouvrez un document du compte tiers du masque, ou créez un masque pour ce compte tiers.                              |
+| `CTRL` + code ne fait rien dans l'écran de pré-saisie comptable.                                                                                              | Le masque appartient à un autre compte tiers, l'écran n'a pas été rouvert depuis la création du masque, ou un raccourci Windows identique intercepte la combinaison. | Vérifiez le compte tiers du document, rouvrez l'écran, ou appliquez le masque depuis le menu `Masque de saisie`.    |
+| Une lettre saisie dans le champ `Code du masque` n'est pas conservée.                                                                                         | Le code n'accepte qu'un chiffre de `0` à `9`.                                                                                                                        | Saisissez un chiffre de `0` à `9`.                                                                                  |
+| La loupe d'un document du menu `Bannettes` n'ouvre que le panneau `Aperçu du document`.                                                                       | L'entreprise est en comptabilité de trésorerie.                                                                                                                      | Dans le classeur comptable, cliquez sur `Entrer en mode saisie` pour ouvrir l'écran de pré-saisie comptable.        |
+| À l'ouverture d'un document, la pré-saisie comptable ne correspond pas à la reconnaissance automatique, et un triangle orange s'affiche en tête de la grille. | Un masque de saisie par défaut est appliqué pour ce compte tiers. Il prend le dessus sur la reconnaissance automatique.                                              | Appliquez un autre masque par `CTRL` + code, corrigez les lignes, ou désactivez `Définir par défaut` sur le masque. |
+| Le panneau `Gestion des imputations` affiche un bloc de masque vide en trop.                                                                                  | Chaque clic sur `Créer un nouveau masque de saisie` ajoute un bloc. Un bloc non enregistré reste affiché tant que l'écran n'est pas rechargé.                        | Avant `Enregistrer`, supprimez le bloc en trop avec la croix rouge en haut à droite du bloc.                        |
 
-{% hint style="danger" %}
-Un masque défini par défaut prend le dessus sur la reconnaissance automatique. Assurez-vous que cela correspond à vos besoins.
-{% endhint %}
+## Fiches liées
+
+* [Comment faire la pré-saisie comptable d'un document dans INGENEO PRECOMPTA ?](la-saisie-comptable.md) : écran de pré-saisie comptable où se créent et s'appliquent les masques de saisie.
+* [Raccourcis clavier](../divers/raccourcis-clavier.md) : raccourcis `Ctrl + Espace` et `Ctrl + (0 à 9)` de l'écran de pré-saisie comptable.
+* [Référence : droits des profils de droits dans INGENEO PRECOMPTA](../administration/detail-des-droits.md) : droit par classeur `Enregistrer les documents`.
+
+<details>
+
+<summary>Métadonnées de la fiche</summary>
+
+* id : proc-creer-utiliser-masque-saisie-ingeneo-precompta
+* titre : Comment créer et utiliser un masque de saisie dans INGENEO PRECOMPTA ?
+* titre\_menu : Masque de saisie
+* type : procedure
+* module : Gestion des documents
+* version\_outil : 2.21.6
+* roles\_concernes : utilisateur avec le droit Enregistrer les documents
+* tags : masque de saisie, pré-saisie comptable, compte tiers, raccourci clavier, Bannettes, définir par défaut
+* formulations\_utilisateur : « Comment créer un masque de saisie ? » ; « Comment rappeler une saisie avec CTRL ? » ; « Mon masque n'apparaît pas sur la facture » ; « Le raccourci de mon masque ne fonctionne pas » ; « Comment mettre une saisie par défaut pour un fournisseur ? »
+* sources : Refonte de la page GitBook ingeneo-pre-compta/gestion-des-documents/masque-de-saisie ; page GitBook « Raccourcis clavier » ; tests dans l'application 2.21.6 sur l'entreprise TEST\_INGENEO (2026-12-10) ; réponses de l'expert 2026-12-10
+* redacteur : CG
+* relecteur :
+* derniere\_verification : 2026-12-10
+* statut : brouillon
+
+</details>

@@ -23,7 +23,7 @@
     * [Comment rechercher un document dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/rechercher-un-document.md "Rechercher un document")
     * [Comment modifier un document dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/modifier-un-document.md "Modifier un document")
     * [Comment valider ou refuser un document dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/valider-un-document.md "Valider ou refuser un document")
-    * [Masque de saisie](ingeneo-pre-compta/gestion-des-documents/masque-de-saisie.md)
+    * [Comment créer et utiliser un masque de saisie dans INGENEO PRECOMPTA ?](ingeneo-pre-compta/gestion-des-documents/masque-de-saisie.md "Masque de saisie")
     * [Validation automatique et semi automatique](ingeneo-pre-compta/gestion-des-documents/validation-automatique-et-semi-automatique.md)
     * [Gestion des mots-clés](ingeneo-pre-compta/gestion-des-documents/gestion-des-mots-cles.md)
     * [Classeur de plan de classement](ingeneo-pre-compta/gestion-des-documents/classeur-de-plan-de-classement.md)
