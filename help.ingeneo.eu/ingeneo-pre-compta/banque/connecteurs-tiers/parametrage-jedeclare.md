@@ -28,7 +28,7 @@ tags:
 
 # Comment paramétrer JeDéclare pour récupérer les mouvements bancaires dans INGENEO PRECOMPTA ?
 
-**Résumé :** Cette procédure permet de connecter un compte JeDéclare à INGENEO PRECOMPTA, puis de rapprocher les entreprises pour récupérer automatiquement leurs mouvements bancaires. Elle prend environ \[À VÉRIFIER : durée de la procédure] et nécessite les droits `Autoriser l'accès à la configuration de la plateforme.` et `Autoriser l'accès à l'administration de la plateforme.` du profil d'administration.
+**Résumé :** Cette procédure permet de connecter un compte JeDéclare à INGENEO PRECOMPTA, puis de rapprocher les entreprises pour récupérer automatiquement leurs mouvements bancaires. Cela nécessite les droits `Autoriser l'accès à la configuration de la plateforme.` et `Autoriser l'accès à l'administration de la plateforme.` du profil d'administration.
 
 ## Objectif
 
