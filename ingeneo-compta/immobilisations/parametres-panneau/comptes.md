@@ -24,7 +24,7 @@ Il n'y en a que trois, et les reconnaître vous fait lire l'écran d'un coup d'o
 
 Une **racine** se saisit dans une zone courte, seule sur sa ligne. Une racine n'est faite que de chiffres, et vous pouvez en indiquer plusieurs en les séparant par un point-virgule, par exemple 21;24. Un point-virgule ne peut être ni au début, ni à la fin, ni doublé. Une même racine ne peut pas être employée pour deux paramétrages différents.
 
-Un **compte** se saisit dans une zone suivie de trois éléments : le bouton \[+] crée le compte dans le plan comptable, le pictogramme « Loupe » ouvre la recherche dans le plan comptable — accessible aussi par les touches Ctrl + Alt + L —, et la zone « Intitulé compte », qui n'est pas saisissable, affiche l'intitulé du compte dès qu'il est reconnu. Un compte que le logiciel ne trouve pas dans le plan comptable est refusé à l'enregistrement, et si une racine est paramétrée pour ce même usage, le numéro saisi doit commencer par cette racine.
+Un **compte** se saisit dans une zone suivie de trois éléments : le bouton \[+] crée le compte dans le plan comptable, le pictogramme « Loupe » ouvre la recherche dans le plan comptable — accessible aussi par les touches Ctrl + Alt + R —, et la zone « Intitulé compte », qui n'est pas saisissable, affiche l'intitulé du compte dès qu'il est reconnu. Un compte que le logiciel ne trouve pas dans le plan comptable est refusé à l'enregistrement, et si une racine est paramétrée pour ce même usage, le numéro saisi doit commencer par cette racine.
 
 Une **liste**, enfin, pour les deux journaux de l'écran, avec à sa droite le libellé du journal choisi.
 

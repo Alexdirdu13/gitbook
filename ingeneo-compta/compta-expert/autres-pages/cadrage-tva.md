@@ -117,7 +117,7 @@ Cette rubrique confronte ce que la ventilation implique et ce que la comptabilit
 
 Les comptes des deux sous-tables ne se choisissent pas ici : ce sont les comptes **appartenant aux racines paramétrées dans le panneau Paramètres, rubrique Compta expert, Configuration (ancien « Paramètres généraux »), carte « Paramètres du plan comptable », champ TVA collectée**.
 
-Sur un champ de compte, le raccourci **Ctrl** + **Alt** + **L** ouvre la recherche dans le plan comptable.
+Sur un champ de compte, le raccourci **Ctrl** + **Alt** + **R** ouvre la recherche dans le plan comptable.
 
 ## Onglets « Régul. début de période » et « Régul. fin de période » (rubriques « Régularisations TVA … selon encaissements »)
 
