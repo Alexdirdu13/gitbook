@@ -69,6 +69,16 @@ Les champs se répartissent ainsi : « Libellé », « Domiciliation », « Type
 * **Découvert autorisé** : le montant du découvert accordé par votre banque sur ce compte. Ce champ et « Type de compte » ne servent qu'aux banques connectées à la récupération automatique des relevés : le découvert autorisé sert à l'alerte de dépassement de découvert, et le type de compte à écarter du widget « Etat de trésorerie » les comptes qui ne sont pas des comptes courants (Emprunt, Article 83, Carte bancaire, Assurance vie, Plan Épargne Entreprise). Sur une banque non connectée, aucun des deux ne déclenche de traitement.
 * **Numéro de carte bancaire associé** : le numéro de la carte rattachée au compte. Le pictogramme d'information placé à côté précise : « Ce numéro est notamment utile en cas d'import de fichier OFX. »
 
+**Collage et dépôt du RIB**
+
+Vous pouvez coller un RIB ou un IBAN complet, avec ou sans espaces, dans l'une des zones : le logiciel répartit les caractères sur les zones. Un IBAN collé, même dans une zone du RIB, remplit les zones de l'IBAN ; un RIB complet (23 caractères) remplit les quatre zones du RIB.
+
+Sous le BIC, la zone « Déposez votre RIB pour compléter automatiquement les coordonnées bancaires » (« PDF, JPG ou PNG · glissez le fichier ici ou utilisez le bouton ») permet de faire lire votre RIB par le logiciel. Déposez le fichier dans la zone, ou utilisez le bouton \[Importer le RIB] : après « Lecture du RIB en cours… », le logiciel renseigne le RIB, l'IBAN et le BIC.
+
+* Si les coordonnées lues diffèrent de celles de la fiche, le logiciel affiche « Les coordonnées lues diffèrent de celles de la fiche », avec, pour chaque champ, la valeur actuelle et la valeur lue sur le RIB. Choisissez le bouton \[Remplacer par les valeurs lues] ou le bouton \[Conserver les valeurs actuelles].
+* Le document est enregistré avec la fiche. Il reste affiché avec les commandes \[Voir les zones lues] (fenêtre « Zones lues sur le RIB »), \[Télécharger] et « Importer un autre RIB », ainsi qu'un pictogramme pour retirer le document. Une banque porte un seul document RIB, supprimé avec la banque.
+* La zone de dépôt n'apparaît que si la lecture du RIB est activée sur votre installation. Dans le cas contraire, seul un RIB déjà enregistré s'affiche.
+
 La section « Historique » présente les informations de suivi, qui ne sont jamais saisissables : **Date de création :**, **Créée par :**, **Date de modification :** et **Modifiée par :**. Sur les banques les plus anciennes, « Date de création » et « Créée par » peuvent s'afficher vides.
 
 Deux remarques sur ces quatre champs :

@@ -39,7 +39,7 @@ Pour toutes les pièces commerciales — factures et avoirs — envoyées à Cho
 
 Dans la rubrique « Paiement » de la pièce figure le champ **Statut Chorus Pro :**, que le logiciel renseigne lui-même et que vous ne pouvez pas modifier. Il indique le statut qu'avait la pièce lors de la dernière consultation du portail.
 
-La consultation de Chorus Pro se fait à l'aide du pictogramme « Œil » placé à droite de ce champ, dont l'infobulle indique « Visualiser l'historique des statuts Chorus Pro ». Il affiche, de plus, l'historique du traitement de la pièce.
+La consultation de Chorus Pro se fait à l'aide de l'icône d'historique (une horloge) placée à droite de ce champ, dont l'infobulle indique « Visualiser l'historique des statuts Chorus Pro ». Il affiche, de plus, l'historique du traitement de la pièce.
 
 ## Autres vues de l'écran
 

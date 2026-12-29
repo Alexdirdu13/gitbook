@@ -1,7 +1,7 @@
 # Compte de résultat
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Editions › Compte de résultat**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Éditions** › **Compte de résultat**
 {% endhint %}
 
 {% hint style="success" %}
@@ -19,7 +19,7 @@ Cette option permet d'éditer le compte de résultat du dossier.
 
 <figure><img src="../../.gitbook/assets/6-cm113-02-bouton-ouvrir-le-panneau-des-editions.png" alt="Compte de résultat, Bouton [Ouvrir le panneau des éditions]"><figcaption><p>Bouton [Ouvrir le panneau des éditions]</p></figcaption></figure>
 
-Cette édition ne s'ouvre plus dans une page de paramétrage : elle se paramètre et se génère dans le **panneau d'éditions**, commun à toutes les éditions comptables. Pour l'ouvrir, cliquez sur le menu **Éditions** de la barre du module, puis sur **Compte de résultat** ; depuis l'écran Révision, ouvrez le menu ⋮ (Plus d'actions), puis **Éditions**, et choisissez l'édition dans la liste de gauche du panneau. La page qui s'affiche derrière porte le titre de l'édition et le bouton **\[Ouvrir le panneau des éditions]** : le panneau s'ouvre de lui-même ; si vous l'avez fermé, ce bouton le rouvre.
+Cette édition se paramètre et se génère dans le **panneau d'éditions**, commun à toutes les éditions comptables. Pour l'ouvrir, dans l'écran Révision, cliquez sur l'icône **Éditions** (imprimante) de l'en-tête, ou sur ⋮ (Plus d'actions) puis **Éditions**, et choisissez l'édition dans la liste de gauche du panneau. Le champ « Rechercher une édition » vous évite de parcourir la liste.
 
 Le panneau est un tiroir intitulé « Éditions », suivi du nom de l'édition. **À gauche**, la liste des quinze éditions en cinq groupes — « Balances et journaux », « Grands-livres », « États financiers », « TVA » et « Suivi du dossier » — avec une zone « Rechercher une édition » et un bouton « Replier la liste » ; cliquer sur une autre édition change de formulaire sans quitter le panneau. **Au centre**, le formulaire, présenté en cartes. **À droite**, la carte « Sortie » et le « Récapitulatif » des critères retenus. **En en-tête**, la liste des paramétrages enregistrés (voir plus bas) et la croix « Fermer ». **Dans le pied**, un résumé de l'édition (nom, dates, format) et, à droite, le bouton **\[Générer l'édition]**. Le pied ne porte pas de bouton \[Annuler] : le panneau se referme par la croix « Fermer » de l'en-tête.
 
@@ -87,10 +87,11 @@ La carte indique « Aucun comparatif » à l'ouverture, puis « 1 comparatif act
 
 **Comparatif** : la liste de chaque colonne propose Aucun, les deux valeurs génériques n-1 et n-2, puis un choix par dossier annuel de la société. Le logiciel propose Aucun pour les deux. Les valeurs génériques désignent l'exercice qui précède, et celui qui précède l'exercice précédent, ce qui vous évite de reprendre le paramétrage d'une année sur l'autre. Tant que la liste reste sur Aucun, la colonne indique « Aucun comparatif ».
 
-Dès que vous retenez une valeur autre que Aucun, le logiciel fait apparaître, dans la colonne du comparatif concerné, six champs qui précisent ce que la comparaison doit produire, ainsi qu'un lien « Retirer » qui retire le comparatif :
+Dès que vous retenez une valeur autre que Aucun, le logiciel fait apparaître, dans la colonne du comparatif concerné, sept champs qui précisent ce que la comparaison doit produire, ainsi qu'un lien « Retirer » qui retire le comparatif :
 
-* **Période** : indiquez l'étendue à retenir dans l'exercice comparé : « Tout l'exercice », ou « Saisie libre » pour l'arrêter à une date. Le logiciel propose « Tout l'exercice ».
+* **Période** : indiquez l'étendue à retenir dans l'exercice comparé : « Tout l'exercice », ou « Saisie libre » pour choisir vous-même la date de début et la date de fin. Le logiciel propose « Tout l'exercice ».
 * **Dossier de révision** : « Aucun » par défaut.
+* **Du** : la date à partir de laquelle prendre l'exercice comparé. Le logiciel propose le début de cet exercice ; elle n'est saisissable que si « Saisie libre » est retenu.
 * **Jusqu'au** : la date à laquelle arrêter l'exercice comparé. Le logiciel propose la date de fin de l'exercice comparé ; elle n'est saisissable que si « Saisie libre » est retenu.
 * **Avec solde** : le logiciel le propose activé.
 * **Avec variation en valeur** : le logiciel le propose désactivé.

@@ -1,7 +1,7 @@
 # Générateur d'états
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Éditions › Générateur d'états**
+**Où le trouver :** Icône **Éditions** (imprimante), en haut de l'écran › **Autres** › **Générateur d'états**
 {% endhint %}
 
 {% hint style="success" %}
@@ -24,7 +24,7 @@ L'écran se présente en deux temps : la liste de vos états, puis la fiche de l
 
 Les états que vous avez déjà créés pour ce module apparaissent dans une liste, avec leur libellé, leur descriptif, leur date de création, leur format de sortie et une colonne « Modèle éditeur ». Cette dernière indique par « Oui » les états fournis par l'éditeur du logiciel : ceux-là, vous pouvez les utiliser et les dupliquer, mais non les modifier. Si vous n'avez encore créé aucun état, la liste affiche « Aucun élément à afficher. »
 
-Comme sur toutes les listes du logiciel, une barre placée au-dessus de la liste porte trois boutons nommés — bouton **\[Filtres]**, bouton **\[Vue]** et bouton **\[Exporter]** — ainsi que deux liens de sélection : **Sélectionner la page**, qui coche toutes les lignes de la page affichée, et **Tout sélectionner**, qui étend la sélection à toutes les pages et rappelle entre parenthèses le nombre d'états concernés. Chaque ligne porte quatre commandes : modifier l'état, le supprimer, le dupliquer, et lancer son édition. Cette dernière commande ouvre une fenêtre intitulée « Format de l'édition » où vous choisissez le format avant de lancer l'impression, sans passer par la fiche. Ces commandes n'apparaissent que si votre profil vous y autorise, chacune répondant à un droit distinct.
+Comme sur toutes les listes du logiciel, une barre placée au-dessus de la liste porte une zone de recherche « Rechercher un état… » et trois boutons nommés — bouton **\[Filtres]**, bouton **\[Vue]** et bouton **\[Exporter]** — ainsi que deux liens de sélection : **Sélectionner la page**, qui coche toutes les lignes de la page affichée, et **Tout sélectionner**, qui étend la sélection à toutes les pages et rappelle entre parenthèses le nombre d'états concernés. Chaque ligne porte quatre commandes : modifier l'état, le supprimer, le dupliquer, et lancer son édition. Cette dernière commande ouvre une fenêtre intitulée « Format de l'édition » où vous choisissez le format avant de lancer l'impression, sans passer par la fiche. Ces commandes n'apparaissent que si votre profil vous y autorise, chacune répondant à un droit distinct.
 
 ## Bouton \[Créer un générateur d'état]
 

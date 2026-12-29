@@ -1,7 +1,7 @@
 # Etats préparatoires de TVA
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Editions › Etats préparatoires de TVA**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Éditions** › **Etats préparatoires de TVA**
 {% endhint %}
 
 {% hint style="success" %}
@@ -22,7 +22,7 @@ Le panneau est un formulaire de paramétrage court : trois cartes, complétées 
 
 <figure><img src="../../.gitbook/assets/6-cm611-02-bouton-ouvrir-le-panneau-des-editions.png" alt="Etats préparatoires de TVA, Bouton [Ouvrir le panneau des éditions]"><figcaption><p>Bouton [Ouvrir le panneau des éditions]</p></figcaption></figure>
 
-Cette édition ne s'ouvre plus dans une page de paramétrage : elle se paramètre et se génère dans le **panneau d'éditions**, commun à toutes les éditions comptables. Pour l'ouvrir, cliquez sur le menu **Éditions** de la barre du module, puis sur **Etats préparatoires de TVA** ; depuis l'écran Révision, ouvrez le menu ⋮ (Plus d'actions), puis **Éditions**, et choisissez l'édition dans la liste de gauche du panneau. La page qui s'affiche derrière porte le titre de l'édition et le bouton **\[Ouvrir le panneau des éditions]** : le panneau s'ouvre de lui-même ; si vous l'avez fermé, ce bouton le rouvre.
+Cette édition se paramètre et se génère dans le **panneau d'éditions**, commun à toutes les éditions comptables. Pour l'ouvrir, dans l'écran Révision, cliquez sur l'icône **Éditions** (imprimante) de l'en-tête, ou sur ⋮ (Plus d'actions) puis **Éditions**, et choisissez l'édition dans la liste de gauche du panneau. Le champ « Rechercher une édition » vous évite de parcourir la liste.
 
 Le panneau est un tiroir intitulé « Éditions », suivi du nom de l'édition. **À gauche**, la liste des quinze éditions (quatorze depuis le module Comptabilité, où « Dossier de révision » n'apparaît pas dans « Suivi du dossier ») en cinq groupes — « Balances et journaux », « Grands-livres », « États financiers », « TVA » et « Suivi du dossier » — avec une zone « Rechercher une édition » et un bouton « Replier la liste » ; cliquer sur une autre édition change de formulaire sans quitter le panneau. **Au centre**, le formulaire, présenté en cartes. **À droite**, la carte « Sortie » et le « Récapitulatif » des critères retenus. **En en-tête**, la croix « Fermer ». **Dans le pied**, un résumé de l'édition (nom et format) et, à droite, le bouton **\[Générer l'édition]**. Le pied ne porte pas de bouton \[Annuler] : le panneau se referme par la croix « Fermer » de l'en-tête.
 

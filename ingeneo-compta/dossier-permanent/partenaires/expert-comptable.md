@@ -15,7 +15,7 @@ Cette option vous permet d'enregistrer le cabinet d'expertise comptable qui suit
 
 <figure><img src="../../.gitbook/assets/5-cm503.jpg" alt="Écran Expert-Comptable"><figcaption><p>Écran « Expert-Comptable » de la nouvelle interface</p></figcaption></figure>
 
-Chaque expert-comptable est décrit par une fiche en trois volets : le partenaire lui-même, ses adresses, et les documents qui lui sont liés. Vous saisissez cette fiche à la main, ou vous reprenez des partenaires déjà connus de l'annuaire général du cabinet grâce aux deux boutons d'import du bas de l'écran.
+Chaque expert-comptable est décrit par une fiche en trois [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : « Partenaire » (la raison sociale et le type d'accès), « Adresses » (adresses et interlocuteurs du partenaire) et « Documents liés » (pièces jointes du partenaire). Vous saisissez cette fiche à la main, ou vous reprenez des partenaires déjà connus de l'annuaire général du cabinet grâce aux deux boutons d'import du bas de l'écran.
 
 ## La liste des experts-comptables
 
@@ -65,13 +65,13 @@ Ces deux boutons ne créent pas un partenaire mais plusieurs à la fois.
 
 bouton **\[Supprimer]** : dès qu'au moins une ligne est sélectionnée, un bandeau apparaît en bas de l'écran ; il indique le nombre de lignes sélectionnées et porte le bouton \[Supprimer], qui supprime en une fois tous les partenaires sélectionnés. Vérifiez votre sélection avant de le presser.
 
-## Rubrique « Partenaire » de la fiche
+## Section « Partenaire » de la fiche
 
 <figure><img src="../../.gitbook/assets/5-cm503-11-partenaire.png" alt="Expert-Comptable, Rubrique « Partenaire »"><figcaption><p>Rubrique « Partenaire »</p></figcaption></figure>
 
-La fiche s'ouvre sur trois volets, toujours dans cet ordre : « Partenaire », « Adresses » et « Documents liés ». Il n'y a pas d'onglet.
+La fiche affiche à gauche la liste de ses trois sections, toujours dans cet ordre : « Partenaire », « Adresses » et « Documents liés ». Chacune est présentée avec un court résumé. Une seule section est affichée à la fois, à droite ; le pied de la fiche indique « Aucune modification en attente » et porte le bouton **\[Enregistrer]**. Il n'y a pas d'onglet.
 
-Le volet « Partenaire » ne présente pas les mêmes zones selon que vous créez un partenaire ou que vous en modifiez un : deux zones en création, quatre en modification.
+La section « Partenaire » ne présente pas les mêmes zones selon que vous créez un partenaire ou que vous en modifiez un : deux zones en création, quatre en modification.
 
 Cette option ne comporte \*\*aucune zone \*\*Nature, ni en création, ni en modification, alors que la colonne **Nature** de la liste est bien renseignée. Cette valeur est posée par le logiciel : ne la cherchez pas dans la fiche, vous ne pouvez ni la choisir, ni la corriger.
 
@@ -81,31 +81,31 @@ Cette option ne comporte \*\*aucune zone \*\*Nature, ni en création, ni en modi
 | <p>2. <strong>Type d’accès</strong><br><em>Obligatoire</em></p>   | Zone obligatoire, présentée sous la forme de deux boutons de choix, « Public » et « Privé ». Vous ne la renseignez jamais vous-même : le logiciel présente ces deux boutons **en lecture seule**, à la création comme en modification, et retient « Privé » pour tout partenaire que vous créez depuis cet écran. Un clic sur l'un ou l'autre de ces deux boutons reste sans effet. Ce choix n'est pas décoratif : il commande la possibilité de joindre des documents au partenaire, comme l'explique le paragraphe f). |
 | 3. **Date de création**                                           | **Créé par :** ne s'affichent qu'en modification, l'une et l'autre en lecture seule. Elles n'existent pas sur une fiche en création. Il n'y a ni date, ni auteur de dernière modification.                                                                                                                                                                                                                                                                                                                               |
 
-## Rubrique « Adresses »
+## Section « Adresses »
 
 <figure><img src="../../.gitbook/assets/5-cm503-12-adresses.png" alt="Expert-Comptable, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/5-cm503-16-adresses.png" alt="Expert-Comptable, Rubrique « Adresses »"><figcaption><p>Rubrique « Adresses »</p></figcaption></figure>
 
-Ce volet est une petite grille, sans tri, sans pagination et sans personnalisation des colonnes. Elle comporte cinq colonnes : **Type d'accès**, **Intitulé**, **Nom**, **Prénom** et **Adresse active**.
+Cette section est une petite grille, sans tri, sans pagination et sans personnalisation des colonnes. Elle comporte cinq colonnes : **Type d'accès**, **Intitulé**, **Nom**, **Prénom** et **Adresse active**.
 
 **Type d'accès** affiche ici le libellé accentué « Privé », là où la liste des partenaires affiche « Prive ». **Intitulé** est libre : on y trouve aussi bien le nom du partenaire qu'un simple mot comme « Adresse ». **Adresse active** affiche le texte « Oui » ; ce n'est ni une case à cocher, ni un pictogramme.
 
-Ce sont les colonnes **Nom** et **Prénom** de ce volet que la liste des partenaires reprend dans ses deux colonnes de même nom.
+Ce sont les colonnes **Nom** et **Prénom** de cette section que la liste des partenaires reprend dans ses deux colonnes de même nom.
 
 Chaque ligne d'adresse porte trois commandes, dans cet ordre : le pictogramme « Crayon » (« Modifier »), le pictogramme à deux feuilles superposées (« Dupliquer ») et le pictogramme « Corbeille » (« Supprimer »). La commande de duplication, qui reprend une adresse existante pour en créer une seconde, n'existe nulle part ailleurs dans le dossier permanent.
 
 bouton **\[+ Nouvelle adresse]** : ajoute une adresse au partenaire.
 
-Ce bouton n'ouvre pas de fenêtre : la fiche de l'adresse s'affiche sous la grille, dans le volet lui-même. Elle présente, dans cet ordre, **Intitulé \* :** — seule zone obligatoire —, **Type d'accès :**, sous la forme des deux mêmes boutons de choix « Public » et « Privé » en lecture seule que le volet « Partenaire », **Civilité :** sous forme de liste déroulante, **Adresse par défaut :** sous forme d'interrupteur, activé ou désactivé, activé lorsque le partenaire n'a encore aucune adresse, puis **Prénom :**, **Nom :**, **Fonction :**, **E-mail Pro :**, **E-mail Perso :**, **Téléphone :**, **Télécopie :**, **Mobile :**, **Adresse :** sur trois lignes de saisie, **Commune :** saisissez le début de son nom : la zone propose les communes sous la forme « code - nom (département) » ; la loupe placée à droite ouvre un panneau « Sélection d'une commune », dont la liste (Code INSEE, Ville, Département) se filtre par nom ou par code INSEE. **Code postal :** et **Ville :** sont en lecture seule (« Déduit de la commune »). **Pays :** en deux zones — le code et le libellé (« FR » et « FRANCE » à l'ouverture) — suivies d'un pictogramme « Loupe » qui ouvre un panneau « Sélection d'un pays » (champ « Rechercher par pays… », colonnes Code et Pays). La fiche se termine par deux boutons qui ne concernent que l'adresse : le bouton **\[Enregistrer]** de l'adresse et le bouton **\[Annuler]**.
+Ce bouton n'ouvre pas de fenêtre : la fiche de l'adresse s'affiche sous la grille, dans la section elle-même. Elle présente, dans cet ordre, **Intitulé \* :** — seule zone obligatoire —, **Type d'accès :**, sous la forme des deux mêmes boutons de choix « Public » et « Privé » en lecture seule que la section « Partenaire », **Civilité :** sous forme de liste déroulante, **Adresse par défaut :** sous forme d'interrupteur, activé ou désactivé, activé lorsque le partenaire n'a encore aucune adresse, puis **Prénom :**, **Nom :**, **Fonction :**, **E-mail Pro :**, **E-mail Perso :**, **Téléphone :**, **Télécopie :**, **Mobile :**, **Adresse :** sur trois lignes de saisie, **Commune :** saisissez le début de son nom : la zone propose les communes sous la forme « code - nom (département) » ; la loupe placée à droite ouvre un panneau « Sélection d'une commune », dont la liste (Code INSEE, Ville, Département) se filtre par nom ou par code INSEE. **Code postal :** et **Ville :** sont en lecture seule (« Déduit de la commune »). **Pays :** en deux zones — le code et le libellé (« FR » et « FRANCE » à l'ouverture) — suivies d'un pictogramme « Loupe » qui ouvre un panneau « Sélection d'un pays » (champ « Rechercher par pays… », colonnes Code et Pays). La fiche se termine par deux boutons qui ne concernent que l'adresse : le bouton **\[Enregistrer]** de l'adresse et le bouton **\[Annuler]**.
 
 Un pictogramme « i » suit la zone **Adresse par défaut**. Son infobulle indique « Si un contact privé est enregistré comme contact par défaut il aura la primauté sur le contact par défaut public. Le fait de mettre un contact privé par défaut à Oui met tous les autres contacts privés par défaut à Non. »
 
-## Rubrique « Documents liés »
+## Section « Documents liés »
 
 <figure><img src="../../.gitbook/assets/5-cm503-13-documents-lies.png" alt="Expert-Comptable, Rubrique « Documents liés »"><figcaption><p>Rubrique « Documents liés »</p></figcaption></figure>
 
-Ce volet est également une petite grille, sans tri ni pagination, à quatre colonnes : **Description**, **Nom du fichier**, **Date** et **Créé par**. Tant qu'aucun document n'est joint, le volet n'affiche pas cette grille mais la seule mention « Aucun document lié ». Vous pouvez rattacher **plusieurs** documents à un même partenaire.
+Cette section est également une petite grille, sans tri ni pagination, à quatre colonnes : **Description**, **Nom du fichier**, **Date** et **Créé par**. Tant qu'aucun document n'est joint, la section n'affiche pas cette grille mais la seule mention « Aucun document lié ». Vous pouvez rattacher **plusieurs** documents à un même partenaire.
 
 **Date** n'affiche que le jour, sans l'heure. **Créé par** n'affiche que le nom de famille du collaborateur, là où la liste des partenaires et la fiche affichent son prénom et son nom. **Description** n'est pas un simple texte affiché : c'est une zone de saisie, présentée en lecture seule à l'ouverture de la fiche, qui accepte au plus mille vingt-quatre caractères. Aucun libellé ne l'annonce.
 
@@ -119,11 +119,11 @@ Le volet annonce « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 carac
 
 ## Le cas d'un partenaire « Public »
 
-Lorsque le **Type d’accès** du partenaire vaut « Public », le volet « Documents liés » s'affiche — son titre, et la mention « Aucun document lié » s'il ne porte aucun document — **mais le bouton \[Lier un document] n'y figure pas**. Vous ne pouvez donc joindre aucun document à un tel partenaire.
+Lorsque le **Type d’accès** du partenaire vaut « Public », la section « Documents liés » s'affiche — son titre, et la mention « Aucun document lié » s'il ne porte aucun document — **mais le bouton \[Lier un document] n'y figure pas**. Vous ne pouvez donc joindre aucun document à un tel partenaire.
 
 Le logiciel ne vous l'annonce par aucun message, et le bouton n'est pas grisé : il est simplement absent. Ne le cherchez pas, et ne concluez pas à un défaut d'affichage.
 
-Le volet « Adresses » n'est pas concerné : son bouton \[+ Nouvelle adresse] reste présent, et vous continuez à pouvoir ajouter une adresse.
+La section « Adresses » n'est pas concernée : son bouton \[+ Nouvelle adresse] reste présent, et vous continuez à pouvoir ajouter une adresse.
 
 Enfin, rien ne distingue dans la liste une ligne « Public » d'une ligne « Prive » : ni couleur, ni pictogramme. Seule la valeur de la colonne **Type d’accès** les sépare, alors que les deux n'ouvrent pas les mêmes possibilités.
 

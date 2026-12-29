@@ -1,7 +1,7 @@
 # Import
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Import**
+**Où le trouver :** Icône **Import**, en haut de l'écran › **Fichier Excel** › **Trame d'import**
 {% endhint %}
 
 {% hint style="success" %}
@@ -45,4 +45,4 @@ Il lance l'import de votre fichier Excel rempli. Le logiciel édite ensuite un r
 
 ## Cas particulier
 
-Si votre logiciel d'origine produit un fichier d'export qui lui est propre, ne recopiez pas vos données dans cette trame : servez-vous de l'option « Imports spécifiques » du même menu, qui reprend directement les fichiers de certains éditeurs.
+Si votre logiciel d'origine produit un fichier d'export qui lui est propre, ne recopiez pas vos données dans cette trame : servez-vous du groupe « Autre logiciel » du même panneau « Import », qui reprend directement les fichiers de certains éditeurs.

@@ -16,7 +16,7 @@ Cette option vous permet de conserver dans le dossier les documents sociaux qui 
 
 C'est donc le fourre-tout organisé du volet social du dossier. Chaque élément que vous y enregistrez est **un document, accompagné d'un libellé**, et rien de plus : il n'y a ni date propre, ni période, ni descriptif, contrairement aux autres options du menu.
 
-L'écran se présente en deux temps : une **liste** des documents déjà enregistrés, puis une **fiche** que vous ouvrez pour en ajouter un ou en modifier un. La liste ne comporte ni onglet, ni rubrique ; au-dessus d'elle, une barre d'outils, décrite plus bas, s'applique à la liste entière.
+L'écran se présente en deux temps : une **liste** des documents déjà enregistrés, puis une **fiche** que vous ouvrez pour en ajouter un ou en modifier un. La liste ne comporte ni onglet, ni section ; au-dessus d'elle, une barre d'outils, décrite plus bas, s'applique à la liste entière.
 
 ## Les colonnes de la liste
 
@@ -65,11 +65,11 @@ Dès qu'au moins une ligne est sélectionnée, un bandeau apparaît en bas de l'
 
 ## La fiche
 
-Que vous l'ouvriez en création ou en modification, la fiche présente **deux rubriques**, dans cet ordre : « Informations générales », puis « Fichier ». Il n'y a aucun onglet.
+Que vous l'ouvriez en création ou en modification, la fiche affiche à gauche la liste de ses **deux** [**sections**](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), dans cet ordre : « Informations générales » (le libellé du document), puis « Fichier » (le fichier du document). Il n'y a aucun onglet : une seule section est affichée à la fois, à droite ; le pied de la fiche indique « Aucune modification en attente » et porte le bouton **\[Enregistrer]**.
 
-**Cette fiche ne se comporte pas de la même façon selon que vous créez ou que vous modifiez**, et la différence porte précisément sur ce qui est obligatoire. Lisez les deux rubriques ci-dessous en gardant cette distinction en tête : c'est le seul point sur lequel cet écran peut vous surprendre.
+**Cette fiche ne se comporte pas de la même façon selon que vous créez ou que vous modifiez**, et la différence porte précisément sur ce qui est obligatoire. Lisez les deux sections ci-dessous en gardant cette distinction en tête : c'est le seul point sur lequel cet écran peut vous surprendre.
 
-## Rubrique « Informations générales »
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/5-cm1040-11-informations-generales.png" alt="Autres informations sociales, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -79,17 +79,17 @@ Que vous l'ouvriez en création ou en modification, la fiche présente **deux ru
 | 2. **Date de création** | La date à laquelle le document a été enregistré.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | 3. **Créé par**         | Le nom de l'utilisateur qui l'a enregistré.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-Cette rubrique ne conserve **ni date, ni auteur de la dernière modification** : la traçabilité s'arrête à la création. Elle ne comporte non plus **aucune date propre au document** — pas de date de signature, pas de date d'effet, pas de période : si la date du document compte pour vous, faites-la figurer dans le libellé.
+Cette section ne conserve **ni date, ni auteur de la dernière modification** : la traçabilité s'arrête à la création. Elle ne comporte non plus **aucune date propre au document** — pas de date de signature, pas de date d'effet, pas de période : si la date du document compte pour vous, faites-la figurer dans le libellé.
 
-## Rubrique « Fichier »
+## Section « Fichier »
 
 <figure><img src="../../.gitbook/assets/5-cm1040-12-fichier.png" alt="Autres informations sociales, Rubrique « Fichier »"><figcaption><p>Rubrique « Fichier »</p></figcaption></figure>
 
 C'est ici que se trouve le document, et c'est ici que se joue la particularité de l'écran.
 
-**À la création**, la rubrique comporte une seule zone, **Fichier \* :**, qui affiche « Aucun document lié » tant que vous n'avez rien joint, et le bouton **\[Lier un document]**. Elle porte un **astérisque** : le document est **obligatoire**. Vous ne pouvez donc pas créer un élément sans joindre un fichier — c'est même le **seul renseignement obligatoire de tout l'écran**, le libellé ne l'étant pas.
+**À la création**, la section comporte une seule zone, **Fichier \* :**, qui affiche « Aucun document lié » tant que vous n'avez rien joint, et le bouton **\[Lier un document]**. Elle porte un **astérisque** : le document est **obligatoire**. Vous ne pouvez donc pas créer un élément sans joindre un fichier — c'est même le **seul renseignement obligatoire de tout l'écran**, le libellé ne l'étant pas.
 
-**En modification**, la même rubrique s'intitule **Nom du fichier enregistré :** et affiche le nom du document déjà joint, suivi du pictogramme « Œil » dont l'infobulle indique « Visualiser » — et qui **télécharge** le document sur votre poste. Elle **ne porte plus d'astérisque**. En dessous, l'écran rappelle que « Le document lié remplacera le document enregistré », et le bouton **\[Lier un document]** reste proposé : il vous sert à joindre un autre fichier à la place de celui qui est enregistré.
+**En modification**, la même zone s'intitule **Nom du fichier enregistré :** et affiche le nom du document déjà joint, suivi du pictogramme « Œil » dont l'infobulle indique « Visualiser » — et qui **télécharge** le document sur votre poste. Elle **ne porte plus d'astérisque**. En dessous, l'écran rappelle que « Le document lié remplacera le document enregistré », et le bouton **\[Lier un document]** reste proposé : il vous sert à joindre un autre fichier à la place de celui qui est enregistré.
 
 bouton **\[Lier un document]** : ouvre, à droite de l'écran, un volet « Lier un document ». Vous y choisissez la source du document, « Depuis mon poste » ou « Depuis la GED », puis, depuis votre poste, vous déposez le fichier dans la zone prévue ou vous parcourez vos fichiers. Le bouton **\[Lier le document]** retient le document, le bouton **\[Annuler]** referme le volet sans rien lier.
 

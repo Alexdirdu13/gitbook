@@ -69,9 +69,9 @@ Il ouvre une fiche vide.
 
 Dès qu'au moins une ligne est sélectionnée, un bandeau apparaît en bas de l'écran ; il indique le nombre de rescrits sélectionnés et porte le bouton \[Supprimer], qui supprime en une fois **tous les rescrits sélectionnés**. C'est une suppression de plusieurs lignes : vérifiez votre sélection avant de le presser.
 
-## La fiche d'un rescrit — rubrique « Rescrit fiscal »
+## La fiche d'un rescrit — section « Rescrit fiscal »
 
-La fiche comporte trois rubriques, dans cet ordre : « Rescrit fiscal », « Adresse » et « Document lié ». La première se présente sur deux colonnes : les trois zones de contenu à gauche, les deux dates à droite.
+Comme les autres fiches du logiciel, la fiche présente à gauche la liste de ses [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) et affiche à droite celle que vous avez choisie ; le pied de la fiche rappelle « Aucune modification en attente » et porte le bouton **\[Enregistrer]**. Elle comporte trois sections, dans cet ordre : « Rescrit fiscal » (organisme, objet et réponse), « Contact et adresse » (interlocuteur du rescrit) et « Document lié » (pièce jointe du rescrit). La première se présente sur deux colonnes : les trois zones de contenu à gauche, les deux dates à droite.
 
 | Champ                                                            | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | ---------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -83,11 +83,11 @@ La fiche comporte trois rubriques, dans cet ordre : « Rescrit fiscal », « Adr
 
 En modification, la fiche affiche en outre, en lecture seule, la date de création de la fiche et le nom du collaborateur qui l'a créée ; dès qu'une modification a été enregistrée, elle affiche également la date de cette modification et son auteur.
 
-## La fiche d'un rescrit — rubrique « Adresse »
+## La fiche d'un rescrit — section « Contact et adresse »
 
 <figure><img src="../../.gitbook/assets/5-cm1030-12-adresse.png" alt="Rescrits fiscaux, Rubrique « Adresse »"><figcaption><p>Rubrique « Adresse »</p></figcaption></figure>
 
-Cette rubrique porte les coordonnées de votre interlocuteur sur ce rescrit. **Aucune de ses zones n'est obligatoire**, et vous pouvez enregistrer un rescrit sans en renseigner une seule.
+Cette section porte les coordonnées de votre interlocuteur sur ce rescrit ; elle se compose d'un bloc « Contact » et d'un bloc « Adresse » (Adresse, Commune, Code postal, Ville, Pays). **Aucune de ses zones n'est obligatoire**, et vous pouvez enregistrer un rescrit sans en renseigner une seule.
 
 | Champ              | Ce qu'il faut savoir                                                                                                                                                                                                                                                          |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -102,7 +102,7 @@ Cette rubrique porte les coordonnées de votre interlocuteur sur ce rescrit. **A
 | 9. **Code postal** | **Ville :** sont en lecture seule (« Déduit de la commune »).                                                                                                                                                                                                                 |
 | 10. **Pays**       | Deux zones et un pictogramme. La première, courte, invite « Code » et n'est **pas saisissable** : le code du pays s'inscrit tout seul. La seconde, invite « Pays », reçoit le libellé. Le pictogramme « Loupe » placé à leur droite ouvre un panneau « Sélection d'un pays ». |
 
-En tête de rubrique, le bouton **\[Charger un contact public]** reprend dans ces zones les coordonnées d'un contact partagé plutôt que de vous les faire saisir. Lorsque l'adresse a été chargée de cette façon, un bouton **\[Privatiser ce contact]** s'ajoute à côté du premier : il détache les coordonnées du contact partagé pour les rattacher au seul rescrit, ce qui vous permet de les modifier sans toucher au contact d'origine.
+En tête de section, le bouton **\[Charger un contact public]** reprend dans ces zones les coordonnées d'un contact partagé plutôt que de vous les faire saisir. Lorsque l'adresse a été chargée de cette façon, un bouton **\[Privatiser ce contact]** s'ajoute à côté du premier : il détache les coordonnées du contact partagé pour les rattacher au seul rescrit, ce qui vous permet de les modifier sans toucher au contact d'origine.
 
 Tant que l'adresse vient d'un contact partagé, ses zones s'affichent **en lecture seule** : elles ne sont pas conservées dans la fiche, mais lues dans l'annuaire du cabinet à chaque affichage, et le logiciel ne vous l'explique par aucun message.
 
@@ -110,17 +110,17 @@ Ce bouton fait deux choses que rien à l'écran n'annonce, et qu'il vaut mieux s
 
 Ensuite, lorsque vous retenez un contact dans cette fenêtre et que vous la validez, **le logiciel enregistre aussitôt le rescrit**, puis recharge la fiche. Sur une fiche que vous étiez en train de créer, l'enregistrement a donc lieu à ce moment-là, sans que vous ayez cliqué sur le bouton **\[Enregistrer]**, et revenir à la liste par la flèche du fil d'Ariane ne le défait pas.
 
-## La fiche d'un rescrit — rubrique « Document lié »
+## La fiche d'un rescrit — section « Document lié »
 
 <figure><img src="../../.gitbook/assets/5-cm1030-13-document-lie.png" alt="Rescrits fiscaux, Rubrique « Document lié »"><figcaption><p>Rubrique « Document lié »</p></figcaption></figure>
 
-Cette rubrique vous permet de joindre le rescrit lui-même — la demande, la réponse de l'administration — à la fiche. Il n'y en a qu'un par rescrit.
+Cette section vous permet de joindre le rescrit lui-même — la demande, la réponse de l'administration — à la fiche. Il n'y en a qu'un par rescrit.
 
-En création, la rubrique ne porte aucun intitulé : elle affiche la mention « Aucun document lié » et le bouton **\[Lier un document]**. Ce bouton ouvre, à droite de l'écran, un volet « Lier un document » : vous y choisissez la source du document, « Depuis mon poste » ou « Depuis la GED », puis, depuis votre poste, vous déposez le fichier dans la zone prévue ou vous parcourez vos fichiers — le volet précise « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum ». Le bouton **\[Lier le document]** retient le document, le bouton **\[Annuler]** referme le volet sans rien lier.
+En création, la section affiche la mention « Aucun document lié » et le bouton **\[Lier un document]**. Ce bouton ouvre, à droite de l'écran, un volet « Lier un document » : vous y choisissez la source du document, « Depuis mon poste » ou « Depuis la GED », puis, depuis votre poste, vous déposez le fichier dans la zone prévue ou vous parcourez vos fichiers — le volet précise « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum ». Le bouton **\[Lier le document]** retient le document, le bouton **\[Annuler]** referme le volet sans rien lier.
 
-Une fois un document enregistré, la rubrique affiche à la place la ligne **Nom du fichier enregistré :** suivie du nom du document et d'un pictogramme « Œil », dont l'infobulle indique « Visualiser » — et qui **télécharge** le document sur votre poste plutôt que de l'afficher à l'écran. Le Bouton \[Lier un document] reste proposé en dessous : c'est par lui que vous remplacez le document. Vous pouvez aussi retirer le document joint : le bouton **\[Supprimer le document]** le marque pour suppression, ce que la rubrique rappelle par la mention « Le document enregistré sera supprimé à l’enregistrement », avec un lien « Annuler ». La suppression n'a lieu qu'au clic sur le bouton **\[Enregistrer]**.
+Une fois un document enregistré, la section affiche à la place la ligne **Nom du fichier enregistré :** suivie du nom du document et d'un pictogramme « Œil », dont l'infobulle indique « Visualiser » — et qui **télécharge** le document sur votre poste plutôt que de l'afficher à l'écran. Le Bouton \[Lier un document] reste proposé en dessous : c'est par lui que vous remplacez le document. Vous pouvez aussi retirer le document joint : le bouton **\[Supprimer le document]** le marque pour suppression, ce que la section rappelle par la mention « Le document enregistré sera supprimé à l’enregistrement », avec un lien « Annuler ». La suppression n'a lieu qu'au clic sur le bouton **\[Enregistrer]**.
 
-L'ajout d'un document et sa visualisation sont soumis à deux droits distincts : selon les droits qui vous sont accordés, la rubrique peut ne pas vous être proposée du tout, ou vous être proposée en consultation seulement.
+L'ajout d'un document et sa visualisation sont soumis à deux droits distincts : selon les droits qui vous sont accordés, la section peut ne pas vous être proposée du tout, ou vous être proposée en consultation seulement.
 
 ## Bouton \[Enregistrer]
 
@@ -134,4 +134,4 @@ Pour revenir à la liste sans rien enregistrer, cliquez sur la flèche placée �
 
 ## Écran voisin
 
-L'option « Contrôles fiscaux », dans ce même menu, est bâtie sur le même modèle : trois rubriques, dont la même rubrique « Adresse » et la même rubrique de document. Seule la première rubrique diffère. Si vous êtes à l'aise sur l'une, vous l'êtes sur l'autre.
+L'option « Contrôles fiscaux », dans ce même menu, est bâtie sur le même modèle : trois sections, dont la même section « Contact et adresse » et la même section « Document lié ». Seule la première section diffère. Si vous êtes à l'aise sur l'une, vous l'êtes sur l'autre.

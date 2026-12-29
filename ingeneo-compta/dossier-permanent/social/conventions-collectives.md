@@ -16,7 +16,7 @@ Cette option vous permet d'indiquer dans le dossier la ou les conventions collec
 
 **Le point à comprendre avant tout le reste** : ce que vous renseignez, c'est le **code** de la convention — un code de quatre caractères. L'intitulé officiel, lui, ne se saisit pas : il s'affiche à côté du code, en lecture seule. Vous ne taperez donc jamais le nom d'une convention collective dans la fiche — vous pouvez en revanche vous en servir pour la **chercher**, dans la fenêtre que le pictogramme « Loupe » ouvre.
 
-L'écran se présente en deux temps : une **liste** des conventions déjà enregistrées, puis une **fiche** que vous ouvrez pour en ajouter une ou en modifier une. La liste ne comporte ni onglet, ni rubrique ; au-dessus d'elle, une barre d'outils, décrite plus bas, s'applique à la liste entière.
+L'écran se présente en deux temps : une **liste** des conventions déjà enregistrées, puis une **fiche** que vous ouvrez pour en ajouter une ou en modifier une. La liste ne comporte ni onglet, ni section ; au-dessus d'elle, une barre d'outils, décrite plus bas, s'applique à la liste entière.
 
 ## Les colonnes de la liste
 
@@ -71,13 +71,13 @@ Dès qu'au moins une ligne est sélectionnée, un bandeau apparaît en bas de l'
 
 ## La fiche d'une convention
 
-Que vous l'ouvriez en création ou en modification, la fiche présente **deux rubriques**, dans cet ordre : « Convention collective », puis « Document lié ». Il n'y a aucun onglet.
+Que vous l'ouvriez en création ou en modification, la fiche affiche à gauche la liste de ses **deux** [**sections**](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), dans cet ordre : « Convention collective » (code IDCC, période et descriptif), puis « Document lié » (pièce jointe de la convention). Il n'y a aucun onglet : une seule section est affichée à la fois, à droite ; le pied de la fiche indique « Aucune modification en attente » et porte le bouton **\[Enregistrer]**.
 
 **Le code de la convention est le seul renseignement obligatoire de tout l'écran.** Les dates, le descriptif et le document peuvent rester vides et être complétés plus tard.
 
-## Rubrique « Convention collective »
+## Section « Convention collective »
 
-La première ligne de la rubrique porte trois éléments côte à côte : le code, son intitulé, et un pictogramme « Loupe ».
+La première ligne de la section porte trois éléments côte à côte : le code, son intitulé, et un pictogramme « Loupe ».
 
 | Champ                                                           | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -90,13 +90,13 @@ La première ligne de la rubrique porte trois éléments côte à côte : le cod
 
 Cet écran est l'un des rares du Dossier permanent à conserver la **dernière modification** et pas seulement la création. Ne vous attendez donc pas à retrouver ces deux dernières informations sur les autres options du menu « Social ».
 
-## Rubrique « Document lié »
+## Section « Document lié »
 
 <figure><img src="../../.gitbook/assets/5-cm1034-12-document-lie.png" alt="Conventions collectives, Rubrique « Document lié »"><figcaption><p>Rubrique « Document lié »</p></figcaption></figure>
 
-Vous joignez ici le texte de la convention. Le titre de la rubrique est au **singulier** : une convention ne porte **qu'un seul** document.
+Vous joignez ici le texte de la convention. Le titre de la section est au **singulier** : une convention ne porte **qu'un seul** document.
 
-Cette rubrique ne se présente pas de la même façon selon que vous créez la convention ou que vous la modifiez.
+Cette section ne se présente pas de la même façon selon que vous créez la convention ou que vous la modifiez.
 
 **À la création**, elle affiche « Aucun document lié » et le bouton **\[Lier un document]**. Rien n'y porte d'astérisque : le document n'est pas obligatoire, et vous pouvez enregistrer une convention sans son texte.
 

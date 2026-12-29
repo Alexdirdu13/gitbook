@@ -1,7 +1,7 @@
 # Renumérotation
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Renumérotation**
+**Où le trouver :** Liste **Immobilisations**, menu **⋮** en bas de l'écran › **Renumérotation**
 {% endhint %}
 
 {% hint style="success" %}

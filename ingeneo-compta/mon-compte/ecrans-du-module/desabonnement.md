@@ -1,7 +1,7 @@
 # Désabonnement
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Désabonnement**
+**Où le trouver :** Page **Données de l'abonné**, menu **⋮** en bas de l'écran › **Désabonnement**
 {% endhint %}
 
 {% hint style="success" %}
@@ -33,7 +33,7 @@ Ces trois champs obligatoires ne servent donc pas à désigner l'abonnement à r
 
 **b) Bouton \[Valider]**
 
-C'est le seul bouton de l'écran, et il n'y a ni bouton d'annulation ni retour : pour quitter l'écran sans rien faire, utilisez simplement une autre option de la barre de menu.
+C'est le seul bouton de l'écran, et il n'y a ni bouton d'annulation ni retour : pour quitter l'écran sans rien faire, utilisez simplement une autre page de la liste, à gauche de l'écran, ou refermez le panneau.
 
 Le logiciel ouvre une fenêtre de confirmation intitulée « Confirmation », qui pose la question **« Confirmez-vous la demande de désabonnement ? »**. La demande n'est enregistrée que si vous acceptez ; si vous refusez, rien n'est fait et vous restez sur l'écran, vos saisies conservées.
 

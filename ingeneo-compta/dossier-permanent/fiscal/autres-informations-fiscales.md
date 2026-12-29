@@ -50,9 +50,11 @@ Ce bouton n'apparaît que lorsqu'au moins une ligne est sélectionnée, dans un 
 
 Cet écran ne comporte aucun autre bouton : l'impression et l'export se font depuis le Bouton \[Exporter] de la barre d'outils (voir a)).
 
-La fiche comporte deux rubriques, et **elle ne se présente pas de la même façon selon que vous créez une ligne ou que vous modifiez une ligne existante**.
+Comme les autres fiches du logiciel, la fiche présente à gauche la liste de ses [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) et affiche à droite celle que vous avez choisie ; le pied de la fiche rappelle « Aucune modification en attente » et porte le bouton **\[Enregistrer]**. Elle comporte deux sections : « Informations générales » (libellé et date du document) et « Fichier » (fichier du document). **Elle ne se présente pas de la même façon selon que vous créez une ligne ou que vous modifiez une ligne existante**.
 
-* **Libellé** : le libellé de la ligne, sur cinquante caractères au plus. Ce champ **n'est pas obligatoire**, ni à la création, ni en modification. C'est le seul champ saisissable de la rubrique.
+La section « Informations générales » porte les deux informations suivantes.
+
+* **Libellé** : le libellé de la ligne, sur cinquante caractères au plus. Ce champ **n'est pas obligatoire**, ni à la création, ni en modification. C'est le seul champ saisissable de la section.
 * **Date de création** : et **Créé par :** les informations de suivi, jamais saisissables. Elles n'apparaissent pas sur une fiche de création.
 
 Cet écran ne comporte **aucun champ de date propre à l'information fiscale** : la seule date de la fiche est celle de sa création.
@@ -61,16 +63,16 @@ C'est ici que se joue la différence entre la création et la modification.
 
 **À la création**
 
-La rubrique ne comporte qu'un champ, **Fichier \* :**, et il est **obligatoire** : vous ne pouvez pas créer de ligne sans joindre un document. Tant qu'aucun document n'est choisi, il affiche « Aucun document lié » et le Bouton \[Lier un document].
+La section « Fichier » ne comporte qu'un champ, **Fichier \* :**, et il est **obligatoire** : vous ne pouvez pas créer de ligne sans joindre un document. Tant qu'aucun document n'est choisi, il affiche « Aucun document lié » et le Bouton \[Lier un document].
 
 **En modification**
 
-La rubrique comporte deux éléments :
+La section « Fichier » comporte deux éléments :
 
 * **Nom du fichier enregistré** : le nom du document joint. Il s'affiche en simple texte : ce n'est pas un lien, et cliquer dessus ne fait rien. Le pictogramme « Œil » placé à sa droite, d'infobulle « Visualiser », est le seul moyen d'accéder au document depuis la fiche : il le **télécharge** sur votre poste, malgré ce que promet son infobulle.
 * la mention « Le document lié remplacera le document enregistré », suivie du Bouton \[Lier un document], qui vous permet de choisir un nouveau fichier. Ici, le document n'est donc plus obligatoire : il existe déjà.
 
-Le Bouton \[Lier un document] ouvre le volet « Lier un document ». Vous y choisissez la source du document, « Depuis mon poste » ou « Depuis la GED », puis vous déposez le fichier dans la zone prévue ou vous parcourez vos fichiers. Le volet annonce les fichiers acceptés : « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum ». Le Bouton \[Lier le document] est grisé à l'ouverture du volet ; le Bouton \[Annuler] le referme. Il n'y a pas de liste des documents joints : la rubrique s'appelle « Fichier » au singulier, une ligne ne porte qu'un document.
+Le Bouton \[Lier un document] ouvre le volet « Lier un document ». Vous y choisissez la source du document, « Depuis mon poste » ou « Depuis la GED », puis vous déposez le fichier dans la zone prévue ou vous parcourez vos fichiers. Le volet annonce les fichiers acceptés : « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum ». Le Bouton \[Lier le document] est grisé à l'ouverture du volet ; le Bouton \[Annuler] le referme. Il n'y a pas de liste des documents joints : la section s'appelle « Fichier » au singulier, une ligne ne porte qu'un document.
 
 La fiche ne comporte pas de commande permettant de retirer le document : pour supprimer un document, vous supprimez la ligne depuis la liste.
 

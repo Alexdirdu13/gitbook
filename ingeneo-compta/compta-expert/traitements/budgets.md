@@ -1,7 +1,7 @@
 # Budgets
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Budgets**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Budgets**
 {% endhint %}
 
 {% hint style="success" %}

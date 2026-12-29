@@ -1,14 +1,14 @@
 # Ecritures supprimées
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Ecritures supprimées**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Écritures supprimées** (rubrique Traitements)
 {% endhint %}
 
 {% hint style="success" %}
 **En bref** — Cette option conserve la trace des écritures supprimées du dossier annuel, avec l'auteur et le moment de la suppression, et permet de les remettre en comptabilité.
 
 * Pour retrouver une écriture : ouvrez la fenêtre de filtres, saisissez vos conditions, puis bouton \[Filtrer].
-* Pour remettre une écriture en comptabilité : sélectionnez-la, puis bouton \[Restaurer].
+* Pour remettre une écriture en comptabilité : cliquez dessus dans la liste, puis bouton \[Restaurer], qui apparaît en bas du panneau.
 {% endhint %}
 
 Cette option conserve la trace des écritures supprimées du dossier annuel en cours, et vous permet de les remettre en comptabilité.
@@ -17,7 +17,7 @@ Cette option conserve la trace des écritures supprimées du dossier annuel en c
 
 Une écriture supprimée n'est pas perdue : le logiciel en garde la ligne ici, avec le nom de la personne qui l'a supprimée et le moment où elle l'a fait. C'est donc l'écran vers lequel vous vous tournez lorsqu'une écriture a disparu de la comptabilité et que vous cherchez à savoir ce qu'elle est devenue, ou à la récupérer.
 
-Dans l'écran Révision, cliquez sur ⋮ (Plus d'actions), puis, dans la rubrique Traitements, sur Écritures supprimées : l'option s'ouvre dans un panneau à droite de l'écran, titré « Écritures supprimées ». Ce panneau ne comporte ni rubrique, ni onglet. Sous le titre, une phrase d'introduction (« Consultez les écritures supprimées du dossier annuel et restaurez-les. ») et une consigne (« Cochez les écritures à remettre en comptabilité : chacune est restaurée en totalité, avec toutes ses lignes. ») précèdent une seule liste. En pied de panneau, à droite, se trouve le Bouton \[Restaurer] ; la croix « Fermer » du bandeau de titre referme le panneau.
+Dans l'écran Révision, cliquez sur ⋮ (Plus d'actions), puis, dans la rubrique Traitements, sur Écritures supprimées : l'option s'ouvre dans un panneau à droite de l'écran, titré « Écritures supprimées ». Ce panneau ne comporte ni rubrique, ni onglet. Sous le titre, une phrase d'introduction (« Consultez les écritures supprimées du dossier annuel et restaurez-les. ») et une consigne (« Cliquez sur les écritures à remettre en comptabilité : chacune est restaurée en totalité, avec toutes ses lignes. ») précèdent une seule liste. Le pied du panneau indique « Aucune ligne sélectionnée », puis le nombre de lignes choisies ; le bouton \[Restaurer] n'y apparaît qu'une fois une écriture sélectionnée. La croix « Fermer » du bandeau de titre referme le panneau.
 
 ## La liste des écritures supprimées
 
@@ -36,23 +36,15 @@ Chaque ligne de la liste correspond à une ligne d'écriture supprimée. Les lig
 | **Libellé**             | Le libellé de la ligne d'écriture.                                                                                                                                          |
 | **Référence**           | La référence portée par la ligne.                                                                                                                                           |
 
-Cinq commandes sont proposées en tête de liste, de gauche à droite.
-
-* la **case à cocher**, qui sélectionne ou désélectionne toutes les lignes de la page affichée ;
-* la **case à cocher multipage**, qui sélectionne toutes les lignes de toutes les pages ;
-* le pictogramme « Engrenage », qui ouvre la personnalisation des colonnes affichées ;
-* le pictogramme « Entonnoir », qui ouvre la fenêtre **« Filtres »** décrite ci-dessous ;
-* le pictogramme « Imprimante ».
+Il n'y a pas de case à cocher : cliquez sur une ligne pour sélectionner l'écriture entière, avec toutes ses lignes. En pied de liste, « Sélectionner la page » et « Tout sélectionner » étendent la sélection à la page affichée ou à toutes les pages.
 
 ## La fenêtre « Filtres »
 
 <figure><img src="../../.gitbook/assets/6-cm885-12-b-la-fenetre-filtres.png" alt="Ecritures supprimées, Rubrique « b) La fenêtre « Filtres » »"><figcaption><p>Rubrique « b) La fenêtre « Filtres » »</p></figcaption></figure>
 
-Le pictogramme « Entonnoir » ouvre la fenêtre **« Filtres »**.
+Les filtres retrouvent une écriture d'après n'importe lequel de ses champs. Vous pouvez poser autant de conditions que nécessaire sur un même champ et les relier par **ET** ou par **OU** (voir [Fonctionnement d'une grille](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-une-grille.md)).
 
-La fenêtre propose une ligne par champ filtrable. Chaque ligne offre **deux conditions combinables** : un premier opérateur et sa valeur, puis la conjonction **Et** ou **Ou**, puis un second opérateur et sa valeur. Aucun champ n'est obligatoire et tous sont vides à l'ouverture.
-
-La fenêtre présente d'abord les huit colonnes affichées dans la liste, puis, séparées par un trait, les autres colonnes disponibles : vous pouvez donc filtrer sur des informations que la liste n'affiche pas.
+Les champs proposés comprennent les huit colonnes affichées dans la liste et les autres colonnes disponibles : vous pouvez donc filtrer sur des informations que la liste n'affiche pas.
 
 **Champs filtrables**
 
@@ -66,4 +58,4 @@ La croix « Fermer » du bandeau de titre referme la fenêtre.
 
 bouton **\[Restaurer]**
 
-C'est le bouton d'action de l'écran : il se trouve en pied de panneau, à droite, et il est présent dès l'ouverture, même quand la liste est vide. Il remet en comptabilité les écritures que vous avez sélectionnées dans la liste.
+C'est le bouton d'action de l'écran, en pied de panneau. Il apparaît dès que vous avez sélectionné une écriture et remet en comptabilité les écritures sélectionnées, chacune avec toutes ses lignes.

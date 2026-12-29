@@ -17,9 +17,9 @@ Cette option vous permet de conserver dans le dossier l'historique des contrôle
 
 C'est une information que l'on ne consulte pas souvent, mais que l'on cherche toujours dans l'urgence : à l'annonce d'un nouveau contrôle, ou lors de la reprise du dossier par un autre collaborateur. Elle mérite donc d'être renseignée au moment où elle est fraîche.
 
-L'écran se présente en deux temps : une **liste** des contrôles déjà enregistrés, puis une **fiche** que vous ouvrez pour en créer un ou en modifier un. La liste ne comporte ni onglet, ni rubrique ; au-dessus d'elle, une barre d'outils, décrite plus bas, s'applique à la liste entière.
+L'écran se présente en deux temps : une **liste** des contrôles déjà enregistrés, puis une **fiche** que vous ouvrez pour en créer un ou en modifier un. La liste ne comporte ni onglet, ni section ; au-dessus d'elle, une barre d'outils, décrite plus bas, s'applique à la liste entière.
 
-La fiche, elle, est **nettement plus longue** que celles des autres options du menu « Social » : sur un écran peu haut, sa dernière rubrique, celle du document, ne se voit qu'après avoir fait défiler la page. N'en concluez pas qu'il n'y a rien à joindre.
+La fiche, elle, comporte **trois sections** : la dernière, celle du document, ne s'affiche que lorsque vous la choisissez dans la liste de gauche. N'en concluez pas qu'il n'y a rien à joindre.
 
 ## Les colonnes de la liste
 
@@ -45,7 +45,7 @@ Au-dessus de la liste, une barre d'outils s'applique à la liste entière.
 
 La zone « Rechercher un contrôle… » restreint la liste dès la saisie. Elle ne porte que sur la colonne **Objet**.
 
-bouton **\[Filtres]** : déroule un volet « Filtrer ». La liste « + Ajouter un critère sur… » propose les colonnes de la liste, mais aussi les coordonnées du contact de la rubrique « Adresse » (**Civilité**, **Nom**, **Prénom**, **Fonction**, **E-mail Pro**, **E-mail Perso**, **Téléphone**, **Télécopie**, **Mobile**, **Adresse 1**, **Adresse 2**, **Adresse 3**, **Code postal**, **Ville** et **Pays**), ainsi que **Modifié par** et **Date de modification**. Pour chaque critère, vous choisissez un opérateur et une valeur ; le bouton **\[Filtrer]** applique les critères à la liste, le bouton **\[Vider les filtres]** les efface.
+bouton **\[Filtres]** : déroule un volet « Filtrer ». La liste « + Ajouter un critère sur… » propose les colonnes de la liste, mais aussi les coordonnées du contact de la section « Contact et adresse » (**Civilité**, **Nom**, **Prénom**, **Fonction**, **E-mail Pro**, **E-mail Perso**, **Téléphone**, **Télécopie**, **Mobile**, **Adresse 1**, **Adresse 2**, **Adresse 3**, **Code postal**, **Ville** et **Pays**), ainsi que **Modifié par** et **Date de modification**. Pour chaque critère, vous choisissez un opérateur et une valeur ; le bouton **\[Filtrer]** applique les critères à la liste, le bouton **\[Vider les filtres]** les efface.
 
 bouton **\[Vue]** : rassemble, sous « Mes vues », l'enregistrement de l'état de la liste sous un nom (« Enregistrer la vue actuelle ») et, sous « Colonnes affichées », le choix des colonnes à afficher : six colonnes sont affichées sur les vingt-trois proposées. « Rétablir les colonnes d'origine » et « Appliquer » complètent ce menu.
 
@@ -71,15 +71,15 @@ Dès qu'au moins une ligne est sélectionnée, un bandeau apparaît en bas de l'
 
 ## La fiche d'un contrôle
 
-Que vous l'ouvriez en création ou en modification, la fiche présente **trois rubriques**, dans cet ordre : « Contrôle Urssaf », « Adresse », puis « Document lié ». Il n'y a aucun onglet.
+Que vous l'ouvriez en création ou en modification, la fiche affiche à gauche la liste de ses **trois** [**sections**](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), dans cet ordre : « Contrôle Urssaf » (objet, date, période, redressement), « Contact et adresse » (interlocuteur du contrôle), puis « Document lié » (pièce jointe du contrôle). Il n'y a aucun onglet : une seule section est affichée à la fois, à droite ; le pied de la fiche indique « Aucune modification en attente » et porte le bouton **\[Enregistrer]**.
 
-Ne vous étonnez pas du titre de la première : l'écran s'intitule « Contrôles URSSAF » au menu comme en haut de la page, en capitales, et sa première rubrique s'appelle **« Contrôle Urssaf »**. Il s'agit bien du même objet, avec deux graphies du sigle.
+Ne vous étonnez pas du titre de la première : l'écran s'intitule « Contrôles URSSAF » au menu comme en haut de la page, en capitales, et sa première section s'appelle **« Contrôle Urssaf »**. Il s'agit bien du même objet, avec deux graphies du sigle.
 
 **Seuls deux renseignements sont obligatoires sur toute la fiche** : l'objet du contrôle et sa date. Tout le reste — le contact, l'adresse, le document — peut rester vide, et peut être complété plus tard.
 
-## Rubrique « Contrôle Urssaf »
+## Section « Contrôle Urssaf »
 
-Les cinq zones de cette rubrique se répartissent sur trois lignes, deux par deux, la dernière étant seule à gauche.
+Les cinq zones de cette section se répartissent sur trois lignes, deux par deux, la dernière étant seule à gauche.
 
 | Champ                                                             | Ce qu'il faut savoir                                                                                                                                                                |
 | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -91,55 +91,53 @@ Les cinq zones de cette rubrique se répartissent sur trois lignes, deux par deu
 
 Aucune de ces cinq zones ne porte d'infobulle : l'écran ne vous donne aucune indication complémentaire.
 
-## Rubrique « Adresse »
+## Section « Contact et adresse »
 
 <figure><img src="../../.gitbook/assets/5-cm1037-12-adresse.png" alt="Contrôles URSSAF, Rubrique « Adresse »"><figcaption><p>Rubrique « Adresse »</p></figcaption></figure>
 
-Le titre de cette rubrique est trompeur, et il vaut mieux le savoir : elle ne contient pas seulement une adresse, mais **l'identité complète du contact** avec lequel vous avez traité le contrôle — sa civilité, son nom, sa fonction, ses courriels et ses téléphones — puis son adresse, et enfin les informations de traçabilité de la fiche.
+Cette section, dont le résumé est « Interlocuteur du contrôle », réunit **l'identité complète du contact** avec lequel vous avez traité le contrôle — sa civilité, son nom, sa fonction, ses courriels et ses téléphones — puis son adresse.
 
-**Aucune de ces zones n'est obligatoire.** Si vous n'avez pas de contact à renseigner, laissez la rubrique vide : elle occupera tout de même la moitié de la hauteur de la fiche.
+**Aucune de ces zones n'est obligatoire.** Si vous n'avez pas de contact à renseigner, laissez la section vide.
 
 Les zones se présentent dans cet ordre :
 
-| Champ                    | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1. **Civilité**          | <p>Une liste déroulante proposant « Madame » et « Monsieur ». Elle affiche « Sélectionnez » tant que vous n'avez rien choisi.<br><strong>Prénom :15 caractères au maximum</strong> — la zone la plus courte de la rubrique, prenez garde aux prénoms composés.</p>                                                                                                                                                                                                       |
-| 2. **Nom**               | 30 caractères au maximum.                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| 3. **Fonction**          | La fonction du contact, 50 caractères au maximum.                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 4. **E-mail Pro**        | **E-mail Perso :** deux adresses de courriel distinctes, 50 caractères chacune.                                                                                                                                                                                                                                                                                                                                                                                          |
-| 5. **Téléphone**         | , **Télécopie :** et **Mobile :** trois numéros, 14 caractères chacun.                                                                                                                                                                                                                                                                                                                                                                                                   |
-| 6. **Adresse**           | La première ligne de l'adresse, 38 caractères. **Deux autres lignes de 38 caractères la suivent, sans intitulé** : seule la première porte le mot « Adresse ». Servez-vous-en pour le complément d'adresse et la boîte postale.                                                                                                                                                                                                                                          |
-| 7. **Commune**           | Saisissez le début de son nom : la zone propose les communes sous la forme « code - nom (département) » ; la loupe placée à droite ouvre un panneau « Sélection d'une commune », dont la liste (Code INSEE, Ville, Département) se filtre par nom ou par code INSEE.                                                                                                                                                                                                     |
-| 8. **Code postal**       | **Ville :** sont en lecture seule (« Déduit de la commune »).                                                                                                                                                                                                                                                                                                                                                                                                            |
-| 9. **Pays**              | <p>Deux zones sur la même ligne. La première, intitulée « Code », affiche le code du pays et <strong>ne se saisit pas</strong> ; la seconde reçoit le nom du pays. Un pictogramme « Loupe » les suit et ouvre un panneau « Sélection d'un pays ».<br>Les quatre dernières zones de la rubrique n'apparaissent <strong>qu'en modification</strong> : elles ne sont pas visibles lorsque vous créez un contrôle. Aucune ne se saisit — le logiciel les renseigne seul.</p> |
-| **Date de création**     | **Créé par :** quand la fiche a été créée, et par qui.                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Date de modification** | **Modifié par :** quand elle a été modifiée pour la dernière fois, et par qui.                                                                                                                                                                                                                                                                                                                                                                                           |
+| Champ              | Ce qu'il faut savoir                                                                                                                                                                                                                                                 |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Civilité**    | <p>Une liste déroulante proposant « Madame » et « Monsieur ». Elle affiche « Sélectionnez » tant que vous n'avez rien choisi.<br><strong>Prénom :15 caractères au maximum</strong> — la zone la plus courte de la section, prenez garde aux prénoms composés.</p>    |
+| 2. **Nom**         | 30 caractères au maximum.                                                                                                                                                                                                                                            |
+| 3. **Fonction**    | La fonction du contact, 50 caractères au maximum.                                                                                                                                                                                                                    |
+| 4. **E-mail Pro**  | **E-mail Perso :** deux adresses de courriel distinctes, 50 caractères chacune.                                                                                                                                                                                      |
+| 5. **Téléphone**   | , **Télécopie :** et **Mobile :** trois numéros, 14 caractères chacun.                                                                                                                                                                                               |
+| 6. **Adresse**     | La première ligne de l'adresse, 38 caractères. **Deux autres lignes de 38 caractères la suivent, sans intitulé** : seule la première porte le mot « Adresse ». Servez-vous-en pour le complément d'adresse et la boîte postale.                                      |
+| 7. **Commune**     | Saisissez le début de son nom : la zone propose les communes sous la forme « code - nom (département) » ; la loupe placée à droite ouvre un panneau « Sélection d'une commune », dont la liste (Code INSEE, Ville, Département) se filtre par nom ou par code INSEE. |
+| 8. **Code postal** | **Ville :** sont en lecture seule (« Déduit de la commune »).                                                                                                                                                                                                        |
+| 9. **Pays**        | Deux zones sur la même ligne. La première, intitulée « Code », affiche le code du pays et **ne se saisit pas** ; la seconde reçoit le nom du pays. Un pictogramme « Loupe » les suit et ouvre un panneau « Sélection d'un pays ».                                    |
+
+En modification seulement, la fiche indique aussi quand elle a été créée et par qui (**Date de création**, **Créé par**), puis quand elle a été modifiée pour la dernière fois et par qui (**Date de modification**, **Modifié par**). Aucune de ces quatre informations ne se saisit — le logiciel les renseigne seul. Elles n'apparaissent pas lorsque vous créez un contrôle.
 
 Cette fiche est l'une des rares du Dossier permanent à conserver la **dernière modification** et pas seulement la création. Ne vous attendez donc pas à retrouver ces deux dernières informations sur les autres options du menu « Social ».
 
 ## Bouton \[Charger un contact public]
 
-Ce bouton est placé en tête de la rubrique « Adresse », à droite de son titre, et il est présent dès la création de la fiche. Il vous évite de ressaisir un contact déjà connu.
+Ce bouton est placé en tête de la section « Contact et adresse », à droite de son titre, et il est présent dès la création de la fiche. Il vous évite de ressaisir un contact déjà connu.
 
 Ce bouton fait deux choses que rien à l'écran n'annonce, et qu'il vaut mieux savoir avant de cliquer. D'abord, le logiciel **contrôle votre saisie avant d'ouvrir la fenêtre de choix** : s'il manque une information obligatoire, la fenêtre ne s'ouvre pas et l'écran vous réaffiche ses messages.
 
 Ensuite, lorsque vous retenez un contact dans cette fenêtre et que vous la validez, **le logiciel enregistre aussitôt le contrôle**, puis recharge la fiche. Sur une fiche que vous étiez en train de créer, l'enregistrement a donc lieu à ce moment-là, sans que vous ayez cliqué sur le bouton **\[Enregistrer]**, et revenir à la liste par la flèche du fil d'Ariane ne le défait pas.
 
-Enfin, les coordonnées reprises de cette façon ne sont pas recopiées dans la fiche : elles sont lues dans l'annuaire du cabinet, et les champs de la rubrique « Adresse » s'affichent alors **en lecture seule**, sans que le logiciel vous l'explique par un message. Le bouton **\[Privatiser ce contact]**, qui s'ajoute à côté du premier dans ce cas, détache le contact de l'annuaire en conservant ses coordonnées dans la fiche : elles redeviennent alors modifiables.
+Enfin, les coordonnées reprises de cette façon ne sont pas recopiées dans la fiche : elles sont lues dans l'annuaire du cabinet, et les champs de la section « Contact et adresse » s'affichent alors **en lecture seule**, sans que le logiciel vous l'explique par un message. Le bouton **\[Privatiser ce contact]**, qui s'ajoute à côté du premier dans ce cas, détache le contact de l'annuaire en conservant ses coordonnées dans la fiche : elles redeviennent alors modifiables.
 
-## Rubrique « Document lié »
+## Section « Document lié »
 
 <figure><img src="../../.gitbook/assets/5-cm1037-13-document-lie.png" alt="Contrôles URSSAF, Rubrique « Document lié »"><figcaption><p>Rubrique « Document lié »</p></figcaption></figure>
 
-Vous joignez ici la pièce qui rend compte du contrôle. Le titre de la rubrique est au **singulier** : un contrôle ne porte **qu'un seul** document.
+Vous joignez ici la pièce qui rend compte du contrôle. Le titre de la section est au **singulier** : un contrôle ne porte **qu'un seul** document.
 
-Lorsque aucun document n'est joint, la rubrique affiche « Aucun document lié » et le bouton **\[Lier un document]**. Rien n'y porte d'astérisque : le document n'est pas obligatoire, et un contrôle URSSAF s'enregistre sans pièce jointe.
+Lorsque aucun document n'est joint, la section affiche « Aucun document lié » et le bouton **\[Lier un document]**. Rien n'y porte d'astérisque : le document n'est pas obligatoire, et un contrôle URSSAF s'enregistre sans pièce jointe.
 
 bouton **\[Lier un document]** : ouvre, à droite de l'écran, un volet « Lier un document ». Vous y choisissez la source du document, « Depuis mon poste » ou « Depuis la GED », puis, depuis votre poste, vous déposez le fichier dans la zone prévue ou vous parcourez vos fichiers. Le bouton **\[Lier le document]** retient le document, le bouton **\[Annuler]** referme le volet sans rien lier.
 
 Le volet annonce « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum ».
-
-C'est cette rubrique qui, sur un écran peu haut, demande de faire défiler la fiche.
 
 ## Bouton \[Enregistrer] et retour à la liste
 

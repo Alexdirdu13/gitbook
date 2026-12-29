@@ -1,7 +1,7 @@
 # Diagnostic
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Diagnostic**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Diagnostic**
 {% endhint %}
 
 {% hint style="success" %}

@@ -1,7 +1,7 @@
 # Factures
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Factures**
+**Où le trouver :** cet écran n'est plus proposé dans la liste des pages de « Mon compte ». Vos factures d'abonnement vous sont adressées par e-mail.
 {% endhint %}
 
 {% hint style="success" %}

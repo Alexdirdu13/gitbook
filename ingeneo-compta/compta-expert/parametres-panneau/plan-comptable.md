@@ -92,15 +92,17 @@ Cette fonctionnalité est disponible dans la saisie en journal si elle a été a
 
 Vous avez la possibilité de définir un accélérateur de saisie qui générera automatiquement une écriture lorsque le compte de votre formulaire sera saisi sur la première ligne d’un mouvement.
 
-| Champ               | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                    |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Contrepartie** | Définit le compte utilisé pour générer l’écriture. Le logiciel affiche son intitulé à côté, dans le champ **Intitulé :**, en lecture seule.                                                                                                                                                                                             |
-| 2. **Code TVA**     | Si un code et un taux sont renseignés, l’écriture générée comprend une ligne de TVA dont le montant est calculé automatiquement. Le pictogramme d'information rappelle : « Indiquez un code TVA si vous souhaitez générer automatiquement une ligne de TVA. » Le logiciel affiche le **Taux de TVA :** correspondant, en lecture seule. |
-| 3. **N° de compte** | Choisissez parmi les comptes de TVA celui qui devra être repris dans l'écriture. Le logiciel affiche son intitulé à côté, dans le champ **Intitulé :**, en lecture seule.                                                                                                                                                               |
+Cette section ne comporte qu'un champ, **Trame**. Une trame est un modèle d'écriture : ses lignes sont créées dès que ce compte est saisi sur la première ligne d'une écriture, si les accélérateurs de saisie sont activés. Une même trame peut servir à plusieurs comptes. La contrepartie et le code TVA de l'écriture générée se règlent dans les lignes de la trame, pas sur la fiche du compte.
 
-{% hint style="warning" %}
-Attention : ces champs de TVA portent les mêmes libellés que ceux de la section « TVA » ci-dessus, mais ils n'ont pas la même fonction — ceux-ci ne servent qu'à l'écriture générée par l'accélérateur de saisie.
-{% endhint %}
+| Élément                                    | Ce qu'il faut savoir                                                                                                                                                                                                  |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Trame**                                  | La liste propose « Aucune » et les trames existantes. La zone « Rechercher une trame » permet d'en retrouver une ; si rien ne correspond, le logiciel affiche « Aucune trame ne correspond. »                         |
+| Pictogramme « Crayon » (Modifier la trame) | Il ouvre la trame choisie pour la modifier ; il reste grisé tant qu'aucune trame n'est choisie. Le changement vaut pour tous les comptes qui utilisent cette trame ; les écritures déjà enregistrées ne changent pas. |
+| Pictogramme « + » (Créer une trame)        | Il ouvre le panneau « Enregistrer comme trame », intitulé « Nouvelle trame ». La trame est choisie sur la fiche et liée au compte à l'enregistrement de la fiche.                                                     |
+
+Chaque pictogramme n'est proposé que si vous avez le droit correspondant (modifier une trame, en créer une).
+
+Un compte qui n'a pas de trame, mais dont la contrepartie (et, éventuellement, le code TVA) ont été renseignés par ailleurs, par exemple après un import, affiche sous la liste : « Sans trame, la contrepartie … restent proposés en saisie. » Ce réglage reste appliqué tant que vous ne choisissez pas de trame.
 
 ## Section « Options du compte »
 

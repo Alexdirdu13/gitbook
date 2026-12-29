@@ -1,7 +1,7 @@
 # Recalcul
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Recalcul**
+**Où le trouver :** Liste **Immobilisations**, menu **⋮** en bas de l'écran › **Recalcul**
 {% endhint %}
 
 {% hint style="success" %}
@@ -11,11 +11,11 @@
 * Laisser la fenêtre de progression travailler jusqu'au bout : son bouton de fermeture ne devient actif qu'à la fin du traitement.
 {% endhint %}
 
-Chaque fiche immobilisation mémorise, dans sa rubrique « Valeurs calculées », une date de calcul et les valeurs arrêtées à cette date : la dotation de l'exercice, le cumul des dotations et la valeur nette comptable. Le recalcul met ces valeurs à jour.
+Chaque fiche immobilisation mémorise une date de calcul et les valeurs arrêtées à cette date : la dotation de l'exercice, le cumul des dotations et la valeur nette comptable. La colonne « Valeurs calculées » affichée à côté de la fiche les rappelle. Le recalcul met ces valeurs à jour.
 
 <figure><img src="../../.gitbook/assets/15-cm903.jpg" alt="Écran Recalcul"><figcaption><p>Écran « Recalcul » de la nouvelle interface</p></figcaption></figure>
 
-Vous n'avez pas à y penser au quotidien : le logiciel recalcule une fiche à chaque fois que vous l'enregistrez, et vous pouvez aussi la recalculer seule, à une date de votre choix, depuis la fiche elle-même. Cette option-ci fait la même chose **pour toutes les fiches du dossier annuel, à une seule et même date**.
+Vous n'avez pas à y penser au quotidien : le logiciel recalcule une fiche à chaque fois que vous l'enregistrez, et vous pouvez aussi la recalculer seule, à une date de votre choix, par l'entrée « Recalculer » du menu ⋮ de la fiche. Cette option-ci fait la même chose **pour toutes les fiches du dossier annuel, à une seule et même date**.
 
 ## Rubrique « Recalcul »
 

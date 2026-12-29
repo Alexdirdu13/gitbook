@@ -16,11 +16,24 @@ Cette option porte les informations juridiques de la vie de la société : la da
 
 **Ce n'est pas une liste, mais une fiche unique.** L'option ne présente ni liste, ni bouton **\[Nouveau]** : elle s'ouvre directement sur la fiche de la société, prête à être complétée. Vous n'avez donc rien à créer ni à sélectionner — vous complétez, puis vous enregistrez. Cette fiche est attachée à la société, et non à l'un de ses dossiers annuels : vous retrouvez la même fiche, avec les mêmes valeurs, quel que soit l'exercice ouvert, et une modification vaut pour tous.
 
-La fiche comporte une seule rubrique, « Informations générales », et un seul champ obligatoire, la **Date de clôture des comptes :**. Une partie de ses champs n'apparaît qu'en fonction de vos réponses : ils sont signalés au fil des rubriques ci-dessous.
+La fiche se présente en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : la liste des sections est à gauche, avec pour chacune son libellé et un résumé, et la section choisie s'affiche à droite. Elle en compte quatre :
 
-## Les dates de vie de la société
+| Section          | Ce qu'elle présente                                  |
+| ---------------- | ---------------------------------------------------- |
+| « Dates clés »   | Clôture des comptes et constitution.                 |
+| « Continuation » | Continuation, cession-cessation ou décès.            |
+| « Procédures »   | Conciliation, sauvegarde, redressement, liquidation. |
+| « Historique »   | Création et dernière modification.                   |
+
+Le pied de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé, et porte le bouton **\[Enregistrer]**.
+
+La fiche ne comporte qu'un champ obligatoire, la **Date de clôture des comptes :**. Une partie de ses champs n'apparaît qu'en fonction de vos réponses : ils sont signalés au fil des sections ci-dessous.
+
+## Section « Dates clés »
 
 <figure><img src="../../.gitbook/assets/5-cm1016-11-les-dates-de-vie-de-la-societe.png" alt="Informations générales, Rubrique « Les dates de vie de la société »"><figcaption><p>Rubrique « Les dates de vie de la société »</p></figcaption></figure>
+
+Cette section présente trois champs : **Date de clôture des comptes**, **Date de constitution de la société** et **Objet social**.
 
 **Date de clôture des comptes**
 
@@ -32,9 +45,11 @@ C'est le **seul champ obligatoire** de l'écran, et le seul qui demande une atte
 
 La date de constitution, en date complète cette fois. Ce champ est facultatif ; un clic dans le champ ouvre un calendrier qui vous aide à le renseigner.
 
-**Date de cession-cessation**
+## Section « Continuation »
 
-**Malgré son libellé, cette ligne ne vous demande pas une date : elle vous demande un choix**, entre trois boutons présentés côte à côte. La date, elle, apparaît ensuite à droite de la ligne, sous un libellé propre au choix que vous avez fait.
+**Continuation de l'activité**
+
+Cette ligne ne vous demande pas une date : elle vous demande un choix, entre trois boutons présentés côte à côte. La date, elle, apparaît ensuite à droite de la ligne, sous un libellé propre au choix que vous avez fait.
 
 Les trois choix sont **exclusifs** : un seul est retenu à la fois, et « Continuation » est celui qui est retenu au départ.
 
@@ -52,9 +67,9 @@ L'activité a pris fin par le décès de l'exploitant. Le logiciel révèle alor
 
 Si vous passez d'un choix à l'autre, la date du choix précédent disparaît de l'écran en même temps qu'apparaît celle du nouveau : à tout moment, une seule date de fin d'activité vous est présentée.
 
-## Les procédures collectives
+## Section « Procédures »
 
-Quatre lignes suivent, construites toutes les quatre de la même façon, dans cet ordre : **Procédure de conciliation :**, **Procédure de sauvegarde :**, **Procédure de redressement :** et **Procédure de liquidation :**.
+Quatre lignes la composent, construites toutes les quatre de la même façon, dans cet ordre : **Procédure de conciliation :**, **Procédure de sauvegarde :**, **Procédure de redressement :** et **Procédure de liquidation :**.
 
 Chacune porte un interrupteur, activé ou désactivé. Tant qu'il est **désactivé**, la ligne se limite à son libellé. Dès que vous l'**activez**, le logiciel révèle sur cette même ligne **deux dates** : une **Date de début :** et une **Date de fin :**, toutes deux facultatives ; un clic dans chacune ouvre un calendrier.
 
@@ -68,9 +83,9 @@ C'est **la ligne** qui le dit, et elle seule : la date de début et la date de f
 
 Avant de saisir une date, vérifiez donc sur quelle ligne vous vous trouvez.
 
-## La traçabilité de la fiche
+## Section « Historique »
 
-La fiche se termine par quatre informations que le logiciel renseigne lui-même et que vous ne pouvez pas modifier : **Date de création :** et **Créé par :** sur une première ligne, **Date de modification :** et **Modifié par :** sur la suivante. Elles vous disent quand la fiche a été renseignée pour la première fois, et par qui elle l'a été pour la dernière.
+Cette section, intitulée « Création et dernière modification », n'apparaît que sur une fiche existante. Elle présente deux informations que le logiciel renseigne lui-même et que vous ne pouvez pas modifier : **Date de création :** et **Créé par :**.
 
 ## Enregistrer votre saisie
 
@@ -80,8 +95,8 @@ C'est le **seul bouton de l'écran** : il n'y a ni bouton de retour, ni bouton d
 
 ## Points à connaître
 
-| Champ                                                            | Ce qu'il faut savoir                                                                                                                                                                                     |
-| ---------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Deux libellés de cet écran ne disent pas ce qu'ils désignent** | La **Date de clôture des comptes :** n'attend qu'un jour et un mois, et la **Date de cession-cessation :** désigne un choix entre trois boutons, pas une date. Les deux sont détaillés à la rubrique a). |
-| **Les dates des procédures collectives sont homonymes**          | Repérez-les par leur ligne, comme l'explique la rubrique b).                                                                                                                                             |
-| **Aucune infobulle sur cet écran**                               | Aucun champ n'en porte. Cette page est donc la seule explication dont vous disposez en cours de saisie.                                                                                                  |
+| Champ                                                   | Ce qu'il faut savoir                                                                                                                                                                                                                     |
+| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Un libellé de cet écran n'est pas une date**          | La **Date de clôture des comptes :** n'attend qu'un jour et un mois, et la **Continuation de l'activité :** désigne un choix entre trois boutons, pas une date. Les deux sont détaillés aux sections « Dates clés » et « Continuation ». |
+| **Les dates des procédures collectives sont homonymes** | Repérez-les par leur ligne, comme l'explique la section « Procédures ».                                                                                                                                                                  |
+| **Aucune infobulle sur cet écran**                      | Aucun champ n'en porte. Cette page est donc la seule explication dont vous disposez en cours de saisie.                                                                                                                                  |

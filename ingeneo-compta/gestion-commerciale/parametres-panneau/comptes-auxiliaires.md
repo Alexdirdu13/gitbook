@@ -66,16 +66,16 @@ Toutes ne sont pas proposées sur tous les comptes : sur un compte de catégorie
 
 <figure><img src="../../.gitbook/assets/18-cm390-12-informations-generales.png" alt="Comptes auxiliaires, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
-| Champ                            | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                      |
-| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Compte collectif**          | Un compte auxiliaire est obligatoirement rattaché à un seul compte collectif. L'**Intitulé compte collectif :** est affiché à sa droite, en lecture seule, pour contrôle.                                                                                                                                                                 |
-| 2. **Numéro**                    | Le numéro de compte doit être unique et n'est plus modifiable après création du compte. Les caractères autorisés sont les lettres majuscules et les chiffres. Cette zone ne devient saisissable qu'une fois le compte collectif désigné : le logiciel y place alors un préfixe déduit de ce compte, que vous complétez.                   |
-| 3. **Intitulé**                  | Ce champ pourra être automatiquement repris dans les libellés d'écritures et reste modifiable à tout moment.                                                                                                                                                                                                                              |
-| 4. **Catégorie**                 | Non modifiable. Elle est renseignée par le logiciel en fonction du compte collectif auquel vous avez rattaché le compte. Quatre catégories sont gérées : Clients, Fournisseurs, Salariés et Divers.                                                                                                                                       |
-| 5. **Observations**              | Zone de texte libre sur plusieurs lignes.                                                                                                                                                                                                                                                                                                 |
-| 6. **Créé le**                   | **Par :** date de création et nom de l'utilisateur qui a créé le compte, en lecture seule. Sur un compte qui a déjà été modifié, le logiciel affiche en plus **Modifié le :** et **Par :**.                                                                                                                                               |
-| 7. **Mode de règlement**         | Il s'agit du mode de règlement par défaut, qui sera repris en différents lieux du logiciel.                                                                                                                                                                                                                                               |
-| 8. **Soumis à TVA autoliquidée** | Cinq choix exclusifs — **Non soumis**, **Acquisitions intracommunautaires de biens**, **Prestations de services intracommunautaires**, **Importations hors EU** et **Sous-traitance BTP**. Ce choix sert notamment à générer les écritures d'autoliquidation de la TVA. Il n'est proposé que sur un compte de catégorie « Fournisseurs ». |
+| Champ                            | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                           |
+| -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Compte collectif**          | Un compte auxiliaire est obligatoirement rattaché à un seul compte collectif. L'**Intitulé compte collectif :** est affiché à sa droite, en lecture seule, pour contrôle.                                                                                                                                                                      |
+| 2. **Numéro**                    | Le numéro de compte doit être unique et n'est plus modifiable après création du compte. Les caractères autorisés sont les lettres majuscules et les chiffres. Cette zone ne devient saisissable qu'une fois le compte collectif désigné : le logiciel y place alors un préfixe déduit de ce compte, que vous complétez.                        |
+| 3. **Intitulé**                  | Ce champ pourra être automatiquement repris dans les libellés d'écritures et reste modifiable à tout moment.                                                                                                                                                                                                                                   |
+| 4. **Catégorie**                 | Non modifiable. Elle est renseignée par le logiciel en fonction du compte collectif auquel vous avez rattaché le compte. Quatre catégories sont gérées : Clients, Fournisseurs, Salariés et Divers.                                                                                                                                            |
+| 5. **Observations**              | Zone de texte libre sur plusieurs lignes.                                                                                                                                                                                                                                                                                                      |
+| 6. **Créé le**                   | **Par :** date de création et nom de l'utilisateur qui a créé le compte, en lecture seule. Sur un compte qui a déjà été modifié, le logiciel affiche en plus **Modifié le :** et **Par :**.                                                                                                                                                    |
+| 7. **Mode de règlement**         | Il s'agit du mode de règlement par défaut, qui sera repris en différents lieux du logiciel.                                                                                                                                                                                                                                                    |
+| 8. **Soumis à TVA autoliquidée** | Sept choix exclusifs — **Non soumis**, **B2 - Intracom**, **A3 - Prestations intracom**, **B4 - Achats Art 283-1**, **A4 - Importation**, **A2 - Sous-traitance** et **A5 - Sortie suspensif**. Ce choix sert notamment à générer les écritures d'autoliquidation de la TVA. Il n'est proposé que sur un compte de catégorie « Fournisseurs ». |
 
 ## Section « Identification »
 
@@ -139,11 +139,17 @@ Cet ensemble ne contient qu'une seule information.
 
 Cet ensemble vous permet de préparer l'écriture que le logiciel proposera automatiquement lorsque ce compte sera saisi sur la première ligne d'un mouvement.
 
-| Champ               | Ce qu'il faut savoir                                                                                                                                    |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Contrepartie** | Compte utilisé pour générer l'écriture. Son **Intitulé :** est rappelé en lecture seule.                                                                |
-| 2. **Code TVA**     | Indiquez un code TVA si vous souhaitez générer automatiquement une ligne de TVA. Le **Taux de TVA :** correspondant est alors rappelé en lecture seule. |
-| 3. **N° de compte** | Choisissez parmi les comptes de TVA celui qui devra être repris dans l'écriture ; son **Intitulé :** est rappelé en lecture seule.                      |
+Cet intertitre ne comporte qu'un champ, **Trame**. Une trame est un modèle d'écriture : ses lignes sont créées dès que ce compte est saisi sur la première ligne d'une écriture, si les accélérateurs de saisie sont activés. Une même trame peut servir à plusieurs comptes. La contrepartie et le code TVA de l'écriture générée se règlent dans les lignes de la trame, pas sur la fiche du compte.
+
+| Élément                                    | Ce qu'il faut savoir                                                                                                                                                                                                  |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Trame**                                  | La liste propose « Aucune » et les trames existantes. La zone « Rechercher une trame » permet d'en retrouver une ; si rien ne correspond, le logiciel affiche « Aucune trame ne correspond. »                         |
+| Pictogramme « Crayon » (Modifier la trame) | Il ouvre la trame choisie pour la modifier ; il reste grisé tant qu'aucune trame n'est choisie. Le changement vaut pour tous les comptes qui utilisent cette trame ; les écritures déjà enregistrées ne changent pas. |
+| Pictogramme « + » (Créer une trame)        | Il ouvre le panneau « Enregistrer comme trame », intitulé « Nouvelle trame ». La trame est choisie sur la fiche et liée au compte à l'enregistrement de la fiche.                                                     |
+
+Chaque pictogramme n'est proposé que si vous avez le droit correspondant (modifier une trame, en créer une).
+
+Un compte qui n'a pas de trame, mais dont la contrepartie (et, éventuellement, le code TVA) ont été renseignés par ailleurs, par exemple après un import, affiche sous la liste : « Sans trame, la contrepartie … restent proposés en saisie. » Ce réglage reste appliqué tant que vous ne choisissez pas de trame.
 
 ## Section « Options du compte »
 
@@ -216,8 +222,6 @@ Cette section ne se saisit pas.
 
 Elle présente le **Solde à date :**, le **Solde n-1 :**, **Mouvementé en n-1 :** (une case en lecture seule, affichée sur les deux fiches relevées), l'**Ecart n vs n-1 :**, le **Solde n-2 :** et l'**Ecart n-1 vs n-2 :**.
 
-Cette section garde ces champs en lecture seule, l'un sous l'autre ; elle n'a pas la présentation en tableau de celle d'un compte du plan comptable.
-
 ## Les boutons de la fiche
 
 Un seul bouton : le bouton \[Enregistrer], en bas à droite de l'écran, valide votre saisie. La barre commune du bas de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé.
@@ -225,6 +229,16 @@ Un seul bouton : le bouton \[Enregistrer], en bas à droite de l'écran, valide 
 Le bouton \[Retour] est masqué dans la fiche : le chevron « Retour », à gauche de la barre d'onglets du panneau, revient à la liste ; si la fiche a été modifiée, une fenêtre « Modifications non enregistrées » propose les boutons \[Continuer sans enregistrer] et \[Enregistrer et quitter].
 
 La barre du bas propose quatre boutons, de gauche à droite : \[Créer un compte auxiliaire], \[Modifications en série], \[Importer] et \[Purger]. Les boutons \[Supprimer], \[Modifications en série] et \[Réaffectation] se trouvent dans le bandeau de sélection, qui apparaît au-dessus de cette barre dès qu'une ligne est sélectionnée, sans la retirer. Selon votre profil, certains peuvent ne pas apparaître.
+
+**Menu ⋮ du pied de liste : « Supprimer les 0 »**
+
+Le menu ⋮, à côté des boutons du pied de liste, propose l'entrée « Supprimer les 0 ». Elle retire les 0 ajoutés en fin de numéro pour compléter les comptes auxiliaires (0ASF00 redevient 0ASF).
+
+* Elle est grisée tant que l'option « Combler avec des 0 » est active. L'infobulle indique : « Désactivez d'abord l'option « Combler avec des 0 » dans les paramètres de la comptabilité, rubrique « Comptes auxiliaires ». »
+* Elle porte sur tous les comptes auxiliaires du dossier en cours, et pas seulement sur ceux que vous avez cochés. Elle modifie leurs numéros, ainsi que les lignes d'écriture du dossier en cours concernées.
+* Avant d'agir, le logiciel indique le nombre de comptes auxiliaires et de lignes d'écriture concernés, puis demande confirmation. Si aucun numéro n'est complété par des 0, il affiche « Aucun n° de compte auxiliaire n'est complété par des 0. »
+* Attention : un numéro de 6 caractères, ou de la longueur des comptes du dossier, qui se termine volontairement par 0 perd aussi ce 0. Vérifiez vos numéros avant de confirmer.
+* Le menu n'est proposé qu'aux utilisateurs qui ont le droit « Modifications en série ».
 
 ## Bouton \[Créer un compte auxiliaire]
 

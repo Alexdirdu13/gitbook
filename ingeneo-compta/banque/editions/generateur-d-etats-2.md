@@ -41,11 +41,11 @@ Il n'y a plus de case à cocher : un clic sur une ligne la sélectionne, et un n
 
 **c) Le menu « Filtres »**
 
-Le bouton \[Filtres], à côté du champ de recherche, ouvre un menu « Filtrer » qui restreint la liste. Tant qu'aucun critère n'est posé, il indique « Aucun critère. Choisissez une colonne pour commencer. » ; la liste « + Ajouter un critère sur… » propose les colonnes. Pour chaque critère, vous choisissez un opérateur et une valeur, et vous pouvez combiner deux conditions par « Et » ou par « Ou ».
+Le bouton \[Filtres], à côté du champ de recherche, ouvre un menu « Filtrer » qui restreint la liste. Tant qu'aucun critère n'est posé, il indique « Aucun critère. Choisissez une colonne pour commencer. » ; la liste « + Ajouter un critère sur… » propose les colonnes. Pour chaque critère, vous choisissez un opérateur et une valeur, et vous pouvez poser plusieurs conditions sur la même colonne, reliées par ET ou par OU.
 
 Les critères proposés reprennent les cinq colonnes affichées ainsi que les deux colonnes masquées. « Format de sortie » se choisit dans une liste déroulante et non en saisie libre, et « Date de création » porte un sélecteur de calendrier.
 
-Le menu porte les boutons bouton **\[Vider les filtres]** et bouton **\[Filtrer]** ; le lien « Tout effacer », qui apparaît à côté du bouton \[Filtres] dès qu'un critère est posé, efface aussi les critères. Les boutons \[Mémoriser les paramètres] et \[Charger les paramètres] n'existent plus.
+Le menu porte les boutons **\[Vider les filtres]** et **\[Filtrer]** ; le lien « Tout effacer », qui apparaît à côté du bouton \[Filtres] dès qu'un critère est posé, efface aussi les critères. Les boutons \[Mémoriser les paramètres] et \[Charger les paramètres] n'existent plus.
 
 **d) La fiche d'un état — carte « Informations générales »**
 

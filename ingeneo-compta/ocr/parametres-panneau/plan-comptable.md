@@ -83,14 +83,17 @@ Cette fonctionnalité est disponible dans la saisie en journal si elle a été a
 
 Vous avez la possibilité de définir un accélérateur de saisie qui générera automatiquement une écriture lorsque le compte de votre formulaire sera saisi sur la première ligne d’un mouvement.
 
-| Champ               | Ce qu'il faut savoir                                                                                                             |
-| ------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Contrepartie** | Définit le compte utilisé pour générer l’écriture.                                                                               |
-| 2. **Code TVA**     | Si un code et un taux sont renseignés, l’écriture générée comprend une ligne de TVA dont le montant est calculé automatiquement. |
-| 3. **Taux de TVA**  | Exprimé en pourcentage.                                                                                                          |
-| 4. **N° de compte** | Choisissez parmi les comptes de TVA celui qui devra être repris dans l'écriture.                                                 |
+Cette section ne comporte qu'un champ, **Trame**. Une trame est un modèle d'écriture : ses lignes sont créées dès que ce compte est saisi sur la première ligne d'une écriture, si les accélérateurs de saisie sont activés. Une même trame peut servir à plusieurs comptes. La contrepartie et le code TVA de l'écriture générée se règlent dans les lignes de la trame, pas sur la fiche du compte.
 
-Les champs **Intitulé** qui suivent la contrepartie et le numéro de compte sont des zones d'affichage : le logiciel y reporte l'intitulé du compte choisi.
+| Élément                                    | Ce qu'il faut savoir                                                                                                                                                                                                  |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Trame**                                  | La liste propose « Aucune » et les trames existantes. La zone « Rechercher une trame » permet d'en retrouver une ; si rien ne correspond, le logiciel affiche « Aucune trame ne correspond. »                         |
+| Pictogramme « Crayon » (Modifier la trame) | Il ouvre la trame choisie pour la modifier ; il reste grisé tant qu'aucune trame n'est choisie. Le changement vaut pour tous les comptes qui utilisent cette trame ; les écritures déjà enregistrées ne changent pas. |
+| Pictogramme « + » (Créer une trame)        | Il ouvre le panneau « Enregistrer comme trame », intitulé « Nouvelle trame ». La trame est choisie sur la fiche et liée au compte à l'enregistrement de la fiche.                                                     |
+
+Chaque pictogramme n'est proposé que si vous avez le droit correspondant (modifier une trame, en créer une).
+
+Un compte qui n'a pas de trame, mais dont la contrepartie (et, éventuellement, le code TVA) ont été renseignés par ailleurs, par exemple après un import, affiche sous la liste : « Sans trame, la contrepartie … restent proposés en saisie. » Ce réglage reste appliqué tant que vous ne choisissez pas de trame.
 
 ## Section « Options du compte »
 
@@ -113,7 +116,7 @@ Les valeurs **Solde n-1**, **Solde n-2**, **Ecart n vs n-1** et **Ecart n-1 vs n
 
 <figure><img src="../../.gitbook/assets/33-cm413-11-import-depuis-un-fichier-charger-un-modele.png" alt="Plan comptable, Bouton [Charger un modèle]"><figcaption><p>Bouton [Charger un modèle]</p></figcaption></figure>
 
-Ce bouton permet de charger un modèle de plan comptable parmi ceux qui figurent dans le module « Administration ». Sélectionnez-en un dans la liste et cliquez sur le bouton Bouton \[Valider]. Si le plan comptable dans lequel vous chargez un modèle contient déjà des comptes, seuls les comptes n'existant pas encore dans le plan comptable seront créés.
+Ce bouton permet de charger un modèle de plan comptable parmi ceux qui figurent dans le module « Administration ». Sélectionnez-en un dans la liste et cliquez sur le bouton \[Valider]. Si le plan comptable dans lequel vous chargez un modèle contient déjà des comptes, seuls les comptes n'existant pas encore dans le plan comptable seront créés.
 
 Si les numéros de comptes du modèle sont plus courts que ceux de votre plan comptable, ils seront automatiquement comblés avec des 0.
 

@@ -1,24 +1,26 @@
 # Générateur d'états
 
 {% hint style="info" %}
-**Où le trouver :** pictogramme d'imprimante de la barre de menus du module Administration (fil d'Ariane **Administration > Editions > Générateur d'états**)
+**Où le trouver :** Icône **imprimante**, en haut de l'écran (« Générateur d'états »)
 {% endhint %}
 
 {% hint style="success" %}
 **En bref** — Le générateur d'états vous permet de composer, de mémoriser et de relancer vos propres éditions de listes, à partir des fichiers de référence de l'administration.
 
-* Pour créer un état : bouton \[Créer un générateur d'état], choisissez le Fichier, les champs à afficher et les conditions, puis bouton \[Enregistrer].
+* Pour créer un état : bouton \[+ Créer un générateur d'état], choisissez le Fichier, les champs à afficher et les conditions, puis bouton \[Enregistrer].
 * Pour relancer un état : pictogramme « Œil » de sa ligne, vérifiez le format, puis bouton \[Lancer l'édition].
 * Pour récupérer les états livrés avec le logiciel : bouton \[Charger les nouveaux modèles], cochez ceux qui vous intéressent.
 {% endhint %}
 
 Le générateur d'états d'édition vous permet de composer, de mémoriser et de relancer vos propres éditions de listes, établies à partir des fichiers de référence gérés dans l'administration de votre logiciel.
 
+Pour ouvrir le générateur d'états, cliquez sur l'icône imprimante de l'encadré d'actions, en haut de l'écran : le panneau « Générateur d'états » s'ouvre à droite de l'écran. Il présente la liste de vos états, avec le champ « Rechercher un état… » et les boutons \[Filtres], \[Vue] et \[Exporter].
+
 <figure><img src="../../.gitbook/assets/2-cm83.jpg" alt="Écran Générateur d&#x27;états"><figcaption><p>Écran « Générateur d'états » de la nouvelle interface</p></figcaption></figure>
 
 Vous choisissez le fichier à éditer, les colonnes à y faire figurer et leur ordre, les conditions de sélection des lignes, puis le format du document produit. L'état ainsi défini est enregistré : vous le relancez ensuite d'un seul clic, sans avoir à le redéfinir.
 
-Les états déjà créés apparaissent dans la grille. Si aucun état n'est présent, cliquez sur le bouton **\[Créer un générateur d'état]** pour créer votre premier état.
+Les états déjà créés apparaissent dans la grille. Si aucun état n'est présent, cliquez sur le bouton **\[+ Créer un générateur d'état]** pour créer votre premier état.
 
 Les boutons et les commandes décrits ci-dessous dépendent de vos droits : ceux qui ne vous sont pas accordés n'apparaissent pas à l'écran.
 
@@ -56,7 +58,7 @@ Le pictogramme « Case avec flèche », infobulle « Dupliquer », duplique l'é
 
 Au-dessus de la grille, l'écran propose les boutons « Filtres », « Vue » et « Exporter », ainsi que les liens « Sélectionner la page » et « Tout sélectionner ».
 
-bouton **\[Créer un générateur d'état]**
+bouton **\[+ Créer un générateur d'état]**
 
 Il ouvre, dans un panneau « Nouvel état », une fiche vierge pour créer un nouvel état.
 

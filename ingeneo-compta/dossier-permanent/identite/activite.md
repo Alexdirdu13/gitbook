@@ -7,24 +7,24 @@
 {% hint style="success" %}
 **En bref** — Cet écran décrit en texte libre l'activité de la société : ce qu'elle vend, à qui, sur quel marché, sa réglementation et sa situation financière. Aucune zone n'est obligatoire.
 
-* Pour décrire l'activité : complétez les zones voulues, en faisant défiler le volet jusqu'aux dernières, puis bouton \[Enregistrer].
+* Pour décrire l'activité : complétez les zones voulues dans les deux sections, puis bouton \[Enregistrer].
 {% endhint %}
 
 Cette option vous permet de décrire, en texte libre, l'activité de la société : ce qu'elle vend, à qui, sur quel marché, dans quel cadre réglementaire, et dans quelle situation financière. C'est la fiche de connaissance du dossier.
 
 <figure><img src="../../.gitbook/assets/5-cm501.jpg" alt="Écran Activité"><figcaption><p>Écran « Activité » de la nouvelle interface</p></figcaption></figure>
 
-L'écran ne comporte qu'un seul volet et se saisit d'un trait : il n'y a ni liste, ni fiche à ouvrir, ni onglet, ni pictogramme de commande. **Aucune de ces informations n'est obligatoire** : vous pouvez n'en renseigner qu'une, ou aucune, et revenir les compléter plus tard.
+L'écran s'ouvre directement sur la fiche : il n'y a ni liste, ni fiche à ouvrir, ni onglet. Comme les autres fiches du logiciel, il présente à gauche la liste de ses [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), chacune avec son résumé, et affiche à droite celle que vous avez choisie ; le pied rappelle « Aucune modification en attente » et porte le bouton **\[Enregistrer]**. Il en compte deux : « Activité » (nature et date de début d'activité) et « Renseignements généraux » (clients, produits, marché, réglementation, finances). **Aucune de ces informations n'est obligatoire** : vous pouvez n'en renseigner qu'une, ou aucune, et revenir les compléter plus tard.
 
-L'écran est plus haut que votre fenêtre : une barre de défilement apparaît à droite du volet, et les deux dernières zones — la réglementation du secteur et la situation financière — ne sont pas visibles tant que vous n'avez pas fait défiler. Pensez-y avant de conclure que l'écran s'arrête au marché.
+La réglementation du secteur et la situation financière se trouvent dans la section « Renseignements généraux » : ne concluez pas que l'écran s'arrête à la date de début d'activité tant que vous n'avez pas ouvert cette seconde section.
 
-## Rubrique « Activité »
+## Sections « Activité » et « Renseignements généraux »
 
 <figure><img src="../../.gitbook/assets/5-cm501-11-activite.png" alt="Activité, Rubrique « Activité »"><figcaption><p>Rubrique « Activité »</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/5-cm501-12-activite.png" alt="Activité, Rubrique « Activité »"><figcaption><p>Rubrique « Activité »</p></figcaption></figure>
 
-Les sept zones se présentent dans l'ordre suivant. Les cinq dernières sont des zones de plusieurs lignes, ; elles affichent six lignes au repos.
+Les sept zones se présentent dans l'ordre suivant : les deux premières se trouvent dans la section « Activité », les cinq autres dans la section « Renseignements généraux ». Les cinq dernières sont des zones de plusieurs lignes, ; elles affichent six lignes au repos.
 
 | Champ                                                                             | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

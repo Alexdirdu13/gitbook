@@ -98,7 +98,7 @@ Cette section n'apparaît elle aussi que sur la fiche d'un compte déjà créé,
 Le compte porte d'autres sections et réglages, que cette option ne vous montre pas. Elles concernent la saisie et la révision comptables, et se règlent depuis le module « Comptabilité », sur la même fiche. Ne les cherchez donc pas ici, et ne vous étonnez pas de les voir décrites dans l'aide de la comptabilité :
 
 * « Propriétés » : sens par défaut, caractère lettrable, détail en réouverture, centralisation dans le grand-livre, saisie d'une période d'effet, compte utilisable, envoi systématique en demande d'informations au client et commentaire par défaut ;
-* « Accélérateur de saisie » : le compte de contrepartie et le code de TVA qui génèrent automatiquement une écriture ;
+* « Accélérateur de saisie » : le choix de la trame qui génère automatiquement une écriture ;
 * les intertitres « Analytique » (la ventilation analytique du compte) et « Quantités » (les unités saisissables sur les lignes d'écritures) de la section « Options du compte », dont seule la gestion des devises vous est présentée ici.
 
 Le champ « Cycle » de la section « Informations générales » est masqué de la même façon, alors que la liste et le filtre l'exposent.

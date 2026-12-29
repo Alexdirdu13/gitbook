@@ -53,13 +53,23 @@ Chaque ligne porte quatre commandes : la **case à cocher** de sélection, le pi
 * bouton **\[Purger]** : 🛑 supprime des comptes auxiliaires en masse. Ce bouton a la même apparence que les précédents : n'y touchez qu'en connaissance de cause.
 * bouton **\[Supprimer]** : supprime les comptes dont vous avez coché la case de sélection.
 
+**Menu ⋮ du pied de liste : « Supprimer les 0 »**
+
+Le menu ⋮, à côté des boutons du pied de liste, propose l'entrée « Supprimer les 0 ». Elle retire les 0 ajoutés en fin de numéro pour compléter les comptes auxiliaires (0ASF00 redevient 0ASF).
+
+* Elle est grisée tant que l'option « Combler avec des 0 » est active. L'infobulle indique : « Désactivez d'abord l'option « Combler avec des 0 » dans les paramètres de la comptabilité, rubrique « Comptes auxiliaires ». »
+* Elle porte sur tous les comptes auxiliaires du dossier en cours, et pas seulement sur ceux que vous avez cochés. Elle modifie leurs numéros, ainsi que les lignes d'écriture du dossier en cours concernées.
+* Avant d'agir, le logiciel indique le nombre de comptes auxiliaires et de lignes d'écriture concernés, puis demande confirmation. Si aucun numéro n'est complété par des 0, il affiche « Aucun n° de compte auxiliaire n'est complété par des 0. »
+* Attention : un numéro de 6 caractères, ou de la longueur des comptes du dossier, qui se termine volontairement par 0 perd aussi ce 0. Vérifiez vos numéros avant de confirmer.
+* Le menu n'est proposé qu'aux utilisateurs qui ont le droit « Modifications en série ».
+
 Il n'y a pas de bouton d'export sur cet écran, contrairement à celui du plan comptable.
 
 **d) La fiche : des sections qui dépendent de la catégorie**
 
 La fiche d'un compte auxiliaire est organisée en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), regroupées sous deux intitulés dans la liste de gauche. Sous « Identité » : _Informations générales_, _Identification_, _Adresses_, _Coordonnées bancaires_ et _Documents_. Sous « Comptabilité » : _Saisie_, _Options du compte_, _Prestataire_, _Approbation_ et _Soldes_.
 
-**Toutes ces sections ne s'affichent pas pour tous les comptes.** Deux sections, _Prestataire_ et _Approbation_, ne concernent que les comptes de catégorie _Fournisseurs_ et n'apparaissent pas sur un compte client. Le champ **Soumis à TVA autoliquidée** obéit à la même règle : cinq choix, _Non soumis_, _Acquisitions intracommunautaires de biens_, _Prestations de services intracommunautaires_, _Importations hors EU_ et _Sous-traitance BTP_. Il sert notamment à générer les écritures d'autoliquidation de la TVA.
+**Toutes ces sections ne s'affichent pas pour tous les comptes.** Deux sections, _Prestataire_ et _Approbation_, ne concernent que les comptes de catégorie _Fournisseurs_ et n'apparaissent pas sur un compte client. Le champ **Soumis à TVA autoliquidée** obéit à la même règle : sept choix, _Non soumis_, _B2 - Intracom_, _A3 - Prestations intracom_, _B4 - Achats Art 283-1_, _A4 - Importation_, _A2 - Sous-traitance_ et _A5 - Sortie suspensif_. Il sert notamment à générer les écritures d'autoliquidation de la TVA.
 
 **e) Section « Informations générales »**
 
@@ -92,9 +102,17 @@ Cette section réunit, sous deux intertitres, ce qui préparait la saisie d'écr
 
 Il prépare la saisie d'écritures sur le tiers.
 
-* **Contrepartie** : le compte de charge ou de produit habituellement mouvementé avec ce tiers, avec une loupe de recherche. Son **Intitulé** s'affiche à côté, en lecture seule.
-* **Code TVA** : son infobulle indique : _« Indiquez un code TVA si vous souhaitez générer automatiquement une ligne de TVA. »_ Le **Taux de TVA** correspondant s'affiche à côté, en lecture seule.
-* **N° de compte** : le compte de TVA à utiliser, à choisir dans une liste. Son **Intitulé** s'affiche à côté, en lecture seule. ⚠️ Cette liste ne propose que des comptes de TVA **déductible** : vous ne pouvez donc pas paramétrer d'accélérateur de TVA collectée, même sur un compte client.
+Cet intertitre ne comporte qu'un champ, **Trame**. Une trame est un modèle d'écriture : ses lignes sont créées dès que ce compte est saisi sur la première ligne d'une écriture, si les accélérateurs de saisie sont activés. Une même trame peut servir à plusieurs comptes. La contrepartie et le code TVA de l'écriture générée se règlent dans les lignes de la trame, pas sur la fiche du compte.
+
+| Élément                                    | Ce qu'il faut savoir                                                                                                                                                                                                  |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Trame**                                  | La liste propose « Aucune » et les trames existantes. La zone « Rechercher une trame » permet d'en retrouver une ; si rien ne correspond, le logiciel affiche « Aucune trame ne correspond. »                         |
+| Pictogramme « Crayon » (Modifier la trame) | Il ouvre la trame choisie pour la modifier ; il reste grisé tant qu'aucune trame n'est choisie. Le changement vaut pour tous les comptes qui utilisent cette trame ; les écritures déjà enregistrées ne changent pas. |
+| Pictogramme « + » (Créer une trame)        | Il ouvre le panneau « Enregistrer comme trame », intitulé « Nouvelle trame ». La trame est choisie sur la fiche et liée au compte à l'enregistrement de la fiche.                                                     |
+
+Chaque pictogramme n'est proposé que si vous avez le droit correspondant (modifier une trame, en créer une).
+
+Un compte qui n'a pas de trame, mais dont la contrepartie (et, éventuellement, le code TVA) ont été renseignés par ailleurs, par exemple après un import, affiche sous la liste : « Sans trame, la contrepartie … restent proposés en saisie. » Ce réglage reste appliqué tant que vous ne choisissez pas de trame.
 
 **i) Section « Options du compte »**
 

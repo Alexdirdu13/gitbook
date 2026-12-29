@@ -47,7 +47,7 @@ Si la banque a été créée automatiquement, plusieurs de ses informations sont
 * **Libellé** : champ obligatoire. C'est le nom sous lequel la banque apparaît partout ailleurs dans le logiciel.
 * **Domiciliation** : facultatif.
 * **RIB** : il se saisit dans quatre cases accolées, dans l'ordre : code banque, code guichet, numéro de compte, clé.
-* **IBAN** : il se saisit dans neuf cases accolées. La première reçoit le code pays et la clé (par exemple _FR76_), les huit suivantes reçoivent le reste de l'IBAN par groupes de quatre caractères ; les dernières cases restent vides si l'IBAN est plus court.
+* **IBAN** : il se saisit dans neuf cases accolées. La première reçoit le code pays et la clé (par exemple _FR76_), les huit suivantes reçoivent le reste de l'IBAN par groupes de quatre caractères ; les dernières cases restent vides si l'IBAN est plus court. L'info-bulle de l'IBAN indique : « L'IBAN est indispensable à la transmission de la banque et de ses relevés au portail de services : sans IBAN valide, ils n'y sont pas envoyés. Le RIB seul ne suffit pas, l'IBAN n'en est pas déduit. »
 * **BIC** : facultatif.
 * **Type de compte** : facultatif. Vous choisissez dans une liste la nature du compte : compte chèque, compte épargne, compte de dépôt, compte joint, compte titres, carte bancaire, emprunt, assurance vie, plan épargne entreprise, plan épargne retraite, article 83, réserve spéciale de participation. Vous pouvez aussi laisser ce champ vide.
 * **Journal** : c'est le journal dans lequel toutes les écritures relatives à cette banque seront enregistrées. La liste ne propose que les **journaux de type banque** du dossier annuel en cours.
@@ -55,6 +55,16 @@ Si la banque a été créée automatiquement, plusieurs de ses informations sont
 * **Découvert autorisé** : facultatif.
 * **Date de création**, **Créée par**, **Date de modification**, **Modifiée par** : ces quatre informations sont affichées à titre indicatif et ne sont pas modifiables. Sur les fiches les plus anciennes, la date et l'auteur de création peuvent être vides. Elles ne s'affichent pas du tout lors de la création d'une nouvelle banque.
 * **Numéro de carte bancaire associé** : facultatif. Son infobulle précise : _« Ce numéro est notamment utile en cas d'import de fichier OFX. »_
+
+**Collage et dépôt du RIB**
+
+Vous pouvez coller un RIB ou un IBAN complet, avec ou sans espaces, dans l'une des zones : le logiciel répartit les caractères sur les zones. Un IBAN collé, même dans une zone du RIB, remplit les zones de l'IBAN ; un RIB complet (23 caractères) remplit les quatre zones du RIB.
+
+Sous le BIC, la zone « Déposez votre RIB pour compléter automatiquement les coordonnées bancaires » (« PDF, JPG ou PNG · glissez le fichier ici ou utilisez le bouton ») permet de faire lire votre RIB par le logiciel. Déposez le fichier dans la zone, ou utilisez le bouton \[Importer le RIB] : après « Lecture du RIB en cours… », le logiciel renseigne le RIB, l'IBAN et le BIC.
+
+* Si les coordonnées lues diffèrent de celles de la fiche, le logiciel affiche « Les coordonnées lues diffèrent de celles de la fiche », avec, pour chaque champ, la valeur actuelle et la valeur lue sur le RIB. Choisissez le bouton \[Remplacer par les valeurs lues] ou le bouton \[Conserver les valeurs actuelles].
+* Le document est enregistré avec la fiche. Il reste affiché avec les commandes \[Voir les zones lues] (fenêtre « Zones lues sur le RIB »), \[Télécharger] et « Importer un autre RIB », ainsi qu'un pictogramme pour retirer le document. Une banque porte un seul document RIB, supprimé avec la banque.
+* La zone de dépôt n'apparaît que si la lecture du RIB est activée sur votre installation. Dans le cas contraire, seul un RIB déjà enregistré s'affiche.
 
 Si le **Découvert autorisé** est renseigné, il peut être utilisé pour déclencher une alerte en cas de dépassement.
 

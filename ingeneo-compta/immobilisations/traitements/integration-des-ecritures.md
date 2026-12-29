@@ -1,15 +1,15 @@
 # Intégration des écritures
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Intégration des écritures**
+**Où le trouver :** Icône **Intégration des écritures**, en haut de l'écran
 {% endhint %}
 
 {% hint style="success" %}
 **En bref** — Cet écran passe en comptabilité les écritures issues de vos fiches immobilisations, en deux temps : génération et vérification dans une grille, puis intégration en comptabilité.
 
-* Pour préparer les écritures : choisissez la période, le journal, le regroupement et la centralisation, puis bouton \[Générer].
+* Pour préparer les écritures : choisissez la période, le journal, le regroupement et la centralisation, puis bouton \[Générer les écritures].
 * Pour écrire en comptabilité : vérifiez la grille « Écritures », puis bouton \[Intégrer en comptabilité].
-* Pour repartir sur un nouveau jeu : bouton \[Vider], qui ne touche pas aux écritures déjà intégrées.
+* Pour repartir sur un nouveau jeu : entrée « Vider » du menu ⋮, qui ne touche pas aux écritures déjà intégrées.
 {% endhint %}
 
 Cette option permet de passer en comptabilité les écritures qui découlent de vos fiches immobilisations : dotations aux amortissements, amortissements dérogatoires, dépréciations et reprises de dépréciation, écritures de sortie, quote-part personnelle des véhicules, et quote-part des subventions d'investissement virée au résultat.
@@ -30,9 +30,9 @@ L'écran se déroule en deux temps, et c'est le point à retenir : vous **géné
 
 Les écritures relatives à une immobilisation **sortie** échappent à cette règle de date : elles sont toujours datées de la date effective de sortie portée sur la fiche, et non de la fin du mois ou de la fin de la période.
 
-## Bouton \[Générer]
+## Bouton \[Générer les écritures]
 
-Il lance le calcul et affiche le résultat dans la grille de la rubrique « Écritures ». Il vide au préalable la grille si elle contenait déjà des écritures : vous ne risquez pas d'empiler deux générations.
+Il occupe toute la largeur de la carte « Choix des critères ». Il lance le calcul et affiche le résultat dans la grille de la rubrique « Écritures ». Il vide au préalable la grille si elle contenait déjà des écritures : vous ne risquez pas d'empiler deux générations.
 
 Ce bouton n'apparaît que si votre profil vous autorise la génération des écritures.
 
@@ -48,7 +48,7 @@ Si un paramétrage indispensable manque, le logiciel refuse en revanche la gén�
 
 ## Rubrique « Écritures »
 
-Tant que vous n'avez rien généré, cette grille affiche « Aucun élément à afficher. ». Après génération, elle présente les lignes d'écritures proposées, en six colonnes : **Date**, **Compte**, **Libellé**, **Référence**, **Débit** et **Crédit**. Toutes sont triables, et la barre de la grille porte trois boutons — Bouton \[Filtres], Bouton \[Vue] et Bouton \[Exporter] — ainsi que deux commandes de sélection, « Sélectionner la page » et « Tout sélectionner », cette dernière annonçant entre parenthèses le nombre de lignes qu'elle retiendrait.
+Tant que vous n'avez rien généré, cette grille affiche « Aucun élément à afficher. Choisissez les critères puis cliquez sur « Générer les écritures ». ». Une recherche sans résultat affiche le message « Aucun élément à afficher. ». Après génération, elle présente les lignes d'écritures proposées, en six colonnes : **Date**, **Compte**, **Libellé**, **Référence**, **Débit** et **Crédit**. Toutes sont triables, et la barre de la grille porte trois boutons — Bouton \[Filtres], Bouton \[Vue] et Bouton \[Exporter] — ainsi que deux commandes de sélection, « Sélectionner la page » et « Tout sélectionner », cette dernière annonçant entre parenthèses le nombre de lignes qu'elle retiendrait.
 
 Ces lignes ne sont encore que des propositions : elles vivent dans votre écran, pas en comptabilité. Chaque ligne porte deux pictogrammes :
 
@@ -58,9 +58,11 @@ le pictogramme de **suppression** retire la ligne de la grille, immédiatement e
 
 Corriger ou supprimer une ligne ne modifie aucune fiche immobilisation : c'est un ajustement du seul jeu d'écritures que vous êtes en train de préparer. Attention toutefois : si vous supprimez ou modifiez une ligne sans sa contrepartie, vos écritures ne seront plus équilibrées et l'intégration sera refusée.
 
-## Les boutons du bas de l'écran
+## Les totaux et le pied de l'écran
 
-Le bas de l'écran porte \[Vider] et \[Intégrer en comptabilité], **inactifs tant que la grille est vide** : ils ne servent que sur un jeu d'écritures généré. \[Intégrer en comptabilité] n'apparaît que si votre profil vous y autorise.
+Au bas de la carte « Écritures », le **Total** rappelle le **Débit**, le **Crédit** et le **Solde** de la grille, avec la mention « Déséquilibré » quand ils ne s'équilibrent pas, puis le nombre de lignes sélectionnées (« 0 sélectionnée(s) ») avec leurs propres débit, crédit et solde.
+
+Le pied de l'écran porte \[Intégrer en comptabilité], **inactif tant que la grille est vide** : il ne sert que sur un jeu d'écritures généré. Il n'apparaît que si votre profil vous y autorise. Le menu ⋮ (« Autres actions ») du pied propose l'entrée « Vider », décrite plus bas, active seulement s'il y a des lignes.
 
 ## Le fichier des écritures (menu du bouton \[Exporter])
 
@@ -83,10 +85,12 @@ Si le journal contient **déjà** des écritures produites par cette même opér
 
 Lorsque tout s'est bien passé, le logiciel vous confirme que les écritures ont bien été intégrées. L'intégration est **définitive** du point de vue de cet écran : pour revenir en arrière, c'est en comptabilité qu'il faut agir, sur les écritures produites.
 
-## Bouton \[Vider]
+## Entrée « Vider » du menu ⋮
 
-Il purge les écritures présentes dans la grille, sans demander confirmation, afin de repartir sur un nouveau jeu. Il n'agit que sur la grille : les écritures déjà intégrées en comptabilité ne sont pas concernées.
+Elle purge les écritures présentes dans la grille, sans demander confirmation, afin de repartir sur un nouveau jeu. Elle n'agit que sur la grille : les écritures déjà intégrées en comptabilité ne sont pas concernées.
 
 ## Bon à savoir
+
+Tant qu'un traitement est en cours (génération ou intégration), le panneau ne peut pas être fermé : le logiciel vous dit « Un traitement est en cours. Attendez sa fin ou annulez-le avant de fermer le panneau. » Si vous le fermez alors que des écritures générées n'ont pas été intégrées, il vous prévient : « Les écritures générées n'ont pas été intégrées en comptabilité. Elles seront perdues si vous fermez le panneau. »
 
 Le jeu d'écritures que vous préparez est attaché à la société et au dossier annuel dans lesquels vous l'avez généré : si vous changez de société ou d'exercice, vous retrouvez la grille vide.

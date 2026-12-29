@@ -1,13 +1,13 @@
 # Messages Ingeneo Compta
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Gestion des utilisateurs › Messages Ingeneo Compta**
+**Où le trouver :** Page **Utilisateurs**, menu **⋮** en bas de l'écran › **Messages Ingeneo Compta**
 {% endhint %}
 
 {% hint style="success" %}
 **En bref** — Cet écran permet de décider si vos utilisateurs clients voient les messages publiés par Ingeneo Compta (indisponibilités, nouveautés). Vos collaborateurs les reçoivent toujours.
 
-* Pour que vos clients voient ces messages : activez l'interrupteur de la rubrique « Général », puis bouton \[Enregistrer].
+* Pour que vos clients voient ces messages : activez l'interrupteur de la fenêtre, puis bouton \[Enregistrer].
 * Pour qu'ils ne les voient plus : désactivez l'interrupteur, puis bouton \[Enregistrer].
 {% endhint %}
 
@@ -17,10 +17,12 @@ Des messages sont régulièrement publiés à destination des utilisateurs du lo
 
 C'est vous qui décidez s'ils peuvent être adressés aux utilisateurs clients de votre cabinet, ce qui est conseillé.
 
-## Rubrique « Général »
+## La fenêtre « Messages Ingeneo Compta »
+
+La fenêtre ne comporte qu'un interrupteur et deux boutons, \[Annuler] et \[Enregistrer].
 
 **Est-ce que vos utilisateurs clients peuvent visualiser les messages postés par Ingeneo Compta (informations sur les nouveautés produits, sur les interruptions de service, etc.) :** interrupteur activé, vos utilisateurs clients voient ces messages comme vos collaborateurs.
 
 bouton **\[Enregistrer]**
 
-Ce bouton enregistre votre choix. Il s'applique à l'ensemble de votre abonnement, et non à un utilisateur en particulier.
+Ce bouton enregistre votre choix. Ce choix s'applique à l'ensemble de votre abonnement, et non à un utilisateur en particulier. Le bouton \[Annuler] referme la fenêtre sans rien changer.

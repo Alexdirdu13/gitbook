@@ -99,10 +99,17 @@ Elle regroupe deux ensembles de réglages.
 
 ## Section « Accélérateur de saisie »
 
-Elle comporte deux ensembles :
+Cette section ne comporte qu'un champ, **Trame**. Une trame est un modèle d'écriture : ses lignes sont créées dès que ce compte est saisi sur la première ligne d'une écriture, si les accélérateurs de saisie sont activés. Une même trame peut servir à plusieurs comptes. La contrepartie et le code TVA de l'écriture générée se règlent dans les lignes de la trame, pas sur la fiche du compte.
 
-* « Contrepartie » : le champ **Contrepartie** ;
-* « TVA par défaut » : **Code TVA** (indiquez un code TVA si vous souhaitez générer automatiquement une ligne de TVA ; la liste propose les codes du dossier), **Taux de TVA** (en %) et **N° de compte**.
+| Élément                                    | Ce qu'il faut savoir                                                                                                                                                                                                  |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Trame**                                  | La liste propose « Aucune » et les trames existantes. La zone « Rechercher une trame » permet d'en retrouver une ; si rien ne correspond, le logiciel affiche « Aucune trame ne correspond. »                         |
+| Pictogramme « Crayon » (Modifier la trame) | Il ouvre la trame choisie pour la modifier ; il reste grisé tant qu'aucune trame n'est choisie. Le changement vaut pour tous les comptes qui utilisent cette trame ; les écritures déjà enregistrées ne changent pas. |
+| Pictogramme « + » (Créer une trame)        | Il ouvre le panneau « Enregistrer comme trame », intitulé « Nouvelle trame ». La trame est choisie sur la fiche et liée au compte à l'enregistrement de la fiche.                                                     |
+
+Chaque pictogramme n'est proposé que si vous avez le droit correspondant (modifier une trame, en créer une).
+
+Un compte qui n'a pas de trame, mais dont la contrepartie (et, éventuellement, le code TVA) ont été renseignés par ailleurs, par exemple après un import, affiche sous la liste : « Sans trame, la contrepartie … restent proposés en saisie. » Ce réglage reste appliqué tant que vous ne choisissez pas de trame.
 
 ## Section « TVA »
 

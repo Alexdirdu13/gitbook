@@ -27,7 +27,7 @@ Un numéro se compose de quatre éléments possibles, présentés en colonnes : 
 
 * **Elément fixe** : un texte de 14 caractères au maximum, que tous les numéros de ce type de pièce porteront à l'identique ;
 * **Date** : la date de la pièce, ou une partie de celle-ci, selon le format choisi dans la liste **Format :** — seize formats sont proposés, de l'année seule (« AAAA ») au jour complet avec séparateurs (« JJ-MM-AAAA ») ;
-* **N° séquentiel** : un nombre entier qui s'incrémente à chaque nouvelle pièce. La zone **Début :** est obligatoire et donne le point de départ, sur 6 chiffres au maximum ;
+* **N° séquentiel** : un nombre entier qui s'incrémente d'une pièce à la suivante. Sa zone n'est pas modifiable ;
 * **Code client** : les premiers caractères du code du client. La liste propose treize longueurs, de « 2 premiers car. » à « 14 premiers car. » ; elle n'offre pas de choix « Intégral », contrairement à celle de la section « Nommage des fichiers ».
 
 Cliquez l'en-tête d'un élément pour l'incorporer au numéro : l'en-tête est rempli en bleu marine pour un élément incorporé, simplement cerclé pour un élément non incorporé. Un élément non incorporé ne disparaît pas de l'écran : son réglage s'affiche en grisé et n'est plus modifiable.

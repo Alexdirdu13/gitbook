@@ -1,7 +1,7 @@
 # Saisie de caisse
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Saisie de caisse**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Saisie de caisse**
 {% endhint %}
 
 {% hint style="success" %}

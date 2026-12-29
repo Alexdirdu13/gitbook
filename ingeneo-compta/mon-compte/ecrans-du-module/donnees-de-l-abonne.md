@@ -1,7 +1,7 @@
 # Données de l'abonné
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Données de l'abonné**
+**Où le trouver :** Liste des pages, à gauche de l'écran › **Compte** › **Données de l'abonné**
 {% endhint %}
 
 {% hint style="success" %}
@@ -20,19 +20,19 @@ La page est entièrement en **consultation** : tous les champs sont grisés, auc
 
 **a) Rubrique « Informations générales »**
 
-Elle reprend l'identité de votre abonnement : **Identifiant :** le code de votre abonné, celui que vos utilisateurs saisissent pour se connecter ; **Raison sociale :** ; **N° de siren :** ; **N° de siret :** ; **N° de TVA intracommunautaire :** ; **Date de création :** la date d'ouverture de votre abonnement.
+Elle reprend l'identité de votre abonnement : **Identifiant** : le code de votre abonné, celui que vos utilisateurs saisissent pour se connecter ; **Raison sociale** ; **N° de siren** ; **N° de siret** ; **N° de TVA intracommunautaire** ; **Date de création** : la date d'ouverture de votre abonnement.
 
 **b) Rubrique « Adresse »**
 
-Il s'agit de l'adresse à laquelle Ingeneo Compta vous adresse ses factures : **Adresse :** sur trois lignes, dont seule la première porte le libellé ; **Code postal :** et **Ville :** sur la même ligne ; **Pays :**.
+Il s'agit de l'adresse à laquelle Ingeneo Compta vous adresse ses factures : **Adresse** : sur trois lignes, dont seule la première porte le libellé ; **Code postal** et **Ville** sur la même ligne ; **Pays**.
 
 **c) Rubrique « Coordonnées bancaires »**
 
-Ce sont les coordonnées du compte sur lequel vos règlements sont prélevés lorsque vous avez opté pour le prélèvement automatique : **Domiciliation :** le nom de votre agence ; **RIB :** présenté en quatre zones (code banque, code guichet, numéro de compte et clé) ; **IBAN :** présenté en neuf zones de quatre caractères, les zones inutilisées restant vides ; **BIC :**.
+Ce sont les coordonnées du compte sur lequel vos règlements sont prélevés lorsque vous avez opté pour le prélèvement automatique : **Domiciliation** : le nom de votre agence ; **RIB** : présenté en quatre zones (code banque, code guichet, numéro de compte et clé) ; **IBAN** : présenté en neuf zones de quatre caractères, les zones inutilisées restant vides ; **BIC**.
 
 **d) Rubrique « Informations facturation »**
 
-Cette rubrique contient une seule information, **Type de contrat d'assistance tél. en cours :**, qui indique quel type de contrat d'assistance téléphonique est en cours. La valeur « Aucun » signifie que vous n'êtes pas inscrit à l'assistance téléphonique.
+Cette rubrique contient une seule information, **Type de contrat d'assistance tél. en cours**, qui indique quel type de contrat d'assistance téléphonique est en cours. La valeur « Aucun » signifie que vous n'êtes pas inscrit à l'assistance téléphonique.
 
 **e) Entrée « Historique de navigation »**
 
@@ -44,11 +44,17 @@ La grille présente les colonnes **Date**, **Code utilisateur**, **Utilisateur**
 
 Ce bouton n'est disponible que pour les abonnés dont le mode de facturation est selon les utilisateurs.
 
-Il ouvre un volet à droite de l'écran dans lequel vous pouvez vous inscrire ou vous désinscrire de l'assistance téléphonique.
+Il ouvre une petite fenêtre « Contrat d'assistance », dans laquelle vous pouvez vous inscrire ou vous désinscrire de l'assistance téléphonique avec l'interrupteur « Contrat d'assistance téléphonique active ». Le bouton \[Valider] enregistre votre choix ; le bouton \[Annuler] referme la fenêtre sans rien changer.
 
-bouton **\[Historique contrat d'assistance]** : présent en bas de ce volet, il permet de visualiser toutes les actions d'inscription et de désinscription qui ont été effectuées.
+**g) Entrée « Historique contrat d'assistance »**
 
-Les trois commandes ci-dessus n'apparaissent que si votre profil vous en donne le droit.
+Cette entrée du même menu à trois points (⋮) permet de visualiser toutes les actions d'inscription et de désinscription qui ont été effectuées.
+
+**h) Entrée « Désabonnement »**
+
+Cette entrée du même menu ouvre l'écran de demande de résiliation, décrit dans la page [Désabonnement](desabonnement.md).
+
+Ces commandes n'apparaissent que si votre profil vous en donne le droit.
 
 ## Autres vues de l'écran
 

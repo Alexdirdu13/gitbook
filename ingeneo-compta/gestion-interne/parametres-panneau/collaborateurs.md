@@ -23,7 +23,7 @@ Un collaborateur n'est proposé dans la composition d'un groupe de travail qu'un
 
 La liste est triée par défaut sur le code. Ses colonnes reprennent, dans l'ordre, l'identité du collaborateur (**Code**, **Nom**, **Prénom**, **Fonction**, **E-mail**, téléphones…), puis ses valorisations (**Salaire brut annuel**, **Prix de revient horaire**, **Prix de vente horaire HT**, **Coefficient**…), son **Type d'annualisation**, puis s'il est **Administrateur** et s'il a un **Profil Personnalisé**, par « Oui » ou « Non », et enfin l'auteur de la fiche, **Créé par**. La liste étant plus large que l'écran, faites-la défiler horizontalement pour atteindre les colonnes de droite.
 
-En tête de liste, trois pictogrammes vous permettent de choisir les colonnes affichées, d'ouvrir la fenêtre « Filtres » — un critère par colonne, avec deux conditions combinables — et d'imprimer la liste.
+En tête de liste, trois pictogrammes vous permettent de choisir les colonnes affichées, d'ouvrir la fenêtre « Filtres » — un critère par colonne, avec plusieurs conditions possibles, reliées par ET ou par OU — et d'imprimer la liste.
 
 Chaque ligne porte une seule commande, le pictogramme « Crayon », infobulle « Modifier », qui ouvre la fiche du collaborateur.
 

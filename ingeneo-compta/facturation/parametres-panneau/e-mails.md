@@ -42,11 +42,11 @@ Sous la liste, « Sélectionner la page » et « Tout sélectionner (n) » séle
 
 ## Menu \[Filtres]
 
-Le bouton \[Filtres] de la barre d'outils ouvre un menu « Filtrer » dont la ligne « + Ajouter un critère sur… » propose sept colonnes : **Libellé**, **Type**, **Objet du mail**, **Par défaut**, **Message**, **Modèle éditeur** et **Texte modifiable lors de l’utilisation**. Chaque critère accepte deux conditions, que vous combinez par « Et » ou « Ou ».
+Le bouton \[Filtres] de la barre d'outils ouvre un menu « Filtrer » dont la ligne « + Ajouter un critère sur… » propose sept colonnes : **Libellé**, **Type**, **Objet du mail**, **Par défaut**, **Message**, **Modèle éditeur** et **Texte modifiable lors de l’utilisation**. Chaque colonne accepte plusieurs conditions, que vous reliez par ET ou par OU.
 
 Les critères proposés ne recouvrent donc pas exactement les colonnes affichées : trois d'entre eux portent sur des données absentes de la liste, et le critère **Modèle éditeur** ne correspond à aucun champ de la fiche.
 
-Le menu se termine par les boutons bouton **\[Vider les filtres]** et bouton **\[Filtrer]** ; les boutons \[Mémoriser les paramètres] et \[Charger les paramètres] n'y figurent plus.
+Le menu se termine par les boutons **\[Vider les filtres]** et **\[Filtrer]** ; les boutons \[Mémoriser les paramètres] et \[Charger les paramètres] n'y figurent plus.
 
 ## Bouton \[Créer un modèle d'e-mail]
 

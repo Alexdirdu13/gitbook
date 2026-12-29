@@ -1,7 +1,7 @@
 # Tarifs
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Tarifs**
+**Où le trouver :** Liste des pages, à gauche de l'écran › **Compte** › **Tarifs**
 {% endhint %}
 
 {% hint style="success" %}
@@ -56,15 +56,13 @@ Trois lignes de complément — le prix par compte bancaire traité, le nombre d
 
 Dès qu'une remise s'applique sur une ligne — c'est-à-dire à partir de onze utilisateurs saisis, la première tranche du barème étant au prix plein —, un pictogramme **« i »** orange apparaît à l'extrémité de cette ligne. Cliquez dessus : le logiciel ouvre la fenêtre « Détail du prix », qui donne le décompte complet du calcul, tranche par tranche — le nombre d'abonnements de chaque tranche, le taux de remise appliqué, le prix unitaire remisé correspondant et le sous-total, puis le nombre total d'abonnements et le montant total. Refermez la fenêtre par son bouton **\[OK]** ou par la croix de fermeture.
 
-La simulation n'est pas enregistrée : l'écran ne comporte aucun bouton d'enregistrement, et les valeurs saisies sont perdues dès que vous quittez l'option. Le logiciel n'y crée ni ne modifie aucun abonnement — une simulation n'engage à rien.
+La simulation n'est pas enregistrée : l'écran ne comporte aucun bouton d'enregistrement, et les valeurs saisies sont perdues dès que vous quittez la page. Le logiciel n'y crée ni ne modifie aucun abonnement — une simulation n'engage à rien.
 
 bouton **\[Imprimer]**
 
 Situé en bas à droite de la rubrique « Simulation », sous la ligne **Total :**.
 
 Certains noms de service diffèrent légèrement entre les tableaux de tarifs et le tableau de simulation ; il s'agit bien, dans chaque cas, du même module.
-
-La ligne **Supervision alertes** du tableau de simulation ne porte aucun prix unitaire, et ce service ne figure dans aucune des listes de tarifs ci-dessus : une saisie sur cette ligne ne produit ni remise ni montant.
 
 ## Autres vues de l'écran
 

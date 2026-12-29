@@ -1,13 +1,13 @@
 # Recherche
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Recherche**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Rechercher**
 {% endhint %}
 
 {% hint style="success" %}
 **En bref** — Cette option permet de rechercher des lignes d'écritures dans le dossier annuel en cours, puis de les déplacer vers un autre compte.
 
-* Pour rechercher : saisissez un texte libre (libellé, référence, compte, montant, date…) dans la zone de recherche.
+* Pour rechercher : saisissez un texte libre (libellé, référence, compte, commentaire, montant, date…) dans la zone de recherche.
 * Pour déplacer des lignes : cochez-les dans la liste, puis bouton \[Déplacer vers un compte].
 {% endhint %}
 
@@ -23,7 +23,9 @@ Dès son ouverture, le panneau affiche la liste de toutes les écritures de l'ex
 
 <figure><img src="../../.gitbook/assets/6-cm12-11-a-la-zone-de-recherche.png" alt="Recherche, Rubrique « a) La zone de recherche »"><figcaption><p>Rubrique « a) La zone de recherche »</p></figcaption></figure>
 
-La zone « Rechercher : libellé, référence, compte, montant, date... (ex. virement 440) » accepte un texte libre. Son infobulle indique comment il est interprété : « Les mots cherchent dans le libellé, la référence ou le début d'un compte auxiliaire, les nombres dans le montant (débit ou crédit), la référence ou le début d'un n° de compte, les dates (jj/mm ou jj/mm/aaaa) dans la date d'écriture. Ex. : « virement 440 », « 401 », « DUPONT », « FA-0042 ». Un texte entre guillemets est toujours cherché dans le libellé. »
+La zone « Rechercher : libellé, référence, compte, commentaire, montant, date… (ex. virement 440) » accepte un texte libre. Son infobulle indique comment il est interprété : « Les mots cherchent dans le libellé, la référence, le début d'un compte auxiliaire ou les commentaires de la ligne, les nombres dans le montant (débit ou crédit), la référence, le début d'un n° de compte ou les commentaires, les dates (jj/mm ou jj/mm/aaaa) dans la date d'écriture. Ex. : « virement 440 », « 401 », « DUPONT », « FA-0042 ». Un texte entre guillemets est toujours cherché dans le libellé. »
+
+La recherche porte donc aussi sur les commentaires : vous retrouvez une écriture par ce que vous ou un collègue avez noté dessus.
 
 Le champ « Écart », précédé du signe ± et placé à côté de la zone, a pour infobulle « Écart toléré sur les montants recherchés (±) ».
 

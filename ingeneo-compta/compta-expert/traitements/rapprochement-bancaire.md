@@ -1,7 +1,7 @@
 # Rapprochement bancaire
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Rapprochement bancaire**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Rapprochement bancaire**
 {% endhint %}
 
 {% hint style="success" %}

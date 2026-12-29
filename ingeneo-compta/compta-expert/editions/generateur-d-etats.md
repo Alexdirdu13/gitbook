@@ -1,7 +1,7 @@
 # Générateur d'états
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Editions › Générateur d'états**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Éditions** › **Générateur d'états**
 {% endhint %}
 
 {% hint style="success" %}

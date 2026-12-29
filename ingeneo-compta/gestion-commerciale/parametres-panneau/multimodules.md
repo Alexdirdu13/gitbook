@@ -16,7 +16,7 @@ Cette page permet de paramétrer des options dont plusieurs modules ont besoin p
 
 C'est de loin l'écran de paramétrage dont les effets portent le plus loin : le format des montants et des quantités, la longueur des numéros de compte, l'existence des échéances, la présence des ventilations analytiques et des quantités sur les écritures, la devise, la taille des textes dans les éditions, et le régime fiscal du dossier. Avant de modifier l'un de ces paramètres, sachez donc que vous n'agissez pas sur le seul écran que vous avez sous les yeux.
 
-Cet écran s'ouvre par le panneau « Paramètres » : rubrique « Généraux », onglet « Configuration », seul onglet de la rubrique. Il est organisé en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité » (une seule est affichée à la fois), et comporte un seul bouton, bouton **\[Enregistrer]**, en bas à droite de l'écran. Il n'y a ni liste, ni fiche, ni bouton de retour.
+Cet écran s'ouvre par le panneau « Paramètres » : rubrique « Généraux », onglet « Configuration », seul onglet de la rubrique. Il est organisé en sept [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances », « Archivage » et « Fiscalité » (une seule est affichée à la fois), et comporte un seul bouton, bouton **\[Enregistrer]**, en bas à droite de l'écran. Il n'y a ni liste, ni fiche, ni bouton de retour.
 
 ## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
 
@@ -50,6 +50,12 @@ La section « Devise et banque » s'ouvre sur la phrase « Cette page permet de 
 Si vous devez revenir sur l'un de ces deux choix, prenez contact avec votre interlocuteur habituel.
 
 À ces deux paramètres s'ajoute le **Nombre de décimales pour les valeurs monétaires**, dont la zone s'affiche grisée et n'est pas saisissable : celui-là ne se modifie pas depuis cet écran, et son infobulle vous renvoie au service technique. Les autres paramètres de l'écran restent modifiables.
+
+## Section « Archivage »
+
+**Ordre d'archivage des documents dans la GED** : choisissez « Par années puis par types » (proposé par défaut) ou « Par types puis par années ». Ce classement s'applique aux documents archivés par tous les modules : pièces OCR, déclarations de TVA, déclarations de la liasse fiscale, dossiers de révision et factures. Les documents déjà archivés ne sont pas déplacés.
+
+L'archivage lui-même s'active dans la configuration de chaque module.
 
 ## Section « Fiscalité »
 

@@ -71,9 +71,16 @@ Sélectionnez les extraits à supprimer en cliquant sur leurs lignes : un bandea
 
 ## La fiche d'un extrait
 
-Que vous ouvriez une fiche vierge par le bouton **\[Créer un document]** ou une fiche existante par le pictogramme « Crayon », la fiche présente les deux mêmes rubriques, dans le même ordre : « Informations générales » puis « Fichier ». Elle ne comporte aucun onglet.
+Que vous ouvriez une fiche vierge par le bouton **\[Créer un document]** ou une fiche existante par le pictogramme « Crayon », la fiche se présente dans les deux cas en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : la liste des sections est à gauche, avec pour chacune son libellé et un résumé, et la section choisie s'affiche à droite. Elle en compte deux, dans cet ordre :
 
-## Rubrique « Informations générales »
+| Section                    | Ce qu'elle présente          |
+| -------------------------- | ---------------------------- |
+| « Informations générales » | Libellé et date du document. |
+| « Fichier »                | Fichier du document.         |
+
+Le pied de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé, et porte le bouton **\[Enregistrer]**.
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/5-cm1018-11-informations-generales.png" alt="Kbis, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -83,17 +90,17 @@ Que vous ouvriez une fiche vierge par le bouton **\[Créer un document]** ou une
 | 2. **Libellé**          | Un repère libre de cinquante caractères au plus, destiné à distinguer cet extrait des autres dans la liste. Le pictogramme « Information » placé à sa droite vous rappelle l'usage attendu : « Indiquez, par exemple, la modification majeure de la version du K-bis. » |
 | 3. **Date de création** | **Créé par :** la date d'enregistrement de la fiche et son auteur. Ces deux informations sont renseignées par le logiciel et ne sont pas modifiables. Elles n'apparaissent que sur une fiche existante : une fiche vierge ne les affiche pas.                           |
 
-Cette rubrique ne porte pas de date de modification : la fiche conserve la trace de sa création, pas celle de ses mises à jour successives.
+Cette section ne porte pas de date de modification : la fiche conserve la trace de sa création, pas celle de ses mises à jour successives.
 
-## Rubrique « Fichier »
+## Section « Fichier »
 
 <figure><img src="../../.gitbook/assets/5-cm1018-12-fichier.png" alt="Kbis, Rubrique « Fichier »"><figcaption><p>Rubrique « Fichier »</p></figcaption></figure>
 
-C'est ici que vous joignez le document de l'extrait. **Cette rubrique ne se présente pas de la même façon selon que vous créez l'extrait ou que vous le modifiez**, et c'est le point à retenir de cet écran.
+C'est ici que vous joignez le document de l'extrait. **Cette section ne se présente pas de la même façon selon que vous créez l'extrait ou que vous le modifiez**, et c'est le point à retenir de cet écran.
 
 **Sur une fiche vierge**
 
-La rubrique présente le champ **Fichier :**, qui affiche « Aucun document lié » tant que vous n'avez rien joint. Ce champ est **obligatoire** : un extrait ne peut pas être enregistré sans son document.
+La section présente le champ **Fichier :**, qui affiche « Aucun document lié » tant que vous n'avez rien joint. Ce champ est **obligatoire** : un extrait ne peut pas être enregistré sans son document.
 
 bouton **\[Lier un document]** : ouvre la fenêtre « Lier un document », qui propose deux sources. « Depuis mon poste » vous permet de déposer un document dans la zone prévue ou de parcourir vos fichiers ; tous les formats sont acceptés sauf .exe, .bat, .cmd et .sh, et le nom du fichier ne doit pas dépasser 100 caractères. « Depuis la GED » vous permet de choisir le document dans la GED. Le bouton **\[Lier le document]** joint le document choisi ; le bouton **\[Annuler]** referme la fenêtre sans rien joindre.
 

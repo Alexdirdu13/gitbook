@@ -1,7 +1,7 @@
 # Connexions
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Editions › Connexions**
+**Où le trouver :** Icône **Éditions** (imprimante), en haut de l'écran › **Gestion des utilisateurs** › **Connexions**
 {% endhint %}
 
 {% hint style="success" %}
@@ -16,7 +16,7 @@ Cette édition présente, pour un mois donné, le nombre de connexions jour par 
 
 <figure><img src="../../.gitbook/assets/11-cm329.png" alt="Écran Connexions"><figcaption><p>Écran « Connexions » de la nouvelle interface</p></figcaption></figure>
 
-## Rubrique « Choix des filtres »
+## Rubrique « Filtres »
 
 | Champ                              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -27,11 +27,11 @@ Cette édition présente, pour un mois donné, le nombre de connexions jour par 
 | 5. **Mode « Utilisateur unique »** | Interrupteur, proposé désactivé.                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | 6. **Avec les lignes de détail**   | Désactivé, le document ne donne, pour chaque bloc, que le total de chaque journée. Activé, il ajoute une ligne par module lorsque la référence retenue est l'utilisateur, et une ligne par utilisateur lorsque la référence retenue est le module.                                                                                                                                                                                                                                             |
 
-## Rubrique « Choix des données de référence »
+## Rubrique « Données de référence »
 
 Indiquez si vous souhaitez obtenir les résultats par « Utilisateurs » — le choix proposé par défaut — ou par « Modules ». C'est ce choix qui détermine ce que représente chaque bloc du document : un utilisateur, ou un module.
 
-## Rubrique « Choix du format de l'édition »
+## Rubrique « Sortie »
 
 Vous avez le choix entre trois formats :
 
@@ -41,7 +41,7 @@ Vous avez le choix entre trois formats :
 
 bouton **\[Edition]**
 
-Placé en bas à droite de l'écran, il lance la production du document. Ce bouton n'apparaît que si vous avez le droit de lancer cette édition.
+Placé en bas à droite du panneau « Éditions », il lance la production du document. Ce bouton n'apparaît que si vous avez le droit de lancer cette édition.
 
 Au format « Html », **le document s'ouvre dans un nouvel onglet de votre navigateur** : l'écran de paramétrage reste ouvert derrière, avec vos choix intacts. Aucun écran d'attente n'apparaît ; si vous ne voyez rien se produire, vérifiez que votre navigateur n'a pas bloqué l'ouverture de l'onglet.
 

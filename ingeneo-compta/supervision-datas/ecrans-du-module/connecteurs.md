@@ -1,7 +1,7 @@
 # Connecteurs
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Connecteurs**
+**Où le trouver :** Menu **API**, section **Connecteurs**
 {% endhint %}
 
 {% hint style="success" %}
@@ -13,6 +13,8 @@
 {% endhint %}
 
 ## La liste des connecteurs
+
+« Connecteurs » (« Services tiers reliés au cabinet ») est l'une des trois sections de l'écran « API », avec « Clés API » et « Données externes » : choisissez-la dans la liste de gauche, sous « SERVICES EXTERNES ».
 
 <figure><img src="../../.gitbook/assets/42-cm539.jpg" alt="Écran Connecteurs"><figcaption><p>Écran « Connecteurs » de la nouvelle interface</p></figcaption></figure>
 
@@ -33,9 +35,11 @@ Le Bouton \[Exporter] ouvre un menu consacré à la liste affichée : « Aperçu
 
 En bas de la grille, Bouton \[Sélectionner la page] et Bouton \[Tout sélectionner (N)] cochent respectivement les lignes de la page et toutes les lignes ; une fois la sélection active, ils deviennent Bouton \[Désélectionner la page] et Bouton \[Tout désélectionner (N)]. La grille ne porte plus ni case à cocher ni colonne de commandes en tête.
 
-Au survol d'une ligne, deux commandes apparaissent à droite : le pictogramme « Corbeille » (infobulle « Supprimer ») et le pictogramme « Autres actions » (trois points), dont le menu propose « Modifier » et ouvre la fiche du connecteur.
+En bout de ligne, certains connecteurs (par exemple « Jefacture.com », « Jesignexpert.com », « Silae API » ou « Sobank API ») portent un pictogramme de téléchargement. Au survol d'une ligne, deux commandes apparaissent à droite : le pictogramme « Corbeille » (infobulle « Supprimer ») et le pictogramme « Autres actions » (trois points), dont le menu propose « Modifier » et ouvre la fiche du connecteur.
 
-bouton **\[Créer un connecteur]** : situé dans la barre du bas de l'écran, il ouvre l'écran de création d'un connecteur.
+Sous la liste, le bouton **\[Documentation des connecteurs]** est à gauche et le bouton **\[Créer un connecteur]** à droite.
+
+bouton **\[Créer un connecteur]** : il ouvre l'écran de création d'un connecteur.
 
 bouton **\[Supprimer]** : il n'apparaît, en rouge, que lorsque des lignes sont sélectionnées ; il supprime alors les connecteurs sélectionnés.
 

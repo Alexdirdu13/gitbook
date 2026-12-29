@@ -1,7 +1,7 @@
 # Import de données
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Import de données**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Import d'écritures**
 {% endhint %}
 
 {% hint style="success" %}

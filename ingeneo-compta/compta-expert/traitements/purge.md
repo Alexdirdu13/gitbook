@@ -1,7 +1,7 @@
 # Purge
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Purge**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Purge**
 {% endhint %}
 
 {% hint style="success" %}
@@ -17,7 +17,7 @@ Cette option supprime définitivement des écritures du dossier annuel.
 
 Pour l'ouvrir, dans l'écran Révision, cliquez sur ⋮ (Plus d'actions), puis sur **Purge**. L'écran s'ouvre dans un panneau, à droite, intitulé « Purge des écritures », sous le message « Choisissez les écritures à supprimer définitivement. ». La croix « Fermer » du bandeau de titre referme le panneau.
 
-Le panneau se compose de quatre blocs, l'un sous l'autre : « Type de purge », « Journaux à purger », « Période » et « Options ». Un encadré rouge d'avertissement vient ensuite, puis le pied du panneau, qui porte le champ Mot de passe et les boutons. C'est vous, et vous seul, qui délimitez ce qui sera supprimé : sous « Journaux à purger », le logiciel indique « Sélectionnez au moins un journal. », et le bouton \[Purger] est grisé à l'ouverture, aucun journal n'étant choisi. Les bornes de période et le numéro de mouvement, eux, ne font que restreindre la purge : prenez garde à ce que vous laissez ouvert.
+Le panneau se compose de quatre blocs, l'un sous l'autre : « Type de purge », « Journaux à purger », « Période » et « Options ». Un encadré rouge d'avertissement vient ensuite, puis le pied du panneau, qui porte le récapitulatif de votre sélection et le bouton \[Purger]. C'est vous, et vous seul, qui délimitez ce qui sera supprimé : sous « Journaux à purger », le logiciel indique « Sélectionnez au moins un journal. », et le bouton \[Purger] est grisé à l'ouverture, aucun journal n'étant choisi. Les bornes de période et le numéro de mouvement, eux, ne font que restreindre la purge : prenez garde à ce que vous laissez ouvert.
 
 ## Le choix du type de purge
 
@@ -61,4 +61,4 @@ Si des écritures purgées sont attachées à une déclaration de TVA, cette dé
 
 bouton **\[Purger]**
 
-Il se trouve dans le pied du panneau, à droite ; il n'y a pas de bouton \[Annuler] dans le pied, et le panneau se referme par la croix « Fermer » du bandeau de titre. Le pied porte aussi un champ **Mot de passe** (« Votre mot de passe ») et un récapitulatif de votre sélection, de la forme « Aucune ligne · Aucun journal · 01/01/2026 → 31/12/2026 ». Le bouton \[Purger] lance la suppression selon les critères que vous avez renseignés. Il n'y a ni bouton de réinitialisation, ni mémorisation des paramètres dans ce panneau, contrairement à d'autres traitements du module.
+Il se trouve dans le pied du panneau, à droite ; il n'y a pas de bouton \[Annuler] dans le pied, et le panneau se referme par la croix « Fermer » du bandeau de titre. Le pied porte aussi un récapitulatif de votre sélection, de la forme « Aucune ligne · Aucun journal · 01/01/2026 → 31/12/2026 ». Le bouton \[Purger] lance la suppression selon les critères que vous avez renseignés. Il n'y a ni bouton de réinitialisation, ni mémorisation des paramètres dans ce panneau, contrairement à d'autres traitements du module.

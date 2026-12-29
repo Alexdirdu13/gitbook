@@ -1,7 +1,7 @@
 # Lettrage automatique
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Lettrage automatique**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Lettrage automatique**
 {% endhint %}
 
 {% hint style="success" %}

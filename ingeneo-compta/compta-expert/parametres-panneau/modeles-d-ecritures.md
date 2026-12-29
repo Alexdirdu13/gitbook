@@ -5,17 +5,17 @@
 {% endhint %}
 
 {% hint style="success" %}
-**En bref** — Cet écran permet de définir des modèles d'écriture (comptes, position du montant, formules de calcul) utilisés dans la saisie sur trame pour accélérer les écritures similaires.
+**En bref** — Cet écran permet de définir des modèles d'écriture (comptes, sens, mode de calcul des montants) utilisés dans la saisie sur trame pour accélérer les écritures similaires.
 
 * Pour créer un modèle : bouton \[Nouveau], saisissez le libellé, ajoutez les lignes avec le bouton \[Ajouter une ligne], puis bouton \[Enregistrer].
 * Pour supprimer des modèles : cochez-les, puis bouton \[Supprimer].
 {% endhint %}
 
-Les modèles d'écriture définissent les comptes d'une écriture type, la position du montant et l'éventuelle formule de calcul, pour une utilisation dans la saisie sur trame.
+Les modèles d'écriture définissent les comptes d'une écriture type, le sens de chaque ligne et la façon dont son montant est calculé, pour une utilisation dans la saisie sur trame.
 
 <figure><img src="../../.gitbook/assets/6-modeles-d-ecritures.jpg" alt="Écran Modèles d&#x27;écritures"><figcaption><p>Écran « Modèles d'écritures » de la nouvelle interface</p></figcaption></figure>
 
-Ils permettent de faciliter la saisie d'écritures similaires en calculant automatiquement certains montants à partir d'un montant saisi et de formules de calcul.
+Ils permettent de faciliter la saisie d'écritures similaires en calculant automatiquement certains montants à partir d'un montant saisi. Une trame peut aussi être rattachée à un compte, dans la rubrique « Accélérateur de saisie » de sa fiche : ses lignes sont alors créées dès que vous saisissez ce compte.
 
 Cet écran s'ouvre dans le panneau Paramètres (entrée « Paramètres » de la barre latérale) : ouvrez la rubrique « Modèles », puis, dans la barre d'onglets du haut, le menu « Comptabilité » > « Écritures-types ». Le panneau emploie le mot « écriture-type » pour ce que cette page appelle « modèle d'écriture ». Sous l'onglet, la mention « Propre au dossier annuel » et un encadré bleu rappellent qu'une écriture-type est une trame de saisie : ses lignes sont pré-remplies (comptes, libellés, sens) et leurs montants peuvent être calculés par une formule.
 
@@ -63,7 +63,20 @@ Les lignes qui composeront l'écriture se renseignent une à une, dans le tablea
 | **Intitulé compte aux.** | Renseigné par le logiciel d'après le compte auxiliaire choisi ; vous ne pouvez pas le modifier.                                                                                                                                                                                                                                                                                           |
 | **Sens**                 | Indiquez si, pour cette ligne, le montant sera inscrit au **Débit** ou au **Crédit**. Le sens **Débit** est proposé par défaut sur chaque nouvelle ligne.                                                                                                                                                                                                                                 |
 | **Réf**                  | Le logiciel affecte automatiquement une lettre à chaque ligne, dans l'ordre du tableau — A pour la première, B pour la deuxième, et ainsi de suite. Vous ne pouvez pas la choisir.                                                                                                                                                                                                        |
-| **Calcul montant**       | La zone n'est pas saisissable sur la première ligne, celle dont la référence est A.                                                                                                                                                                                                                                                                                                       |
+| **Calcul du montant**    | La façon dont le montant de la ligne est obtenu : voir les six modes ci-dessous. La première ligne, de référence A, est la ligne de base : son montant est celui que vous tapez à chaque utilisation.                                                                                                                                                                                     |
+
+**Les modes de calcul du montant**
+
+| Mode             | Ce qu'il produit                                                                                                  |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **À saisir**     | Le montant est tapé à chaque utilisation.                                                                         |
+| **% du total**   | Une part du montant de la ligne A.                                                                                |
+| **% du solde**   | Une part de ce qui manque pour équilibrer l'écriture, TVA comprise. À 100 %, la ligne solde l'écriture.           |
+| **Taux de TVA**  | Le taux d'un code TVA du dossier, choisi dans « Code TVA » et appliqué aux lignes indiquées dans « Calculé sur ». |
+| **Montant fixe** | Toujours le même montant.                                                                                         |
+| **Formule**      | Un calcul libre à partir des lettres des lignes, par exemple `B*0.2`. Le séparateur décimal est le point.         |
+
+Exemple pour un achat avec TVA : le fournisseur en ligne A « À saisir », la charge en ligne B « % du solde », la TVA en ligne C « Taux de TVA » calculée sur B.
 
 bouton **\[Ajouter une ligne]**
 

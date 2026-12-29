@@ -53,24 +53,31 @@ Il supprime **toutes les lignes sélectionnées**, et non la seule ligne courant
 
 ## La fiche d'une convention
 
-La fiche se présente en deux rubriques, dans cet ordre : « Informations générales » et « Fichier ».
+La fiche se présente en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : la liste des sections est à gauche, avec pour chacune son libellé et un résumé, et la section choisie s'affiche à droite. Elle en compte deux, dans cet ordre :
 
-## c1) Rubrique « Informations générales »
+| Section          | Ce qu'elle présente                 |
+| ---------------- | ----------------------------------- |
+| « Convention »   | Objet, personnes concernées, dates. |
+| « Document lié » | Pièce jointe de la convention.      |
+
+Le pied de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé, et porte le bouton **\[Enregistrer]**.
+
+## Section « Convention »
 
 <figure><img src="../../.gitbook/assets/5-cm1019-11-informations-generales.png" alt="Conventions règlementées, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
 | Champ                                                                     | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <p>1. <strong>Objet de la convention</strong><br><em>Obligatoire</em></p> | Seule information obligatoire de la fiche. C'est le libellé sous lequel la convention apparaîtra dans la liste.                                                                                                                                                                                                                                                                                                                                                                   |
+| <p>1. <strong>Objet de la convention</strong><br><em>Obligatoire</em></p> | Seule information obligatoire de la section. C'est le libellé sous lequel la convention apparaîtra dans la liste.                                                                                                                                                                                                                                                                                                                                                                 |
 | 2. **Personnes concernées**                                               | Les personnes parties à la convention. **C'est une zone de texte libre sur une seule ligne**, et non une liste où choisir des noms : le logiciel ne propose rien et ne vérifie rien. En particulier, cette zone **n'est pas rattachée aux actionnaires** que vous avez saisis dans les options « Actionnaires - personnes morales » et « Actionnaires - personnes physiques » du même menu : un nom saisi ici n'y renvoie pas, et un actionnaire supprimé là-bas reste écrit ici. |
 | 3. **Date d'effet**                                                       | La date à partir de laquelle la convention s'applique. Elle n'est **pas** obligatoire ici. Un calendrier s'ouvre sous la zone dès que vous cliquez dedans.                                                                                                                                                                                                                                                                                                                        |
 | 4. **Date de fin**                                                        | La date à laquelle la convention cesse de s'appliquer. Le même calendrier s'ouvre lorsque vous cliquez dans la zone.                                                                                                                                                                                                                                                                                                                                                              |
 
-## c2) Rubrique « Fichier »
+## Section « Document lié »
 
 <figure><img src="../../.gitbook/assets/5-cm1019-12-fichier.png" alt="Conventions règlementées, Rubrique « Fichier »"><figcaption><p>Rubrique « Fichier »</p></figcaption></figure>
 
-Vous pouvez joindre la convention elle-même. Ce n'est **pas obligatoire** : une convention peut être recensée sans son document. Un seul fichier par convention. Tant qu'aucun document n'est joint, la rubrique affiche « Aucun document lié ».
+Vous pouvez joindre la convention elle-même. Ce n'est **pas obligatoire** : une convention peut être recensée sans son document. Un seul fichier par convention. Tant qu'aucun document n'est joint, la section affiche « Aucun document lié ».
 
 Le bouton **\[Lier un document]** ouvre le volet « Lier un document ». Vous y choisissez la source — « Depuis mon poste » ou « Depuis la GED » —, puis le fichier, que vous pouvez aussi déposer dans la zone prévue ; le volet annonce « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum ». Le bouton **\[Lier le document]** valide ce choix, le bouton **\[Annuler]** referme le volet sans rien joindre. La taille maximale n'est pas indiquée.
 

@@ -8,8 +8,8 @@
 **En bref** — Cette barre, en haut des écrans des modules, donne accès aux fonctions toujours utiles : retour au tableau de bord, choix de la société et choix de l'exercice de travail.
 
 * Pour revenir au tableau de bord : cliquez sur le logo « ingeneo Compta by SEPTEO ».
-* Pour changer de société : loupe à côté du champ de la société, saisissez le « Contenu recherché », puis sélectionnez le résultat.
-* Pour changer d'exercice : flèche du sélecteur « Dossier annuel », puis choix de l'exercice dans la liste.
+* Pour changer de dossier : bouton au nom du dossier (Ctrl O), saisissez un code client ou une raison sociale dans « Rechercher un dossier », puis cliquez sur le dossier voulu.
+* Pour changer d'exercice : bouton « Dossier annuel » (Ctrl G), puis clic sur l'exercice dans la liste.
 {% endhint %}
 
 La barre d'en-tête se trouve en haut des écrans des modules. Elle donne accès à des fonctions qui doivent rester atteignables depuis n'importe quel module : retour au tableau de bord, choix de la société et de l'exercice de travail.
@@ -30,15 +30,16 @@ Le pictogramme et le nom du module dans lequel vous êtes ; un clic ramène à l
 
 **Société**
 
-À droite de la barre, un pictogramme de dossier et un champ affichent la société sur laquelle vous travaillez. Une loupe, à côté du champ, a pour infobulle le raccourci « Ctrl + Alt + R » ; elle ouvre la fenêtre « Recherche » :
+À droite de la barre, un bouton porte le nom du dossier sur lequel vous travaillez (pictogramme de dossier, nom, loupe). Un clic sur ce bouton, ou le raccourci Ctrl O, ouvre une fenêtre ancrée sous le bouton :
 
-* le champ « Contenu recherché » filtre la liste ; son pictogramme (i) rappelle les raccourcis : Ctrl+Entrée lance la recherche, Ctrl+→ et Ctrl+← passent à la page suivante et à la page précédente, ↓ et ↑ passent au résultat suivant et au résultat précédent, Entrée sélectionne le résultat ;
-* la grille comporte les colonnes **Code client**, **Raison sociale** et **Accès par mot de passe** (« Oui » ou « Non »), avec une pagination en pied ;
-* la croix, en haut de la fenêtre, la ferme sans rien sélectionner.
+* en tête, le champ « Rechercher un dossier : code client ou raison sociale » filtre la liste ; la touche « Échap » ferme la fenêtre ;
+* la liste présente les dossiers : pastille aux initiales (ou logo), raison sociale et, en dessous, code client. Le dossier ouvert figure en premier, surligné, avec la pastille « Cabinet » et la mention « ✓ Dossier ouvert » ; une ligne « Exercice » y liste ses dossiers annuels sous forme de pastilles cliquables (par exemple « Exercice 2024 » ou « Exercice 2025 · par défaut », « clôturé » pour un exercice clos) ;
+* un dossier protégé porte à droite un cadenas et la mention « Mot de passe » ;
+* en pied, le nombre de dossiers affichés (« 1 à 10 sur 14 »), la pagination et les rappels clavier : « ↑ ↓ parcourir », « Entrée ouvrir » et « Ctrl G dossier annuel ».
 
 **Dossier annuel**
 
-Le sélecteur « Dossier annuel » indique l'exercice de travail, par exemple « Exercice 2025 ». Au survol de sa valeur, le logiciel affiche les dates de début et de fin de l'exercice. Cliquez sur la flèche pour ouvrir la liste des exercices : l'exercice courant est signalé par la mention « (courant) » et affiché en gras ; l'infobulle d'un exercice clôturé le précise (« Exercice clôturé »).
+Le bouton « Dossier annuel » indique l'exercice de travail, par exemple « Exercice 2025 ». Un clic sur ce bouton, ou le raccourci Ctrl G, ouvre une fenêtre ancrée intitulée « DOSSIERS ANNUELS DE » suivi du nom du dossier. Elle compte une ligne par exercice, avec son libellé et ses dates de début et de fin (par exemple « 01/01/2023 - 31/12/2023 ») ; un exercice clos porte la pastille « Exercice clôturé », et l'exercice ouvert est surligné avec la mention « ✓ Ouvert ». En pied, le nombre d'exercices (« 1 à 3 sur 3 ») et les rappels clavier : « ↑ ↓ parcourir », « Entrée ouvrir », « Ctrl Entrée nouvel onglet » et « Ctrl O dossier ».
 
 **Interrupteur clair / sombre**
 
@@ -46,7 +47,7 @@ Le sélecteur « Dossier annuel » indique l'exercice de travail, par exemple «
 
 Sous la barre, le fil d'Ariane est décrit dans la page « Composition d'une page ».
 
-## La barre latérale ouverte sur un écran de module
+## La navigation latérale sur un écran de module
 
 <figure><img src="../../.gitbook/assets/1-cm9014-13-societe.png" alt="Barre d&#x27;en-tête, Rubrique « Société »"><figcaption><p>Rubrique « Société »</p></figcaption></figure>
 
@@ -66,7 +67,16 @@ Sous la barre, le fil d'Ariane est décrit dans la page « Composition d'une pag
 
 <figure><img src="../../.gitbook/assets/1-cm9014-22-dossier-annuel.png" alt="Barre d&#x27;en-tête, Rubrique « Dossier annuel »"><figcaption><p>Rubrique « Dossier annuel »</p></figcaption></figure>
 
-Sur un écran de module, la barre latérale de navigation est masquée : une bande rouge, à gauche, porte une flèche (infobulle « Afficher le menu »). Un clic sur cette flèche ouvre la barre par-dessus le contenu. De haut en bas, on y trouve :
+Sur un écran de module, la navigation latérale se présente sous la forme d'un rail d'icônes. De haut en bas, on y trouve le pictogramme du tableau de bord (quatre carrés), les groupes de modules repliés « GESTION », « PRODUCTION » et « COLLECTE » (le module ouvert est affiché sous son groupe), puis, en bas, « Documents », « Portail », « Accès rapide », « Aide », « Paramètres », votre avatar aux initiales et le numéro de version. Un petit onglet « › » sur le bord du rail permet d'agrandir la navigation.
+
+Au survol, quatre éléments du rail ouvrent un menu :
+
+* « Accès rapide » (Ctrl M) : « Factures en attente d'approbation », « Demandes à commenter », « Alertes », « Dépôt », « Documents » et « Personnalisé » ;
+* « Aide » : menu « AIDE & ASSISTANT » (Ctrl J) : « Assistant IA », « Académie de formation », « Tutoriel », « Nouveautés », « Aide en ligne » (elle s'ouvre dans un nouvel onglet) et « Contacter la maintenance » ;
+* « Paramètres » (Ctrl K) : « Utilisateur », « Généraux », « Données », « Modèles » et « Tous les paramètres » ;
+* votre avatar : menu à votre nom, avec « Mon bloc-notes » et « Se déconnecter ». Un clic sur l'avatar ouvre la fenêtre « Photo de profil ».
+
+Lorsque la navigation est agrandie, la barre comporte, de haut en bas :
 
 * le logo, avec à sa droite un pictogramme en forme de grille (infobulle « Tableau de bord ») qui ramène au tableau de bord ;
 * la ligne du contact du dossier : avatar, nom, rôle et chevron. Un clic ouvre un panneau avec le nom, le rôle et la raison sociale, la rubrique « E-MAIL » (un bouton, infobulle « Copier », copie l'adresse) et le lien « Compléter la fiche » ;

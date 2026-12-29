@@ -1,7 +1,7 @@
 # Taux de digitalisation
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Editions › Taux de digitalisation**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Éditions** › **Taux de digitalisation**
 {% endhint %}
 
 {% hint style="success" %}
@@ -19,7 +19,7 @@ Vous la déclenchez avec le bouton **\[Générer l'édition]**. Le formulaire es
 
 Pour l'ouvrir, dans l'écran Révision, cliquez sur ⋮ (Plus d'actions), puis sur « Éditions » ; dans la liste de gauche du panneau qui s'ouvre, choisissez « Taux de digitalisation » (groupe « Suivi du dossier »).
 
-Cette édition ne s'ouvre plus dans une page de paramétrage : elle se paramètre et se génère dans le **panneau d'éditions**, commun à toutes les éditions comptables. La page qui s'affiche derrière porte le titre de l'édition et le bouton **\[Ouvrir le panneau des éditions]** : le panneau s'ouvre de lui-même ; si vous l'avez fermé, ce bouton le rouvre.
+Cette édition se paramètre et se génère dans le **panneau d'éditions**, commun à toutes les éditions comptables. Pour l'ouvrir, dans l'écran Révision, cliquez sur l'icône **Éditions** (imprimante) de l'en-tête, ou sur ⋮ (Plus d'actions) puis **Éditions**, et choisissez l'édition dans la liste de gauche du panneau. Le champ « Rechercher une édition » vous évite de parcourir la liste.
 
 Le panneau est un tiroir intitulé « Éditions », suivi du nom de l'édition. **À gauche**, la liste des quinze éditions en cinq groupes — « Balances et journaux », « Grands-livres », « États financiers », « TVA » et « Suivi du dossier » — avec une zone « Rechercher une édition » et un bouton « Replier la liste » ; cliquer sur une autre édition change de formulaire sans quitter le panneau. **Au centre**, le formulaire, présenté en cartes. **À droite**, la carte « Sortie » et le « Récapitulatif » des critères retenus. **En en-tête**, la liste des paramétrages enregistrés (voir plus bas) et la croix « Fermer ». **Dans le pied**, un résumé de l'édition (nom, dates, format) et, à droite, le bouton **\[Générer l'édition]**. Le pied ne porte pas de bouton \[Annuler] : le panneau se referme par la croix « Fermer » de l'en-tête.
 

@@ -1,5 +1,9 @@
 # Engagements
 
+{% hint style="info" %}
+**Où le trouver :** Liste des pages, à gauche de l'écran › **Compte** › **Engagements**
+{% endhint %}
+
 {% hint style="success" %}
 **En bref** — Cet écran présente l'engagement en cours de votre abonnement, les conditions de son renouvellement et l'historique des opérations. Il est réservé aux abonnés experts-comptables facturés selon les dossiers.
 

@@ -58,11 +58,26 @@ Le bouton « Calendrier des échéances » ouvre un tiroir large : boutons de na
 
 Le pictogramme « i », à droite des boutons de nature, affiche la légende de la grille : le code de chaque déclaration (par exemple « T » pour le solde de TVA, « Ta » pour un acompte de TVA, « L » pour la liasse fiscale) et la couleur de chaque état (« À faire », « En cours (créée, non transmise) », « Déposée », « Confirmée », « Confirmée manuellement », « En retard », « En erreur »).
 
+Passez la souris sur une pastille du calendrier : une carte indique la déclaration, sa période, son statut, sa date limite et, le cas échéant, le nombre de jours de retard.
+
 **Une déclaration faite avec un autre logiciel reste en retard ?** Si vous n'avez pas télétransmis une déclaration avec Ingeneo Compta, le logiciel ne peut pas savoir qu'elle a été faite, et l'échéance apparaît en retard. Pour l'indiquer, cliquez sur l'échéance dans la grille du calendrier : la fenêtre « Confirmation manuelle » rappelle son statut actuel (la déclaration, sa date et sa période) et précise que « Si vous n'utilisez pas notre outil de télétransmission, vous pouvez indiquer manuellement que cette échéance a été télédéclarée. ». Renseignez la **Date de validation** (la date du jour est proposée), puis cliquez sur **\[Valider]** : l'échéance prend l'état « Confirmée manuellement », elle est considérée comme faite et n'est plus comptée en retard. La croix ferme la fenêtre sans rien changer.
 
 **Dossiers prioritaires**
 
-Le tableau liste les dossiers triés par feux rouges, avec les colonnes DOSSIER, RÉVISION, FEU LE PLUS PÉNALISANT, TVA, BANQUE, PIÈCES, ÉCRIT. et SCORE (la colonne RÉVISION affiche l'état du dossier de révision, « — » quand aucun n'est en cours). Une légende précise le sens des couleurs : bloquant, à surveiller, à jour, sans donnée. La ligne elle-même n'est plus cliquable : un clic sur le dossier (code et raison sociale) ouvre l'onglet « Synthèse client » de ce dossier, et chaque pastille (TVA, Banque, Pièces, Écrit.) est un lien distinct, dont l'infobulle donne le détail (par exemple « TVA : en retard de 323 j »). Le bouton « Tous les dossiers » ouvre un tiroir avec tous les dossiers du périmètre.
+Le tableau liste les dossiers triés par feux rouges, avec les colonnes DOSSIER, RÉVISION, FEU LE PLUS PÉNALISANT, TVA, BANQUE, PIÈCES, ÉCRIT. et SCORE (la colonne RÉVISION affiche l'état du dossier de révision, « — » quand aucun n'est en cours). Une légende précise le sens des couleurs : bloquant, à surveiller, à jour, sans donnée. Un clic sur le dossier (code et raison sociale) ouvre l'onglet « Synthèse client » de ce dossier ; le reste de la ligne n'est pas cliquable. Chaque pastille (TVA, Banque, Pièces, Écrit.) est un lien distinct, dont l'infobulle donne le détail (par exemple « TVA : en retard de 323 j »). Le bouton « Tous les dossiers » ouvre un tiroir avec tous les dossiers du périmètre.
+
+**Suivi des dossiers**
+
+À côté de « Tous les dossiers », le bouton en forme de grille ouvre le tiroir « Suivi des dossiers ». Il est réservé aux collaborateurs du cabinet et présente tous les dossiers sous quatre angles, un par onglet :
+
+| Onglet               | Ce que vous y trouvez                                                                                                                                                                                                                                      |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Révision**         | L'avancement de la révision de chaque dossier : clôture, progression, statut et points restants. Le choix « Seulement avec révision en cours » écarte les autres dossiers.                                                                                 |
+| **Déclarations**     | Le calendrier des échéances, par nature de déclaration et par mois. « Seulement avec télédéclarations » et « Seulement les retards » réduisent la liste.                                                                                                   |
+| **Travaux en cours** | Ce qui reste à traiter : écritures en attente et leur montant, lignes de banque en attente ou à annoter, factures à valider, pièces à traiter, nombre de lignes de l'exercice. « Seulement avec des valeurs » masque les dossiers sans travail en attente. |
+| **Statistiques**     | Les chiffres de chaque dossier : utilisateurs, effectif, documents GED et OCR, factures, avoirs, clients, chiffre d'affaires facturé, résultat.                                                                                                            |
+
+Chaque onglet a son champ de recherche et ses boutons \[Filtres], \[Vue] et \[Exporter] : vous pouvez trier la liste, choisir les colonnes et l'exporter.
 
 **Colonne de droite**
 

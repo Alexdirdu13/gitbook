@@ -1,7 +1,7 @@
 # Données externes
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Données externes**
+**Où le trouver :** Menu **API**, section **Données externes**
 {% endhint %}
 
 {% hint style="success" %}
@@ -13,6 +13,8 @@
 {% endhint %}
 
 ## La liste des données externes
+
+« Données externes » (« Indicateurs saisis ou importés ») est l'une des trois sections de l'écran « API », avec « Clés API » et « Connecteurs » : choisissez-la dans la liste de gauche, sous « SERVICES EXTERNES ».
 
 <figure><img src="../../.gitbook/assets/42-cm542.jpg" alt="Écran Données externes"><figcaption><p>Écran « Données externes » de la nouvelle interface</p></figcaption></figure>
 
@@ -33,7 +35,7 @@ Au survol d'une ligne, deux commandes apparaissent à droite :
 * le pictogramme « Œil », dont l'infobulle annonce « Afficher l'aperçu » mais qui ouvre en réalité l'écran de saisie des valeurs décrit plus bas ;
 * le pictogramme « Autres actions » (trois points), dont le menu propose « Modifier » (qui ouvre la fiche de la donnée externe), « Dupliquer » et « Supprimer ».
 
-bouton **\[Créer une donnée externe]** : situé dans la barre du bas de l'écran, il ouvre l'écran de création d'une donnée externe.
+bouton **\[Créer une donnée externe]** : situé sous la liste, il ouvre l'écran de création d'une donnée externe.
 
 bouton **\[Supprimer]** : il n'apparaît, en rouge, que lorsque des lignes sont sélectionnées ; il supprime alors les données externes sélectionnées.
 

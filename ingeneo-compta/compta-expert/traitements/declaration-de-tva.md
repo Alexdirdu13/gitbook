@@ -1,7 +1,7 @@
 # Déclaration de TVA
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Déclaration de TVA**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Déclarations de TVA**
 {% endhint %}
 
 {% hint style="success" %}

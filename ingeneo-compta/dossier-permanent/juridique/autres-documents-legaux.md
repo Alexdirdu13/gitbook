@@ -59,23 +59,30 @@ Il n'apparaît que lorsqu'au moins une ligne est sélectionnée, dans le bandeau
 
 ## La fiche d'un document
 
-La fiche se présente en deux rubriques, dans cet ordre : « Informations générales » et « Fichier ».
+La fiche se présente en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : la liste des sections est à gauche, avec pour chacune son libellé et un résumé, et la section choisie s'affiche à droite. Elle en compte deux, dans cet ordre :
 
-## c1) Rubrique « Informations générales »
+| Section                    | Ce qu'elle présente          |
+| -------------------------- | ---------------------------- |
+| « Informations générales » | Libellé et date du document. |
+| « Fichier »                | Fichier du document.         |
+
+Le pied de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé, et porte le bouton **\[Enregistrer]**.
+
+## Section « Informations générales »
 
 <figure><img src="../../.gitbook/assets/5-cm1021-11-informations-generales.png" alt="Autres documents légaux, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
 **Libellé** \* : obligatoire. C'est le nom sous lequel vous retrouverez le document dans la liste. Une remarque utile si vous employez aussi les options « Statuts » et « Kbis » du même menu : sur celles-ci, le libellé n'est **pas** obligatoire, alors qu'il l'est ici. Le formulaire se ressemble d'une option à l'autre, mais les obligations ne sont pas les mêmes.
 
-## c2) Rubrique « Fichier »
+## Section « Fichier »
 
 <figure><img src="../../.gitbook/assets/5-cm1021-12-fichier.png" alt="Autres documents légaux, Rubrique « Fichier »"><figcaption><p>Rubrique « Fichier »</p></figcaption></figure>
 
-**Fichier \* :obligatoire à la création** : vous ne pouvez pas enregistrer un nouveau document sans joindre un fichier. Un seul fichier par enregistrement. Tant qu'aucun fichier n'est joint, la rubrique affiche « Aucun document lié ».
+**Fichier \* :obligatoire à la création** : vous ne pouvez pas enregistrer un nouveau document sans joindre un fichier. Un seul fichier par enregistrement. Tant qu'aucun fichier n'est joint, la section affiche « Aucun document lié ».
 
 Le bouton **\[Lier un document]** ouvre le volet « Lier un document ». Vous y choisissez la source — « Depuis mon poste » ou « Depuis la GED » —, puis le fichier, que vous pouvez aussi déposer dans la zone prévue ; le volet annonce « Tous formats sauf .exe, .bat, .cmd, .sh — nom de 100 caractères maximum ». Le bouton **\[Lier le document]** valide ce choix, le bouton **\[Annuler]** referme le volet sans rien joindre.
 
-Lorsque vous rouvrez ensuite l'enregistrement pour le modifier, cette rubrique change de présentation : elle vous rappelle le nom du fichier déjà enregistré, et le fichier n'est plus obligatoire — vous pouvez modifier le seul libellé sans avoir à fournir de nouveau le document. Le bouton **\[Lier un document]** reste toutefois proposé, accompagné de la mention « Le document lié remplacera le document enregistré » : il sert alors à **remplacer** le document par un autre.
+Lorsque vous rouvrez ensuite l'enregistrement pour le modifier, cette section change de présentation : elle vous rappelle le nom du fichier déjà enregistré, et le fichier n'est plus obligatoire — vous pouvez modifier le seul libellé sans avoir à fournir de nouveau le document. Le bouton **\[Lier un document]** reste toutefois proposé, accompagné de la mention « Le document lié remplacera le document enregistré » : il sert alors à **remplacer** le document par un autre.
 
 La taille maximale n'est pas indiquée.
 

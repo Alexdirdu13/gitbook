@@ -88,10 +88,6 @@ Situé en bas à droite de l'écran, il ouvre une fiche de facture vide. Les rub
 
 Le numéro n'est attribué à la facture qu'à sa validation : un brouillon enregistré, imprimé ou envoyé par e-mail n'en a pas, et ne crée donc pas de trou dans la numérotation. C'est ce que rappelle le pictogramme d'information placé à droite du champ.
 
-{% hint style="info" %}
-Notez que si un trou apparaît dans la numérotation et que les factures sont à la même date, vous pouvez combler ce trou en vous rendant dans le menu « Paramètres », option « Pièces commerciales » et en modifiant le numéro séquentiel de la facture pour indiquer celui du trou. Une fois la facture créée et le trou comblé, modifiez à nouveau le numéro séquentiel.
-{% endhint %}
-
 Pour visualiser les trous dans la numérotation des factures, rendez-vous dans le menu « Editions » et lancez l'édition « Diagnostic ».
 
 | Champ                    | Ce qu'il faut savoir                                                                                                                                                                                                      |
@@ -210,7 +206,7 @@ bouton **\[Nouvelle ligne]** ajoute une note et bouton **\[Supprimer les lignes]
 | **Nombre d'échéances**                       | Champ obligatoire. L'échéancier est immédiatement mis à jour avec un nombre de lignes correspondant au nombre indiqué.                                                                                                                                                                                                                                               |
 | **Périodicité**                              | Champ obligatoire. Si vous choisissez la périodicité manuelle, vous devrez indiquer la date d'échéance pour chaque ligne de l'échéancier.                                                                                                                                                                                                                            |
 | **Date première échéance**                   | <p>Champ obligatoire.<br>Le tableau des échéances comporte quatre colonnes : « N° échéance », « Montant échéance », « Date » et « Reste à payer ». Le montant de chaque échéance correspond au montant à payer divisé par le nombre d'échéances, mais il est modifiable échéance par échéance ; les dates sont calculées en fonction de la périodicité indiquée.</p> |
-| **Statut Chorus Pro**                        | Ce champ en lecture seule n'apparaît que sur une facture validée. Le pictogramme « Œil » placé à sa droite, dont l'infobulle est « Visualiser l'historique des statuts Chorus Pro », en affiche l'historique.                                                                                                                                                        |
+| **Statut Chorus Pro**                        | Ce champ en lecture seule n'apparaît que sur une facture validée. L'icône d'historique (une horloge) placée à sa droite, dont l'infobulle est « Visualiser l'historique des statuts Chorus Pro », en affiche l'historique.                                                                                                                                           |
 
 {% hint style="warning" %}
 Attention : sur une facture dont le type de paiement est « Paiement unique », le statut Chorus Pro n'est pas affiché, alors qu'il n'a aucun rapport avec le mode de paiement. Pour consulter le statut d'une telle facture, utilisez l'option « Utilisation de Chorus Pro » du menu « Chorus Pro ».

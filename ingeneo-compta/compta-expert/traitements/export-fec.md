@@ -1,7 +1,7 @@
 # Export FEC
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › Export FEC**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **Export FEC**
 {% endhint %}
 
 {% hint style="success" %}

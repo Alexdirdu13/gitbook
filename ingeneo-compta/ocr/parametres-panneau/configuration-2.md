@@ -95,7 +95,7 @@ Le caractère de séparation et l'aperçu fonctionnent comme pour le renommage d
 
 \*\*Souhaitez-vous archiver dans la GED les documents comptabilisés ? \*\*\* si vous activez l'interrupteur, une copie de chaque pièce comptabilisée est enregistrée dans la GED de la société gérée.
 
-\*\*Souhaitez-vous une arborescence avec années puis les types de pièces ? \*\*\* vous indiquez ainsi le type d'arborescence à créer : soit un répertoire par année civile avec un sous-répertoire par type de pièce, soit un répertoire par type de pièce avec des sous-répertoires par année civile.
+L'ordre de classement (par années puis par types, ou l'inverse) se règle une seule fois pour tous les modules, dans « Paramètres > Généraux > Configuration », section « Archivage » (voir [Multimodules](multimodules.md)).
 
 ## Pièces fournisseurs
 

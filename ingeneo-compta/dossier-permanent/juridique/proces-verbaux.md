@@ -78,9 +78,16 @@ Sélectionnez les procès-verbaux à supprimer en cliquant sur leurs lignes : un
 
 ## La fiche d'un procès-verbal
 
-Que vous ouvriez une fiche vierge par le bouton **\[Créer un procès-verbal]** ou une fiche existante par le pictogramme « Crayon », la fiche présente les deux mêmes rubriques, dans le même ordre : « Informations générales » puis « Fichier ». Elle ne comporte aucun onglet.
+Que vous ouvriez une fiche vierge par le bouton **\[Créer un procès-verbal]** ou une fiche existante par le pictogramme « Crayon », la fiche se présente dans les deux cas en [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md) : la liste des sections est à gauche, avec pour chacune son libellé et un résumé, et la section choisie s'affiche à droite. Elle en compte deux, dans cet ordre :
 
-## Rubrique « Informations générales »
+| Section           | Ce qu'elle présente            |
+| ----------------- | ------------------------------ |
+| « Procès-verbal » | Objet, description, date.      |
+| « Document lié »  | Pièce jointe du procès-verbal. |
+
+Le pied de la fiche indique « Aucune modification en attente » tant que vous n'avez rien changé, et porte le bouton **\[Enregistrer]**.
+
+## Section « Procès-verbal »
 
 <figure><img src="../../.gitbook/assets/5-cm1020-11-informations-generales.png" alt="Procès-verbaux, Rubrique « Informations générales »"><figcaption><p>Rubrique « Informations générales »</p></figcaption></figure>
 
@@ -91,17 +98,17 @@ Que vous ouvriez une fiche vierge par le bouton **\[Créer un procès-verbal]** 
 | 3. **Date**             | La date du procès-verbal. Ce champ est **facultatif**. Vous saisissez la date directement, ou vous la choisissez dans le calendrier qui s'ouvre au clic dans le champ. Renseignez-la néanmoins : c'est la seule information qui situe l'acte dans le temps, la date de création ne repérant que la saisie. |
 | 4. **Date de création** | **Créé par :** la date d'enregistrement de la fiche et son auteur. Ces deux informations sont renseignées par le logiciel et ne sont pas modifiables. Elles n'apparaissent que sur une fiche existante : une fiche vierge ne les affiche pas.                                                              |
 
-Cette rubrique ne porte pas de date de modification : la fiche conserve la trace de sa création, pas celle de ses mises à jour successives.
+Cette section ne porte pas de date de modification : la fiche conserve la trace de sa création, pas celle de ses mises à jour successives.
 
-## Rubrique « Fichier »
+## Section « Document lié »
 
 <figure><img src="../../.gitbook/assets/5-cm1020-12-fichier.png" alt="Procès-verbaux, Rubrique « Fichier »"><figcaption><p>Rubrique « Fichier »</p></figcaption></figure>
 
-C'est ici que vous joignez le document du procès-verbal, et c'est aussi le seul endroit d'où vous pouvez le consulter. Cette rubrique ne se présente pas de la même façon selon que la fiche porte déjà un document ou non.
+C'est ici que vous joignez le document du procès-verbal, et c'est aussi le seul endroit d'où vous pouvez le consulter. Cette section ne se présente pas de la même façon selon que la fiche porte déjà un document ou non.
 
 **Sur une fiche vierge**
 
-La rubrique affiche « Aucun document lié ». Le document est **facultatif** : un procès-verbal peut être enregistré sans document.
+La section affiche « Aucun document lié ». Le document est **facultatif** : un procès-verbal peut être enregistré sans document.
 
 bouton **\[Lier un document]** : ouvre la fenêtre « Lier un document », qui propose deux sources. « Depuis mon poste » vous permet de déposer un document dans la zone prévue ou de parcourir vos fichiers ; tous les formats sont acceptés sauf .exe, .bat, .cmd et .sh, et le nom du fichier ne doit pas dépasser 100 caractères. « Depuis la GED » vous permet de choisir le document dans la GED. Le bouton **\[Lier le document]** joint le document choisi ; le bouton **\[Annuler]** referme la fenêtre sans rien joindre.
 
@@ -127,4 +134,4 @@ Placée à gauche du fil d'Ariane, elle vous ramène à la liste sans rien enreg
 | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Cet écran est plus permissif que ses voisins**                   | Dans les options « Kbis » et « Statuts » du même menu, la date de l'acte et le document sont tous deux obligatoires à la création. Ici, seul l'**Objet :** l'est. Un procès-verbal peut donc exister sans date et sans document — et rien à l'écran ne vous alertera. |
 | **L'objet et la description sont courts**                          | Cinquante caractères chacun, sur une seule ligne. Le corps de l'acte a sa place dans le document joint, pas dans ces deux champs.                                                                                                                                     |
-| **La suppression d'un procès-verbal porte aussi sur son document** | La fiche et le fichier qui lui est joint ne se séparent pas lorsque vous supprimez le procès-verbal. Pour agir sur le seul document, la fiche porte le bouton **\[Supprimer le document]**, présenté à la rubrique b).                                                |
+| **La suppression d'un procès-verbal porte aussi sur son document** | La fiche et le fichier qui lui est joint ne se séparent pas lorsque vous supprimez le procès-verbal. Pour agir sur le seul document, la fiche porte le bouton **\[Supprimer le document]**, présenté à la section « Document lié ».                                   |

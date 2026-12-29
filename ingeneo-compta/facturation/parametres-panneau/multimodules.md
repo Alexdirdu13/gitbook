@@ -16,7 +16,7 @@ Cette page permet de paramétrer des options dont plusieurs modules ont besoin p
 
 Cet écran s'ouvre par le panneau « Paramètres » : rubrique « Généraux », onglet « Configuration », seul onglet de la rubrique.
 
-L'écran ne comporte ni liste ni bouton de retour : c'est un formulaire organisé en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité ». Une seule section est affichée à la fois.
+L'écran ne comporte ni liste ni bouton de retour : c'est un formulaire organisé en sept [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances », « Archivage » et « Fiscalité ». Une seule section est affichée à la fois.
 
 ## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
 
@@ -38,6 +38,12 @@ La section « Devise et banque » s'ouvre sur la phrase « Cette page permet de 
 | 10. **Gérer les échéances**                                                                        | Interrupteur sans texte. Activé, un second interrupteur apparaît, **Renseigner automatiquement les échéances pour les fournisseurs et les clients**, qui renseigne l'échéance pour les comptes dont les échéances sont gérées. Activé à son tour, celui-ci fait apparaître deux listes, **Délai de règlement par défaut des fournisseurs** et **Délai de règlement par défaut des clients** : une phrase affichée au-dessus des deux listes en rappelle l'objet, « Pour les comptes dont les paramètres d'échéances ne sont pas définis, les paramètres ci-dessous s'appliquent ». Les deux listes proposent les délais de règlement déclarés dans votre dossier.                                                                                                                                             |
 | 11. **Gérer les quantités**                                                                        | Interrupteur sans texte.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | 12. **Corps des textes dans les éditions**                                                         | Ce paramètre détermine la taille d'affichage des textes standards dans les éditions ; sa valeur doit être comprise entre 8 et 18.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+
+## Section « Archivage »
+
+**Ordre d'archivage des documents dans la GED** : choisissez « Par années puis par types » (proposé par défaut) ou « Par types puis par années ». Ce classement s'applique aux documents archivés par tous les modules : pièces OCR, déclarations de TVA, déclarations de la liasse fiscale, dossiers de révision et factures. Les documents déjà archivés ne sont pas déplacés.
+
+L'archivage lui-même s'active dans la configuration de chaque module.
 
 ## Section « Fiscalité »
 

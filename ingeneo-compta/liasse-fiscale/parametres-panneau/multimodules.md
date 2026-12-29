@@ -15,7 +15,7 @@ Cette option est ainsi nommée parce qu'elle regroupe des paramètres dont plusi
 
 <figure><img src="../../.gitbook/assets/7-cm205.jpg" alt="Écran Multimodules"><figcaption><p>Écran « Multimodules » de la nouvelle interface</p></figcaption></figure>
 
-L'écran est organisé en six [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances » et « Fiscalité ». Il n'a ni onglet ni liste. Les champs suivis d'un astérisque sont obligatoires. Certaines questions n'apparaissent qu'en fonction de vos réponses aux précédentes : la liste des champs affichés n'est donc pas la même pour tous les dossiers.
+L'écran est organisé en sept [sections](../../fonctionnement-general/ergonomie-commune/fonctionnement-d-un-formulaire.md), listées à gauche : « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion », « Échéances », « Archivage » et « Fiscalité ». Il n'a ni onglet ni liste. Les champs suivis d'un astérisque sont obligatoires. Certaines questions n'apparaissent qu'en fonction de vos réponses aux précédentes : la liste des champs affichés n'est donc pas la même pour tous les dossiers.
 
 ## Sections « Devise et banque », « Formats », « Référentiel comptable », « Options de gestion » et « Échéances »
 
@@ -37,6 +37,12 @@ Les champs ci-dessous se répartissent entre ces cinq sections.
 | **Devise locale**                                                                                    | La liste propose les devises du référentiel, sous la forme du code international suivi du libellé, par exemple « EUR - Euro ».                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Banque par défaut**                                                                                | Liste déroulante alimentée par les banques du dossier ; tant que vous n'avez rien choisi, elle affiche « Sélectionnez ».                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | <p><strong>Corps des textes dans les éditions</strong><br><em>Obligatoire</em></p>                   | Ce paramètre détermine la taille d'affichage des textes standards dans les éditions ; sa valeur doit être comprise entre 8 et 18.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+
+## Section « Archivage »
+
+**Ordre d'archivage des documents dans la GED** : choisissez « Par années puis par types » (proposé par défaut) ou « Par types puis par années ». Ce classement s'applique aux documents archivés par tous les modules : pièces OCR, déclarations de TVA, déclarations de la liasse fiscale, dossiers de révision et factures. Les documents déjà archivés ne sont pas déplacés.
+
+L'archivage lui-même s'active dans la configuration de chaque module.
 
 ## Section « Fiscalité »
 

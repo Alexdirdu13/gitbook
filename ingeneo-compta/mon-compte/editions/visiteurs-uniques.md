@@ -1,7 +1,7 @@
 # Visiteurs uniques
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Editions › Visiteurs uniques**
+**Où le trouver :** Icône **Éditions** (imprimante), en haut de l'écran › **Gestion des utilisateurs** › **Visiteurs uniques**
 {% endhint %}
 
 {% hint style="success" %}
@@ -15,7 +15,7 @@ Cette édition présente, sous forme de graphique, le nombre d'utilisateurs qui 
 
 <figure><img src="../../.gitbook/assets/11-cm330.png" alt="Écran Visiteurs uniques"><figcaption><p>Écran « Visiteurs uniques » de la nouvelle interface</p></figcaption></figure>
 
-## Rubrique « Choix des filtres »
+## Rubrique « Filtres »
 
 | Champ                     | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -25,13 +25,13 @@ Cette édition présente, sous forme de graphique, le nombre d'utilisateurs qui 
 | 4. **Jour**               | Par défaut, le logiciel propose le jour en cours.                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | 5. **Forme du graphique** | Choisissez la représentation souhaitée, « Histogrammes » — proposée par défaut —, « Courbes » ou « Points ».                                                                                                                                                                                                                                                                                                                                                                                   |
 
-## Rubrique « Choix du format de l'édition »
+## Rubrique « Sortie »
 
 Cette édition n'est proposée qu'en deux formats : « Html » — proposé par défaut, le document s'affiche à l'écran — et « Pdf ». Cette édition ne propose pas de sortie au format Excel, contrairement aux autres éditions du module. Le choix « Pdf » fait apparaître, sous les formats, un second choix d'**orientation** entre « Portrait » (proposé par défaut) et « Paysage ».
 
 bouton **\[Edition]**
 
-Il lance la production du document. Placé en bas à droite de l'écran, ce bouton n'apparaît que si vous avez le droit de lancer cette édition.
+Il lance la production du document. Placé en bas à droite du panneau « Éditions », ce bouton n'apparaît que si vous avez le droit de lancer cette édition.
 
 Au format « Html », **le document s'ouvre dans un nouvel onglet de votre navigateur** : l'écran de paramétrage reste ouvert dans l'onglet d'origine, avec vos choix intacts, ce qui vous permet d'enchaîner plusieurs périodes ou plusieurs formes de graphique. Aucun écran d'attente n'apparaît ; si vous ne voyez rien se produire, vérifiez que votre navigateur n'a pas bloqué l'ouverture de l'onglet.
 

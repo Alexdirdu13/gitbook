@@ -71,7 +71,7 @@ Il supprime les modes de règlement dont vous avez coché la case de sélection.
 
 **e) La fenêtre « Filtres »**
 
-Le pictogramme « Entonnoir » de l'en-tête ouvre une fenêtre « Filtres » qui vous permet de restreindre la liste. Pour chaque colonne, vous choisissez un opérateur et une valeur, et vous pouvez combiner deux conditions par « Et » ou par « Ou ».
+Le pictogramme « Entonnoir » de l'en-tête ouvre une fenêtre « Filtres » qui vous permet de restreindre la liste. Pour chaque colonne, vous choisissez un opérateur et une valeur, et vous pouvez poser plusieurs conditions sur la même colonne, reliées par ET ou par OU.
 
 Les critères proposés reprennent les deux colonnes affichées, « Libellé » et « Descriptif », ainsi que les six colonnes masquées citées au paragraphe a).
 

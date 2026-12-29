@@ -1,7 +1,7 @@
 # Droits des utilisateurs
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Editions › Droits des utilisateurs**
+**Où le trouver :** Icône **Éditions** (imprimante), en haut de l'écran › **Gestion des utilisateurs** › **Droits des utilisateurs**
 {% endhint %}
 
 {% hint style="success" %}
@@ -15,7 +15,7 @@ Cette édition présente, pour chaque utilisateur retenu, la liste des droits qu
 
 <figure><img src="../../.gitbook/assets/11-cm279.png" alt="Écran Droits des utilisateurs"><figcaption><p>Écran « Droits des utilisateurs » de la nouvelle interface</p></figcaption></figure>
 
-## Rubrique « Choix des filtres de l'édition »
+## Rubrique « Filtres »
 
 | Champ              | Ce qu'il faut savoir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -30,14 +30,14 @@ Il présente une liste à deux colonnes, le **Code** de l'utilisateur et son nom
 
 Le champ de recherche « Rechercher par utilisateur… » (précédé d'une loupe), placé au-dessus de la liste, permet de restreindre la liste à un utilisateur précis : il n'y a plus de bouton \[Afficher]. Dès qu'une ligne est sélectionnée, le pied du panneau indique le nombre d'utilisateurs sélectionnés et porte le bouton \[+ Ajouter l'utilisateur] (« + Ajouter les utilisateurs » à partir de deux lignes), qui reporte votre sélection dans l'écran. Il n'y a ni bouton \[Valider] ni bouton \[Annuler] : pour renoncer, fermez le panneau par la croix de son en-tête.
 
-## Rubrique « Choix des critères de l'édition »
+## Rubrique « Critères »
 
 | Champ                                                                     | Ce qu'il faut savoir            |
 | ------------------------------------------------------------------------- | ------------------------------- |
 | 3. **Inclure les fonctionnalités auxquelles l'utilisateur n'a pas accès** | Interrupteur proposé désactivé. |
 | 4. **Inclure les sociétés auxquelles l'utilisateur n'a pas accès**        | Interrupteur proposé désactivé. |
 
-## Rubrique « Choix du format de l'édition »
+## Rubrique « Sortie »
 
 Vous avez le choix entre trois formats :
 
@@ -47,7 +47,7 @@ Vous avez le choix entre trois formats :
 
 bouton **\[Edition]**
 
-Placé en bas à droite de l'écran, il lance la production du document. Ce bouton n'apparaît que si vous avez le droit de lancer cette édition.
+Placé en bas à droite du panneau « Éditions », il lance la production du document. Ce bouton n'apparaît que si vous avez le droit de lancer cette édition.
 
 Au format « Html », **le document s'ouvre dans un nouvel onglet de votre navigateur** : l'écran de paramétrage reste ouvert derrière, avec vos choix intacts. Aucun écran d'attente n'apparaît ; si vous ne voyez rien se produire, vérifiez que votre navigateur n'a pas bloqué l'ouverture de l'onglet.
 

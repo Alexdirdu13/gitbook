@@ -1,7 +1,7 @@
 # A-nouveaux temporaires
 
 {% hint style="info" %}
-**Où le trouver :** Menu **Traitements › A-nouveaux temporaires**
+**Où le trouver :** Écran Révision, ⋮ **Plus d'actions** › **À-nouveaux temporaires**
 {% endhint %}
 
 {% hint style="success" %}
